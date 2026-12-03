@@ -1,0 +1,197 @@
+{
+  "title": "3.2 Properties and Functions of Enzymes",
+  "description": "Physical and chemical properties plus the functions of enzymes. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "properties and functions",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "An enzyme is active at pH 7 but nearly inactive at pH 3. The best explanation is that:",
+      "options": [
+        "the substrate has been converted into acid",
+        "pH alters ionization and active-site shape",
+        "the enzyme has been converted into a product",
+        "water has been removed from the reaction"
+      ],
+      "correctAnswer": "pH alters ionization and active-site shape"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A noncompetitive inhibitor differs from a competitive inhibitor because it:",
+      "options": [
+        "competes directly for the active site",
+        "permanently destroys the enzyme molecule",
+        "binds enzyme when substrate is bound",
+        "increases the binding of substrate"
+      ],
+      "correctAnswer": "binds enzyme when substrate is bound"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Why can a denatured enzyme usually not be renatured simply by cooling it?",
+      "options": [
+        "Cooling always restores every protein perfectly.",
+        "Heat adds new amino acids to the protein.",
+        "The substrate has been permanently changed.",
+        "Native active-site structure is disrupted."
+      ],
+      "correctAnswer": "Native active-site structure is disrupted."
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Enzyme activity rises with temperature up to 37 °C and then falls sharply at 60 °C. The fall is due to:",
+      "options": [
+        "denaturation at high temperature",
+        "substrate exhaustion at 60 °C only",
+        "the pH becoming more optimal",
+        "increased synthesis of new enzyme"
+      ],
+      "correctAnswer": "denaturation at high temperature"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which result would suggest that a molecule is a reversible inhibitor rather than an irreversible one?",
+      "options": [
+        "Enzyme activity never returns after treatment.",
+        "The enzyme is permanently destroyed by the molecule.",
+        "Activity returns after the molecule is removed.",
+        "The substrate is completely used up."
+      ],
+      "correctAnswer": "Activity returns after the molecule is removed."
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "A small amount of enzyme can catalyze a large reaction because the enzyme:",
+      "options": [
+        "is converted into many product molecules",
+        "is not consumed and can act repeatedly",
+        "increases in mass during the reaction",
+        "supplies energy to each substrate molecule"
+      ],
+      "correctAnswer": "is not consumed and can act repeatedly"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which statement best explains why enzymes are effective at very low concentrations?",
+      "options": [
+        "Each enzyme molecule acts only once.",
+        "Enzymes are consumed in stoichiometric amounts.",
+        "One enzyme can catalyze many reactions per second.",
+        "Enzymes directly lower substrate concentration a lot."
+      ],
+      "correctAnswer": "One enzyme can catalyze many reactions per second."
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A molecule that resembles the substrate blocks the active site. This inhibition is most likely:",
+      "options": [
+        "competitive inhibition",
+        "irreversible destruction",
+        "allosteric activation",
+        "noncompetitive inhibition"
+      ],
+      "correctAnswer": "competitive inhibition"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Why does the textbook describe enzymes as colloids?",
+      "options": [
+        "They are small ions that dissolve completely.",
+        "They are lipids that form membranes in water.",
+        "They break into single atoms in water solution.",
+        "They are large molecules that resist dialysis."
+      ],
+      "correctAnswer": "They are large molecules that resist dialysis."
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which combination would most likely denature an enzyme?",
+      "options": [
+        "optimum temperature and optimum pH",
+        "low substrate and pure water",
+        "dilute glycerol at 25 °C",
+        "heat above 40 °C and extreme pH"
+      ],
+      "correctAnswer": "heat above 40 °C and extreme pH"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "An enzyme acts on only one optical isomer of a substrate. This is an example of:",
+      "options": [
+        "bond specificity",
+        "group specificity",
+        "optical specificity",
+        "cofactor specificity"
+      ],
+      "correctAnswer": "optical specificity"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "A molecule increases an enzyme's activity after binding to it. The molecule is best called:",
+      "options": [
+        "an inhibitor",
+        "a substrate",
+        "a product",
+        "an activator"
+      ],
+      "correctAnswer": "an activator"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "In feedback inhibition, the end product binds to the:",
+      "options": [
+        "an allosteric site, altering active site",
+        "the active site, permanently blocking it",
+        "substrate and destroys the substrate",
+        "peptide bonds of the enzyme"
+      ],
+      "correctAnswer": "an allosteric site, altering active site"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why might a cell regulate enzyme activity rather than keeping all enzymes fully active?",
+      "options": [
+        "To prevent enzymes from being proteins",
+        "To eliminate substrates from the cell",
+        "To match reaction rates to the cell's needs",
+        "To increase the activation energy of reactions"
+      ],
+      "correctAnswer": "To match reaction rates to the cell's needs"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which experimental change would most directly test the effect of pH on enzyme activity?",
+      "options": [
+        "Run reaction at several pH values, others fixed.",
+        "Change only the enzyme concentration in one tube.",
+        "Change only the substrate type in one tube.",
+        "Boil the enzyme before adding substrate."
+      ],
+      "correctAnswer": "Run reaction at several pH values, others fixed."
+    }
+  ]
+}

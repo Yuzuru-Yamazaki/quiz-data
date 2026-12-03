@@ -1,0 +1,197 @@
+{
+  "title": "3.9 Applications of Enzymes in Industry",
+  "description": "Industrial uses of enzymes and their benefits. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "applications of enzymes",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A detergent must remove protein, starch, and fat stains. Which enzyme mixture is best?",
+      "options": [
+        "rennin, papain, and trypsin",
+        "protease, amylase, and lipase",
+        "cellulase, pectinase, and ligninase",
+        "ligase, nuclease, and polymerase"
+      ],
+      "correctAnswer": "protease, amylase, and lipase"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why might an enzyme used in a detergent be less effective at 60 °C?",
+      "options": [
+        "The detergent becomes a substrate.",
+        "The stains are converted into enzymes.",
+        "The enzyme may become denatured.",
+        "The water becomes an inhibitor."
+      ],
+      "correctAnswer": "The enzyme may become denatured."
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Which enzyme would be least useful for clarifying apple juice?",
+      "options": [
+        "cellulase",
+        "pectinase",
+        "rennin",
+        "cellulase and pectinase"
+      ],
+      "correctAnswer": "rennin"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A biofuel company wants to convert cellulose into fermentable sugar. Which enzyme is needed?",
+      "options": [
+        "lipase",
+        "rennin",
+        "proteinase",
+        "cellulase"
+      ],
+      "correctAnswer": "cellulase"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Why is enzymatic catalysis often more efficient than inorganic catalysis?",
+      "options": [
+        "Enzymes are inorganic molecules.",
+        "Enzymes are consumed in every reaction.",
+        "Specific active sites and mild conditions.",
+        "Enzymes completely lack activation energy."
+      ],
+      "correctAnswer": "Specific active sites and mild conditions."
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "A food company wants to break down lactose in milk into glucose and galactose. Which enzyme should it use?",
+      "options": [
+        "amylase",
+        "lipase",
+        "rennin",
+        "lactase"
+      ],
+      "correctAnswer": "lactase"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "A laundry detergent must remove food stains containing both protein and starch. Which enzyme pair is best?",
+      "options": [
+        "protease and amylase",
+        "lipase and cellulase",
+        "rennin and pectinase",
+        "ligase and polymerase"
+      ],
+      "correctAnswer": "protease and amylase"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Enzymes are widely used in which set of industries?",
+      "options": [
+        "only mining and construction",
+        "only automotive, aerospace, and defence",
+        "only astronomy and geology",
+        "food, feed, textile, paper, and leather"
+      ],
+      "correctAnswer": "food, feed, textile, paper, and leather"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Why are most industrial enzymes now produced by microbial fermentation rather than extracted from animals?",
+      "options": [
+        "Fermentation gives a large, controllable supply.",
+        "Animal organs contain no enzymes at all.",
+        "Microbial enzymes are always inorganic.",
+        "Fermentation removes the need for enzyme activity."
+      ],
+      "correctAnswer": "Fermentation gives a large, controllable supply."
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Why can enzymes be used in very small amounts in industrial processes?",
+      "options": [
+        "They are consumed in stoichiometric amounts.",
+        "They are catalysts and are not used up.",
+        "They are converted into the product.",
+        "They are replaced by the substrate."
+      ],
+      "correctAnswer": "They are catalysts and are not used up."
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which enzyme would be most useful for degrading the food additive guar gum in animal feed?",
+      "options": [
+        "rennin",
+        "papain",
+        "mannanase",
+        "cellulase"
+      ],
+      "correctAnswer": "mannanase"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "A pharmaceutical company wants to synthesize a specific drug intermediate. Enzymes are useful because they:",
+      "options": [
+        "catalyze specific reactions under mild conditions",
+        "supply genetic material to the product that forms",
+        "are inorganic and therefore stable",
+        "act only as structural proteins"
+      ],
+      "correctAnswer": "catalyze specific reactions under mild conditions"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which application uses DNA polymerase?",
+      "options": [
+        "meat tenderizing",
+        "cheese making with rennin",
+        "juice clarification with pectinase",
+        "polymerase chain reaction"
+      ],
+      "correctAnswer": "polymerase chain reaction"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why is enzyme specificity an advantage in industrial processes?",
+      "options": [
+        "It makes the enzymes inorganic.",
+        "It removes the need for substrates.",
+        "It reduces unwanted side reactions.",
+        "It increases the activation energy."
+      ],
+      "correctAnswer": "It reduces unwanted side reactions."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A company wants to produce cellulosic ethanol. Which sequence is correct?",
+      "options": [
+        "Ligninase makes ethanol directly from plant biomass.",
+        "Papain ferments sugar into ethanol.",
+        "Rennin breaks cellulose into simple sugars.",
+        "Cellulase breaks cellulose into fermentable sugars."
+      ],
+      "correctAnswer": "Cellulase breaks cellulose into fermentable sugars."
+    }
+  ]
+}

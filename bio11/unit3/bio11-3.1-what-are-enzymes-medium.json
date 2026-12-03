@@ -1,0 +1,197 @@
+{
+  "title": "3.1 What Are Enzymes?",
+  "description": "Enzyme definitions, activation energy and metabolism. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "what are enzymes",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Which statement best explains why life depends on enzymes?",
+      "options": [
+        "They speed reactions enough for metabolism.",
+        "They provide all the energy used by the cell.",
+        "They replace ATP in energy-transfer reactions.",
+        "They allow reactions to occur without any substrate."
+      ],
+      "correctAnswer": "They speed reactions enough for metabolism."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A reaction needs 50 kJ without an enzyme and 20 kJ with the enzyme. The enzyme has:",
+      "options": [
+        "added 30 kJ of energy to the reaction",
+        "lowered activation energy by 30 kJ",
+        "changed the products into substrates",
+        "been consumed during the reaction"
+      ],
+      "correctAnswer": "lowered activation energy by 30 kJ"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Which pair correctly matches each process with its type?",
+      "options": [
+        "Catabolism is synthesis; anabolism is breakdown.",
+        "Catabolism and anabolism are both breakdown.",
+        "Catabolism is breakdown; anabolism is synthesis.",
+        "Catabolism and anabolism are both synthesis."
+      ],
+      "correctAnswer": "Catabolism is breakdown; anabolism is synthesis."
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "An enzyme converts substrate X to product Y and is recovered unchanged. This shows that enzymes:",
+      "options": [
+        "are consumed like substrates",
+        "become part of the product",
+        "are converted into ATP",
+        "are catalysts not used up"
+      ],
+      "correctAnswer": "are catalysts not used up"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which observation from chewing bread shows amylase activity?",
+      "options": [
+        "Bread becomes sweeter as starch forms maltose.",
+        "The bread becomes bitter as proteins are broken down.",
+        "The bread hardens because water is lost from it.",
+        "The bread turns green because chlorophyll forms."
+      ],
+      "correctAnswer": "Bread becomes sweeter as starch forms maltose."
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "In the bread experiment, bread mixed with water tastes less sweet because water:",
+      "options": [
+        "denatures the starch in the bread",
+        "does not contain salivary amylase",
+        "contains an inhibitor of maltose",
+        "converts maltose back into starch"
+      ],
+      "correctAnswer": "does not contain salivary amylase"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Why is the statement \"all proteins are enzymes\" incorrect?",
+      "options": [
+        "All proteins are enzymes in living cells.",
+        "Enzymes are not made of amino acids.",
+        "Some proteins are structural or transport",
+        "Proteins never contain peptide bonds."
+      ],
+      "correctAnswer": "Some proteins are structural or transport"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which is the best definition of a biocatalyst?",
+      "options": [
+        "A molecule that is used up to release energy.",
+        "A molecule that speeds reactions unchanged.",
+        "An inorganic metal that speeds up all reactions.",
+        "A product that stops a reaction at equilibrium."
+      ],
+      "correctAnswer": "A molecule that speeds reactions unchanged."
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Activation energy is the energy needed to:",
+      "options": [
+        "reach the transition state in a reaction",
+        "break every peptide bond in an enzyme molecule",
+        "synthesize new enzymes inside the nucleus",
+        "transport substrates across the cell membrane"
+      ],
+      "correctAnswer": "reach the transition state in a reaction"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A cell that contains thousands of different enzymes can:",
+      "options": [
+        "use only one type of substrate",
+        "carry out many reactions",
+        "avoid metabolism completely",
+        "store enzymes as a food reserve"
+      ],
+      "correctAnswer": "carry out many reactions"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Each enzyme usually acts on a specific substrate because:",
+      "options": [
+        "enzymes are inorganic catalysts",
+        "all substrates have identical shapes",
+        "its active site fits the substrate",
+        "enzymes do not possess an active site"
+      ],
+      "correctAnswer": "its active site fits the substrate"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which statement about metabolism is correct?",
+      "options": [
+        "It includes only the breakdown of molecules.",
+        "It includes only the synthesis of molecules.",
+        "It includes both breakdown and synthesis.",
+        "It includes only the digestion of food."
+      ],
+      "correctAnswer": "It includes both breakdown and synthesis."
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "The products of an enzyme-catalyzed reaction are:",
+      "options": [
+        "the unchanged enzyme molecules",
+        "new molecules from the substrate",
+        "always amino acids or peptides",
+        "always simple sugars such as glucose"
+      ],
+      "correctAnswer": "new molecules from the substrate"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why does an enzyme remain unchanged after catalysis?",
+      "options": [
+        "It is destroyed and then remade by the cell.",
+        "It becomes one of the reaction products.",
+        "It is used as a substrate in the reaction.",
+        "Its structure is restored after release."
+      ],
+      "correctAnswer": "Its structure is restored after release."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A student says enzymes add energy to reactions. The best correction is that enzymes:",
+      "options": [
+        "lower the barrier without adding energy",
+        "add ATP directly to every substrate molecule",
+        "increase the activation energy of reactions",
+        "change the products formed by the reaction"
+      ],
+      "correctAnswer": "lower the barrier without adding energy"
+    }
+  ]
+}

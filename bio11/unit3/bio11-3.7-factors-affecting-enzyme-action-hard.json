@@ -1,0 +1,197 @@
+{
+  "title": "3.7 Factors Affecting Enzyme Action",
+  "description": "Temperature, pH, concentration, inhibitors and feedback effects. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "factors affecting enzyme action",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "An enzyme is boiled and then cooled, but its activity does not return. Why?",
+      "options": [
+        "The substrate has been completely used up.",
+        "The pH has become optimal during cooling.",
+        "Denaturation of this enzyme is irreversible.",
+        "The enzyme has been converted into a product."
+      ],
+      "correctAnswer": "Denaturation of this enzyme is irreversible."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A reaction rate peaks at 40 °C and drops sharply at 60 °C. The drop is best explained by:",
+      "options": [
+        "substrate limitation only",
+        "enzyme activation at high heat",
+        "a change in the optimum pH",
+        "denaturation of the enzyme"
+      ],
+      "correctAnswer": "denaturation of the enzyme"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A reaction rate plateaus as substrate concentration increases. What does this indicate?",
+      "options": [
+        "All active sites are occupied.",
+        "The enzyme has been denatured.",
+        "The substrate is acting as an inhibitor.",
+        "The pH is far below the optimum."
+      ],
+      "correctAnswer": "All active sites are occupied."
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Adding a competitive inhibitor to a reaction with saturating substrate will:",
+      "options": [
+        "always increase the reaction rate",
+        "have no possible effect on the enzyme",
+        "denature the enzyme immediately and permanently",
+        "reduce the rate by occupying active sites"
+      ],
+      "correctAnswer": "reduce the rate by occupying active sites"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "An allosteric inhibitor binds outside the active site but still reduces catalysis. This shows that:",
+      "options": [
+        "the active site is irrelevant to catalysis",
+        "inhibitors are actually substrates",
+        "enzymes are lipid molecules",
+        "a shape change can alter the active site"
+      ],
+      "correctAnswer": "a shape change can alter the active site"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why does feedback inhibition require an allosteric site?",
+      "options": [
+        "The end product binds there and changes the active site.",
+        "The end product binds directly to the substrate molecule.",
+        "The active site is destroyed by the product.",
+        "The enzyme is converted into the product."
+      ],
+      "correctAnswer": "The end product binds there and changes the active site."
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "In an experiment, pH is varied while temperature and substrate are fixed. The dependent variable is:",
+      "options": [
+        "the enzyme concentration",
+        "the identity of the substrate",
+        "enzyme activity",
+        "the DNA sequence"
+      ],
+      "correctAnswer": "enzyme activity"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A student claims that enzymes can work at any pH. Which evidence refutes this claim?",
+      "options": [
+        "Enzymes are proteins.",
+        "Substrates are available in the cell.",
+        "Enzymes are catalysts.",
+        "Activity drops outside optimum pH."
+      ],
+      "correctAnswer": "Activity drops outside optimum pH."
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Why does radiation reduce enzyme activity?",
+      "options": [
+        "It provides extra substrate molecules.",
+        "It damages protein structure.",
+        "It raises the pH to the optimum.",
+        "It converts enzymes into products."
+      ],
+      "correctAnswer": "It damages protein structure."
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A cell produces an excess of an end product. Feedback inhibition will:",
+      "options": [
+        "speed up the pathway further",
+        "have no effect on the pathway",
+        "destroy the enzyme permanently",
+        "slow the pathway producing it"
+      ],
+      "correctAnswer": "slow the pathway producing it"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which set of conditions would give the highest enzyme activity?",
+      "options": [
+        "high temperature and extreme pH",
+        "low temperature and no substrate",
+        "optimum temperature and optimum pH",
+        "boiling temperature and strong acid"
+      ],
+      "correctAnswer": "optimum temperature and optimum pH"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Why is the optimum temperature different for different enzymes?",
+      "options": [
+        "All enzymes have exactly the same structure.",
+        "Temperature never affects protein structure.",
+        "Substrates determine the enzyme's amino acid sequence.",
+        "Each enzyme has a characteristic stable structure."
+      ],
+      "correctAnswer": "Each enzyme has a characteristic stable structure."
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "An enzyme loses activity when salt concentration is very high. The most likely reason is that high salt:",
+      "options": [
+        "acts as a substrate for the enzyme",
+        "disrupts weak bonds and enzyme shape",
+        "adds new amino acids to the enzyme",
+        "increases the activation energy to zero"
+      ],
+      "correctAnswer": "disrupts weak bonds and enzyme shape"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why is feedback inhibition usually reversible?",
+      "options": [
+        "The product permanently destroys the enzyme.",
+        "The product changes the DNA sequence.",
+        "The product binds weakly and can dissociate.",
+        "The product removes the active site permanently."
+      ],
+      "correctAnswer": "The product binds weakly and can dissociate."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which experimental design best tests the effect of temperature on enzyme activity?",
+      "options": [
+        "Vary enzyme, substrate, and pH all at once.",
+        "Use different enzymes at different pH values.",
+        "Measure only the color of the product.",
+        "Keep other variables fixed; vary temperature."
+      ],
+      "correctAnswer": "Keep other variables fixed; vary temperature."
+    }
+  ]
+}

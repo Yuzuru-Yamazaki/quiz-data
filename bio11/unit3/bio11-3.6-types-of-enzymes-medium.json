@@ -1,0 +1,197 @@
+{
+  "title": "3.6 Types of Enzymes",
+  "description": "Structural classification and the six basic enzyme classes. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "types of enzymes",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Which enzyme class joins two molecules with hydrolysis of ATP's diphosphate bond?",
+      "options": [
+        "lyases",
+        "hydrolases",
+        "isomerases",
+        "ligases"
+      ],
+      "correctAnswer": "ligases"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Which class transfers a methyl group from a donor to an acceptor?",
+      "options": [
+        "transferases",
+        "oxidoreductases",
+        "hydrolases",
+        "ligases"
+      ],
+      "correctAnswer": "transferases"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Which class converts one isomer of a molecule into another isomer?",
+      "options": [
+        "ligases",
+        "hydrolases",
+        "isomerases",
+        "oxidoreductases"
+      ],
+      "correctAnswer": "isomerases"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which class breaks a chemical bond using water?",
+      "options": [
+        "lyases",
+        "ligases",
+        "isomerases",
+        "hydrolases"
+      ],
+      "correctAnswer": "hydrolases"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which class removes electrons from one molecule and adds them to another?",
+      "options": [
+        "transferase enzymes",
+        "hydrolases",
+        "isomerases",
+        "oxidoreductases"
+      ],
+      "correctAnswer": "oxidoreductases"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "A holoenzyme contains:",
+      "options": [
+        "protein and cofactor",
+        "only protein molecules",
+        "only lipid molecules",
+        "only DNA molecules"
+      ],
+      "correctAnswer": "protein and cofactor"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "An apoenzyme by itself is:",
+      "options": [
+        "inactive",
+        "fully active",
+        "a coenzyme",
+        "a metal ion"
+      ],
+      "correctAnswer": "inactive"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A metal ion firmly attached to an enzyme is called a:",
+      "options": [
+        "coenzyme molecule",
+        "prosthetic group",
+        "substrate",
+        "product"
+      ],
+      "correctAnswer": "prosthetic group"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A vitamin B complex loosely attached to an enzyme is called a:",
+      "options": [
+        "prosthetic group",
+        "substrate",
+        "coenzyme",
+        "inhibitor"
+      ],
+      "correctAnswer": "coenzyme"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Why do some enzymes require cofactors?",
+      "options": [
+        "The cofactor is the substrate of the reaction.",
+        "The cofactor replaces the protein part.",
+        "The cofactor is the final product.",
+        "It helps the enzyme catalyze the reaction."
+      ],
+      "correctAnswer": "It helps the enzyme catalyze the reaction."
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which structural breakdown is correct?",
+      "options": [
+        "apoenzyme → holoenzyme + cofactor",
+        "holoenzyme → apoenzyme + cofactor",
+        "cofactor → apoenzyme + holoenzyme",
+        "substrate → enzyme + product"
+      ],
+      "correctAnswer": "holoenzyme → apoenzyme + cofactor"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which class would catalyze the reaction A– + B → A + B–?",
+      "options": [
+        "transferase class",
+        "hydrolase",
+        "oxidoreductase",
+        "ligase"
+      ],
+      "correctAnswer": "oxidoreductase"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which class would catalyze the addition of water to break a peptide bond?",
+      "options": [
+        "ligase",
+        "isomerase",
+        "oxidoreductase",
+        "hydrolase"
+      ],
+      "correctAnswer": "hydrolase"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which class would catalyze the joining of two DNA fragments?",
+      "options": [
+        "lyase",
+        "hydrolase",
+        "isomerase",
+        "ligase"
+      ],
+      "correctAnswer": "ligase"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which class is named for cleaving bonds without using water or oxidation?",
+      "options": [
+        "hydrolases",
+        "oxidoreductases",
+        "lyases",
+        "ligases"
+      ],
+      "correctAnswer": "lyases"
+    }
+  ]
+}

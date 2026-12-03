@@ -1,0 +1,197 @@
+{
+  "title": "3.1 What Are Enzymes?",
+  "description": "Enzyme definitions, activation energy and metabolism. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "what are enzymes",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "In an experiment, substrate concentration is high and enzyme concentration is fixed. The rate rises and then plateaus. The best explanation is that:",
+      "options": [
+        "all active sites are saturated",
+        "the enzyme has denatured immediately",
+        "the substrate has changed into enzyme",
+        "the activation energy has increased"
+      ],
+      "correctAnswer": "all active sites are saturated"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why can a small amount of enzyme convert a large amount of substrate?",
+      "options": [
+        "The enzyme is consumed in stoichiometric amounts.",
+        "The enzyme is regenerated each cycle.",
+        "The substrate is converted into more enzyme.",
+        "The enzyme increases in amount during the reaction."
+      ],
+      "correctAnswer": "The enzyme is regenerated each cycle."
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A mutation changes the shape of an enzyme's active site. The most likely effect is that:",
+      "options": [
+        "the enzyme becomes a carbohydrate",
+        "the activation energy rises to infinity",
+        "substrate binding is reduced or lost",
+        "the enzyme is converted into a product"
+      ],
+      "correctAnswer": "substrate binding is reduced or lost"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which change would most directly reduce the rate of an enzyme-catalyzed reaction in a cell?",
+      "options": [
+        "adding more substrate than the enzyme can use",
+        "maintaining the optimum pH for the enzyme",
+        "maintaining the optimum temperature for the enzyme",
+        "a competitive inhibitor occupying the active sites"
+      ],
+      "correctAnswer": "a competitive inhibitor occupying the active sites"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "An enzyme is active at 25 °C but stops working after being heated to 80 °C. The most likely reason is that:",
+      "options": [
+        "denaturation has altered the active site shape",
+        "the substrate has evaporated from the mixture",
+        "the enzyme has been converted into a product",
+        "the activation energy of the reaction disappeared"
+      ],
+      "correctAnswer": "denaturation has altered the active site shape"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "In the sequence E + S ⇄ ES → E + P, what does ES represent?",
+      "options": [
+        "free enzyme without any substrate",
+        "the final product of the reaction",
+        "an enzyme permanently denatured",
+        "the enzyme-substrate complex"
+      ],
+      "correctAnswer": "the enzyme-substrate complex"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Product formation stops while substrate is still present. Which conclusion is valid?",
+      "options": [
+        "The substrate has been completely used up.",
+        "The enzyme has become a product.",
+        "The reaction never needed activation energy.",
+        "The enzyme may be inhibited or denatured."
+      ],
+      "correctAnswer": "The enzyme may be inhibited or denatured."
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Why is the statement \"enzymes provide energy for reactions\" misleading?",
+      "options": [
+        "Enzymes lower activation energy, not donate it.",
+        "Enzymes produce ATP directly from substrates.",
+        "Enzymes raise the activation energy of reactions.",
+        "Enzymes are energy-rich lipid molecules."
+      ],
+      "correctAnswer": "Enzymes lower activation energy, not donate it."
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A cell increases its synthesis of one particular enzyme. The most direct expected effect is:",
+      "options": [
+        "more reactions per unit time with substrate",
+        "substrate molecules are converted into enzymes",
+        "the activation energy of the reaction becomes zero",
+        "product formation stops because enzymes are proteins"
+      ],
+      "correctAnswer": "more reactions per unit time with substrate"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "An enzyme acts on sucrose but not on lactose. This is mainly due to:",
+      "options": [
+        "random binding of any sugar molecule",
+        "a lack of peptide bonds in the enzyme",
+        "its active site specificity",
+        "the absence of water in the reaction"
+      ],
+      "correctAnswer": "its active site specificity"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which experimental result would best support the claim that amylase converts starch to a sugar?",
+      "options": [
+        "Bread mixed with water also becomes sweet.",
+        "Bread without saliva becomes sweet over time.",
+        "Saliva alone has a sweet taste.",
+        "Sweetness appears only with saliva and bread."
+      ],
+      "correctAnswer": "Sweetness appears only with saliva and bread."
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "If an enzyme's amino acid sequence is altered, which property is most directly changed?",
+      "options": [
+        "its primary structure and function",
+        "its classification as a lipid molecule",
+        "the definition of activation energy",
+        "the genetic code of the entire cell"
+      ],
+      "correctAnswer": "its primary structure and function"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "In the pathway A → B → C, blocking the enzyme that catalyzes A → B will most likely cause:",
+      "options": [
+        "more C and less A to accumulate",
+        "no change in the amounts of A, B, or C",
+        "A accumulates and less C is made",
+        "B to be converted directly into an enzyme"
+      ],
+      "correctAnswer": "A accumulates and less C is made"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why do cells need many different enzymes rather than one universal enzyme?",
+      "options": [
+        "One enzyme cannot be recycled after use.",
+        "Enzymes are consumed in every reaction.",
+        "All substrates have identical three-dimensional shapes.",
+        "Each enzyme is specific for its substrates."
+      ],
+      "correctAnswer": "Each enzyme is specific for its substrates."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which best explains why enzymes affect reaction rate but not the nature of the products?",
+      "options": [
+        "They change substrates into new products.",
+        "They add new atoms to every product molecule.",
+        "They consume products as soon as they form.",
+        "They lower the barrier, not change products."
+      ],
+      "correctAnswer": "They lower the barrier, not change products."
+    }
+  ]
+}

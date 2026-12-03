@@ -1,0 +1,197 @@
+{
+  "title": "3.4 Enzyme Substrate Models",
+  "description": "Lock-and-key and induced-fit models plus the enzymatic transition state. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "enzyme substrate models",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "How does the induced-fit model differ from the lock-and-key model?",
+      "options": [
+        "The active site changes shape on binding.",
+        "The substrate changes into an enzyme molecule.",
+        "The enzyme is consumed during the reaction.",
+        "No enzyme-substrate complex ever forms."
+      ],
+      "correctAnswer": "The active site changes shape on binding."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "What is the main strength of the lock-and-key model?",
+      "options": [
+        "It explains substrate specificity.",
+        "It explains how enzymes are denatured.",
+        "It explains protein synthesis in detail.",
+        "It explains how mutations arise."
+      ],
+      "correctAnswer": "It explains substrate specificity."
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "In the induced-fit model, the amino acid side chains of the active site:",
+      "options": [
+        "remain completely rigid",
+        "are converted into substrates",
+        "are destroyed during binding",
+        "move around the substrate"
+      ],
+      "correctAnswer": "move around the substrate"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The transition state is best described as:",
+      "options": [
+        "the final stable product of the reaction",
+        "the highest-energy activated state",
+        "the free enzyme before substrate binding",
+        "the substrate before it enters the active site"
+      ],
+      "correctAnswer": "the highest-energy activated state"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which sequence correctly represents the catalytic cycle?",
+      "options": [
+        "E + P ⇄ ES ⇄ S + E",
+        "S + P ⇄ E + ES",
+        "E+S⇄ES⇄ES*⇄EP⇄E+P",
+        "E + S → P + P permanently"
+      ],
+      "correctAnswer": "E+S⇄ES⇄ES*⇄EP⇄E+P"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why does induced fit put the active site under strain?",
+      "options": [
+        "To help form the transition state",
+        "To destroy the enzyme after one reaction",
+        "To prevent the substrate from binding",
+        "To make the product permanently unstable"
+      ],
+      "correctAnswer": "To help form the transition state"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "In the lock-and-key model, after products form, the active site:",
+      "options": [
+        "becomes a product of the reaction",
+        "holds the substrate forever",
+        "cannot fit the changed substrate",
+        "is consumed by the substrate"
+      ],
+      "correctAnswer": "cannot fit the changed substrate"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A substrate analog fits the active site but cannot react. It will most likely:",
+      "options": [
+        "increase the reaction rate",
+        "compete with substrate",
+        "be converted into a product",
+        "activate the enzyme strongly"
+      ],
+      "correctAnswer": "compete with substrate"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Which part of the enzyme directly contacts the substrate?",
+      "options": [
+        "the entire cell membrane",
+        "the nucleus",
+        "the active site",
+        "the genetic material"
+      ],
+      "correctAnswer": "the active site"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "The ES* complex is important because it represents:",
+      "options": [
+        "the free enzyme without substrate",
+        "the final product of the reaction",
+        "a cofactor bound to the enzyme",
+        "the activated transition state"
+      ],
+      "correctAnswer": "the activated transition state"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "How do enzymes lower activation energy?",
+      "options": [
+        "They add energy directly to the products.",
+        "They raise the energy barrier of the reaction.",
+        "They stabilize the transition state.",
+        "They remove substrates from the active site."
+      ],
+      "correctAnswer": "They stabilize the transition state."
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which model better explains why some enzymes can act on slightly different substrates?",
+      "options": [
+        "the induced-fit model",
+        "the lock-and-key model",
+        "neither model explains it",
+        "both models deny any flexibility"
+      ],
+      "correctAnswer": "the induced-fit model"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "An enzyme's active site is complementary to its substrate. This observation supports:",
+      "options": [
+        "the lock-and-key model",
+        "the induced-fit model only",
+        "the idea that enzymes are lipids",
+        "the idea that substrates are enzymes"
+      ],
+      "correctAnswer": "the lock-and-key model"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "In the catalytic cycle, the enzyme-product complex is represented as:",
+      "options": [
+        "ES",
+        "ES*",
+        "E",
+        "EP"
+      ],
+      "correctAnswer": "EP"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "What is the role of the transition state in catalysis?",
+      "options": [
+        "It is the final stable product of the reaction.",
+        "It is the free enzyme before binding.",
+        "It is a storage form of substrate.",
+        "It is the unstable state before product."
+      ],
+      "correctAnswer": "It is the unstable state before product."
+    }
+  ]
+}

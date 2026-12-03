@@ -1,0 +1,197 @@
+{
+  "title": "3.9 Applications of Enzymes in Industry",
+  "description": "Industrial uses of enzymes and their benefits. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "applications of enzymes",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Why are enzymes often preferred over inorganic catalysts in industry?",
+      "options": [
+        "They act in mild conditions and are specific.",
+        "They are always cheaper than other catalysts.",
+        "They never denature under any conditions.",
+        "They are inorganic molecules."
+      ],
+      "correctAnswer": "They act in mild conditions and are specific."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Which enzyme would you add to remove a grass stain rich in protein?",
+      "options": [
+        "amylase",
+        "lipase",
+        "protease",
+        "cellulase"
+      ],
+      "correctAnswer": "protease"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Which enzyme would you add to remove a greasy stain?",
+      "options": [
+        "protease",
+        "amylase",
+        "ligase",
+        "lipase"
+      ],
+      "correctAnswer": "lipase"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which enzyme would you add to remove a starchy stain?",
+      "options": [
+        "protease",
+        "amylase",
+        "lipase",
+        "rennin"
+      ],
+      "correctAnswer": "amylase"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which enzyme combination is used to clarify fruit juices?",
+      "options": [
+        "protease and lipase",
+        "rennin and papain",
+        "cellulase + pectinase",
+        "ligase and polymerase"
+      ],
+      "correctAnswer": "cellulase + pectinase"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which enzyme improves beer filtration in the brewing industry?",
+      "options": [
+        "papain",
+        "rennin",
+        "betaglucanase",
+        "trypsin enzyme"
+      ],
+      "correctAnswer": "betaglucanase"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which enzyme hydrolyzes protein during cheese manufacture?",
+      "options": [
+        "amylase",
+        "lipase",
+        "cellulase",
+        "rennin"
+      ],
+      "correctAnswer": "rennin"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which enzyme is used to tenderize meat?",
+      "options": [
+        "rennin",
+        "betaglucanase",
+        "ligase",
+        "papain"
+      ],
+      "correctAnswer": "papain"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Which enzymes are used to create recombinant DNA?",
+      "options": [
+        "lipase, amylase, and protease",
+        "rennin, papain, and trypsin",
+        "cellulase + pectinase",
+        "nuclease, ligase, polymerase"
+      ],
+      "correctAnswer": "nuclease, ligase, polymerase"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Enzymes added to animal feed mainly improve:",
+      "options": [
+        "the color and flavor of the feed",
+        "the shelf life of the packaging",
+        "digestibility and nutrient use",
+        "the weight of the feed bag"
+      ],
+      "correctAnswer": "digestibility and nutrient use"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Mannanase is used in biological detergents to remove stains from:",
+      "options": [
+        "guar gum",
+        "lactose in milk",
+        "cellulose in cotton",
+        "protein in blood"
+      ],
+      "correctAnswer": "guar gum"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Cellulases break down cellulose into sugars that can be:",
+      "options": [
+        "converted into proteins",
+        "fermented to produce ethanol",
+        "converted directly into lipids",
+        "used unchanged as vitamins"
+      ],
+      "correctAnswer": "fermented to produce ethanol"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Ligninase is used in biofuel production mainly to:",
+      "options": [
+        "clarify fruit juice",
+        "tenderize meat",
+        "pretreat biomass",
+        "make cheese"
+      ],
+      "correctAnswer": "pretreat biomass"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which industry uses enzymes in the production of drugs and antibiotics?",
+      "options": [
+        "pharmaceutical industry",
+        "the construction industry",
+        "the mining industry",
+        "the automotive industry"
+      ],
+      "correctAnswer": "pharmaceutical industry"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Why is microbial fermentation important for industrial enzyme production?",
+      "options": [
+        "It converts enzymes into inorganic catalysts.",
+        "It eliminates the need for any enzymes.",
+        "It produces only DNA molecules.",
+        "It provides a controllable enzyme supply."
+      ],
+      "correctAnswer": "It provides a controllable enzyme supply."
+    }
+  ]
+}

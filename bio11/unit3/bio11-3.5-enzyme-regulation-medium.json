@@ -1,0 +1,197 @@
+{
+  "title": "3.5 Enzyme Regulation",
+  "description": "Allosteric enzymes, covalent modification and enzyme inhibition. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "enzyme regulation",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Why does an allosteric effector change enzyme activity?",
+      "options": [
+        "It changes enzyme conformation.",
+        "It directly becomes the substrate.",
+        "It permanently destroys the active site.",
+        "It removes amino acids from the enzyme."
+      ],
+      "correctAnswer": "It changes enzyme conformation."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Where does a competitive inhibitor bind?",
+      "options": [
+        "the active site",
+        "the allosteric site",
+        "the reaction product",
+        "the coenzyme"
+      ],
+      "correctAnswer": "the active site"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "How can the effect of a competitive inhibitor be reduced?",
+      "options": [
+        "by decreasing the substrate concentration",
+        "by boiling the enzyme first",
+        "by adding more of the inhibitor",
+        "by increasing the substrate concentration"
+      ],
+      "correctAnswer": "by increasing the substrate concentration"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which type of inhibitor binds only to the enzyme-substrate complex?",
+      "options": [
+        "competitive",
+        "noncompetitive",
+        "uncompetitive",
+        "irreversible"
+      ],
+      "correctAnswer": "uncompetitive"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A noncompetitive inhibitor decreases enzyme efficacy by:",
+      "options": [
+        "competing for the active site",
+        "binding enzyme despite substrate",
+        "destroying the substrate molecules",
+        "increasing substrate binding"
+      ],
+      "correctAnswer": "binding enzyme despite substrate"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Phosphorylation regulates enzymes by:",
+      "options": [
+        "adding phosphate groups",
+        "removing all amino acids from the enzyme",
+        "breaking every peptide bond",
+        "adding DNA to the enzyme"
+      ],
+      "correctAnswer": "adding phosphate groups"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Covalent modification of enzymes is catalyzed by:",
+      "options": [
+        "DNA molecules",
+        "ribosomes only",
+        "other enzymes",
+        "lipid bilayers"
+      ],
+      "correctAnswer": "other enzymes"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Why is enzyme regulation important for a cell?",
+      "options": [
+        "It makes all enzymes permanently inactive.",
+        "It matches activity to cell needs.",
+        "It prevents substrates from entering cells.",
+        "It destroys products as soon as they form."
+      ],
+      "correctAnswer": "It matches activity to cell needs."
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "An allosteric enzyme has two important binding sites. They are the:",
+      "options": [
+        "active and allosteric sites",
+        "active site and inactive site",
+        "protein site and lipid site",
+        "DNA site and RNA site"
+      ],
+      "correctAnswer": "active and allosteric sites"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "An effector that increases enzyme activity is called an:",
+      "options": [
+        "inhibitor",
+        "substrate",
+        "product",
+        "activator"
+      ],
+      "correctAnswer": "activator"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "An effector that decreases enzyme activity is called an:",
+      "options": [
+        "activator",
+        "substrate",
+        "coenzyme",
+        "inhibitor"
+      ],
+      "correctAnswer": "inhibitor"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which is the most frequent regulatory modification in cells?",
+      "options": [
+        "methylation of DNA",
+        "protein phosphorylation",
+        "glycosylation of lipids",
+        "hydrolysis of ATP"
+      ],
+      "correctAnswer": "protein phosphorylation"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A molecule that binds to an enzyme and blocks its activity is an:",
+      "options": [
+        "activator",
+        "substrate",
+        "inhibitor",
+        "coenzyme"
+      ],
+      "correctAnswer": "inhibitor"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why is irreversible inhibition considered permanent?",
+      "options": [
+        "The inhibitor binds only noncovalently.",
+        "The inhibitor is actually a substrate.",
+        "The inhibitor increases enzyme activity.",
+        "The inhibitor cannot be easily removed."
+      ],
+      "correctAnswer": "The inhibitor cannot be easily removed."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Feedback inhibition occurs when:",
+      "options": [
+        "the substrate activates the enzyme",
+        "the enzyme becomes the product",
+        "the cell removes all of its enzymes",
+        "end product inhibits an enzyme"
+      ],
+      "correctAnswer": "end product inhibits an enzyme"
+    }
+  ]
+}

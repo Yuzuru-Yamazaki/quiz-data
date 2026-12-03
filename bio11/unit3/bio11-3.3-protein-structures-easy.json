@@ -1,0 +1,197 @@
+{
+  "title": "3.3 Protein Structures",
+  "description": "Primary, secondary, tertiary and quaternary protein structure. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "protein structures",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Proteins are polymers made of:",
+      "options": [
+        "nucleotides",
+        "amino acids",
+        "fatty acids",
+        "monosaccharides"
+      ],
+      "correctAnswer": "amino acids"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Amino acids in a protein are joined together by:",
+      "options": [
+        "hydrogen bonds only",
+        "ionic bonds only",
+        "glycosidic bonds",
+        "peptide bonds"
+      ],
+      "correctAnswer": "peptide bonds"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "The sequence of amino acids in a polypeptide chain is its:",
+      "options": [
+        "primary structure",
+        "secondary structure level",
+        "tertiary structure",
+        "quaternary structure"
+      ],
+      "correctAnswer": "primary structure"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The α-helix and β-pleated sheet are examples of:",
+      "options": [
+        "primary structure",
+        "tertiary structure",
+        "secondary structure",
+        "quaternary structure"
+      ],
+      "correctAnswer": "secondary structure"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "The three-dimensional shape of a single folded polypeptide chain is its:",
+      "options": [
+        "primary structure",
+        "tertiary structure",
+        "secondary structure level",
+        "quaternary structure"
+      ],
+      "correctAnswer": "tertiary structure"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "The arrangement of multiple folded protein subunits is called:",
+      "options": [
+        "primary structure",
+        "secondary structure level",
+        "tertiary structure",
+        "quaternary level"
+      ],
+      "correctAnswer": "quaternary level"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Hemoglobin is an example of a protein that shows:",
+      "options": [
+        "quaternary structure",
+        "only primary structure",
+        "only secondary structure",
+        "no folded structure"
+      ],
+      "correctAnswer": "quaternary structure"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which bond directly forms the primary structure of a protein?",
+      "options": [
+        "hydrogen bond",
+        "disulfide bond",
+        "peptide bond",
+        "ionic bond"
+      ],
+      "correctAnswer": "peptide bond"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Which interaction is most important in forming secondary structure?",
+      "options": [
+        "ionic bonds between subunits",
+        "hydrogen bonding of the backbone",
+        "covalent bonds with DNA",
+        "peptide bonds between side chains"
+      ],
+      "correctAnswer": "hydrogen bonding of the backbone"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "The α-helix is best described as:",
+      "options": [
+        "a flat extended sheet",
+        "a branched carbohydrate chain",
+        "a double-stranded nucleic acid",
+        "a right-handed coiled strand"
+      ],
+      "correctAnswer": "a right-handed coiled strand"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "The β-pleated sheet consists of:",
+      "options": [
+        "strands lying side by side",
+        "a single tightly coiled strand",
+        "globular protein subunits",
+        "nucleotide base pairs"
+      ],
+      "correctAnswer": "strands lying side by side"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Proteins with more than 50 amino acids are usually called:",
+      "options": [
+        "peptides",
+        "nucleotides",
+        "polypeptides",
+        "monosaccharides"
+      ],
+      "correctAnswer": "polypeptides"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "How many standard amino acids do cells use to build proteins?",
+      "options": [
+        "10",
+        "20",
+        "50",
+        "64"
+      ],
+      "correctAnswer": "20"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "How many of the 20 amino acids does the human body synthesize?",
+      "options": [
+        "5",
+        "20",
+        "50",
+        "10"
+      ],
+      "correctAnswer": "10"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "The tertiary structure of a protein is stabilized mainly by interactions between:",
+      "options": [
+        "amino acid side chains",
+        "peptide bonds only",
+        "DNA bases",
+        "water molecules and ions"
+      ],
+      "correctAnswer": "amino acid side chains"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "3.2 Properties and Functions of Enzymes",
+  "description": "Physical and chemical properties plus the functions of enzymes. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "properties and functions",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Why does boiling an enzyme stop its activity?",
+      "options": [
+        "The substrate evaporates from the mixture.",
+        "Denaturation destroys active site shape.",
+        "The enzyme is converted into a substrate.",
+        "The pH of the solution becomes optimum."
+      ],
+      "correctAnswer": "Denaturation destroys active site shape."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "An enzyme is placed in a very acidic solution. Its activity most likely:",
+      "options": [
+        "decreases because the active site is altered",
+        "increases because acid activates all enzymes",
+        "stays the same because pH has no effect",
+        "increases because the substrate becomes smaller"
+      ],
+      "correctAnswer": "decreases because the active site is altered"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Which enzyme-substrate pair is correctly matched?",
+      "options": [
+        "lipase and protein",
+        "protease and lactose",
+        "amylase and starch",
+        "lactase and fat"
+      ],
+      "correctAnswer": "amylase and starch"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which enzyme-product pair is correctly matched?",
+      "options": [
+        "lactase: glucose + galactose",
+        "amylase and free amino acids",
+        "protease and fatty acids",
+        "lipase and maltose"
+      ],
+      "correctAnswer": "lactase: glucose + galactose"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A competitive inhibitor slows a reaction mainly by:",
+      "options": [
+        "binding to the reaction product",
+        "occupying the enzyme's active site",
+        "denaturing the DNA of the cell",
+        "increasing the substrate concentration"
+      ],
+      "correctAnswer": "occupying the enzyme's active site"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which property allows an enzyme to catalyze both forward and reverse reactions?",
+      "options": [
+        "reversibility",
+        "colloidal nature",
+        "precipitation",
+        "molecular weight"
+      ],
+      "correctAnswer": "reversibility"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Why is enzyme specificity important in metabolism?",
+      "options": [
+        "It makes every reaction proceed at the same rate.",
+        "It removes the need for substrates in cells.",
+        "It stops enzymes acting on unrelated substrates.",
+        "It increases the activation energy of reactions."
+      ],
+      "correctAnswer": "It stops enzymes acting on unrelated substrates."
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A patient's blood shows an unusually high level of an enzyme. According to the textbook, enzymes can be:",
+      "options": [
+        "markers of certain disease states",
+        "sources of genetic material",
+        "inorganic industrial catalysts",
+        "structural lipids of the membrane"
+      ],
+      "correctAnswer": "markers of certain disease states"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Which is an example of group specificity?",
+      "options": [
+        "An enzyme acting on one chemical group.",
+        "An enzyme acting on every molecule it meets.",
+        "An enzyme acting only on a metal ion.",
+        "An enzyme acting on an entire organ system."
+      ],
+      "correctAnswer": "An enzyme acting on one chemical group."
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which is an example of bond specificity?",
+      "options": [
+        "An enzyme acting on any bond it encounters.",
+        "An enzyme acting on one chemical bond.",
+        "An enzyme acting on a whole organ system.",
+        "An enzyme acting only on water molecules."
+      ],
+      "correctAnswer": "An enzyme acting on one chemical bond."
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Enzymes can be much more efficient than inorganic catalysts because enzymes:",
+      "options": [
+        "orient substrates precisely at active sites",
+        "are consumed faster than inorganic catalysts",
+        "have no activation energy to overcome",
+        "are smaller than individual atoms"
+      ],
+      "correctAnswer": "orient substrates precisely at active sites"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Why does enzyme activity level off at very high substrate concentrations?",
+      "options": [
+        "The substrate begins to destroy the enzyme.",
+        "The activation energy rises without limit.",
+        "The enzyme active sites become saturated.",
+        "The enzyme is converted into a product."
+      ],
+      "correctAnswer": "The enzyme active sites become saturated."
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which statement about denaturation is correct?",
+      "options": [
+        "It always increases enzyme activity.",
+        "It is fully reversed by simply cooling.",
+        "Heavy metals and high salt can cause it.",
+        "It changes the substrate into a new enzyme."
+      ],
+      "correctAnswer": "Heavy metals and high salt can cause it."
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "A detergent containing protease is designed mainly to remove:",
+      "options": [
+        "protein-based stains",
+        "starch-based stains only",
+        "fat-based stains only",
+        "mineral deposits only"
+      ],
+      "correctAnswer": "protein-based stains"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which observation best demonstrates enzyme specificity?",
+      "options": [
+        "Lactase acts on lactose, not starch.",
+        "Lactase acts on every sugar equally well.",
+        "Protease acts on lactose in milk.",
+        "Amylase acts on proteins in bread."
+      ],
+      "correctAnswer": "Lactase acts on lactose, not starch."
+    }
+  ]
+}

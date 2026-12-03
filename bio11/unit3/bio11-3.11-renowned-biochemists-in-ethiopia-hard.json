@@ -1,0 +1,197 @@
+{
+  "title": "3.11 Renowned Biochemists in Ethiopia",
+  "description": "The work of biochemists and the scope of biochemistry. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "biochemists",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A herbicide is found to inhibit a plant enzyme. Which conclusion is best supported?",
+      "options": [
+        "The herbicide is a protein molecule.",
+        "The plant contains no working enzymes at all.",
+        "It may block a specific biochemical pathway.",
+        "The herbicide is a gene from the plant."
+      ],
+      "correctAnswer": "It may block a specific biochemical pathway."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A drug reduces cancer cell growth by blocking DNA synthesis. Which process is directly affected?",
+      "options": [
+        "photosynthesis",
+        "digestion of proteins",
+        "DNA replication",
+        "gas exchange in leaves"
+      ],
+      "correctAnswer": "DNA replication"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Why must a biochemist use controlled experiments?",
+      "options": [
+        "to make the results more colorful",
+        "to avoid measuring anything at all",
+        "to eliminate every variable at once in one step",
+        "to link chemical changes to observed effects"
+      ],
+      "correctAnswer": "to link chemical changes to observed effects"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A biochemist discovers a new protein in cells. Which sequence of work is most logical?",
+      "options": [
+        "build a bridge, then classify nearby rocks",
+        "observe stars, then measure their orbits",
+        "map the rocks, then date the fossils",
+        "isolate, analyze, then test its function"
+      ],
+      "correctAnswer": "isolate, analyze, then test its function"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A food additive causes a rise in a liver enzyme. What is the best interpretation?",
+      "options": [
+        "The additive is definitely a protein.",
+        "The liver contains no active enzymes at all.",
+        "The additive is a vitamin supplement.",
+        "The additive may affect liver biochemistry."
+      ],
+      "correctAnswer": "The additive may affect liver biochemistry."
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which finding would most strongly suggest that a compound is toxic?",
+      "options": [
+        "It dissolves easily in water at room temperature.",
+        "It slightly increases the normal activity of enzymes.",
+        "It has no measurable effect on cells at all.",
+        "It damages macromolecules and reduces enzyme action."
+      ],
+      "correctAnswer": "It damages macromolecules and reduces enzyme action."
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Why is biochemistry central to understanding genetic diseases?",
+      "options": [
+        "Genetic diseases are caused by rocks and minerals.",
+        "Genetic diseases are caused by bad weather.",
+        "Genetic diseases are caused by bridges.",
+        "They often involve altered proteins or enzymes."
+      ],
+      "correctAnswer": "They often involve altered proteins or enzymes."
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A biochemist studies how a plant responds to a herbicide at the molecular level. The focus is:",
+      "options": [
+        "planetary motion and orbits",
+        "rock formation and dating",
+        "bridge design and construction planning",
+        "gene expression and enzyme activity"
+      ],
+      "correctAnswer": "gene expression and enzyme activity"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Why should the effects of a new medicine be carefully recorded?",
+      "options": [
+        "to determine its exact color and flavor",
+        "to set its market price and expected profit",
+        "to design its packaging and brand logo",
+        "to check its safety and biological effects"
+      ],
+      "correctAnswer": "to check its safety and biological effects"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A researcher compares enzyme levels in healthy and diseased tissue. This is:",
+      "options": [
+        "astronomical observation",
+        "detailed geological mapping",
+        "structural engineering",
+        "a biochemical comparison"
+      ],
+      "correctAnswer": "a biochemical comparison"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Why might a biochemist study immune system proteins?",
+      "options": [
+        "to classify rocks by their hardness and color",
+        "to predict major earthquakes and tsunamis",
+        "to design stronger and safer buildings",
+        "to understand how the body fights disease"
+      ],
+      "correctAnswer": "to understand how the body fights disease"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which result would support a claim that a compound affects gene expression?",
+      "options": [
+        "a change in the compound's color",
+        "a change in its container or label",
+        "a change in its market price",
+        "changes in RNA or protein levels"
+      ],
+      "correctAnswer": "changes in RNA or protein levels"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A biochemist is asked to assess a new food additive. The most relevant test is its:",
+      "options": [
+        "taste and smell only",
+        "color and appearance only",
+        "packaging and label design only",
+        "effect on cells and toxicity"
+      ],
+      "correctAnswer": "effect on cells and toxicity"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why does biochemistry often use model organisms?",
+      "options": [
+        "Because model organisms are made of solid rock.",
+        "Because they have no cells at all.",
+        "Because they are easier to build.",
+        "To study processes shared across species."
+      ],
+      "correctAnswer": "To study processes shared across species."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A drug inhibits a viral enzyme but not human enzymes. This suggests that the drug is:",
+      "options": [
+        "a human enzyme itself",
+        "selective for the viral enzyme",
+        "a gene from the virus",
+        "without a molecular target at all"
+      ],
+      "correctAnswer": "selective for the viral enzyme"
+    }
+  ]
+}

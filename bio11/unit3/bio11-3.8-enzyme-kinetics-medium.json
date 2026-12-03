@@ -1,0 +1,197 @@
+{
+  "title": "3.8 Enzyme Kinetics",
+  "description": "Reaction rates, the Michaelis-Menten model, Vmax and Km. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "enzyme kinetics",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "As substrate concentration increases from a low level, the reaction rate initially:",
+      "options": [
+        "increases",
+        "decreases",
+        "stays at zero",
+        "becomes negative"
+      ],
+      "correctAnswer": "increases"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "At very high substrate concentration, the reaction rate approaches:",
+      "options": [
+        "zero",
+        "Km",
+        "Vmax",
+        "infinity"
+      ],
+      "correctAnswer": "Vmax"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Km is the substrate concentration at which the reaction rate is:",
+      "options": [
+        "equal to Vmax",
+        "zero",
+        "double Vmax",
+        "half of Vmax"
+      ],
+      "correctAnswer": "half of Vmax"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A low Km value generally indicates:",
+      "options": [
+        "low enzyme affinity for substrate",
+        "high affinity for substrate",
+        "the absence of any enzyme",
+        "the absence of any substrate"
+      ],
+      "correctAnswer": "high affinity for substrate"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A high Km value generally indicates:",
+      "options": [
+        "higher enzyme affinity for substrate",
+        "the maximum reaction rate",
+        "lower enzyme affinity for substrate",
+        "that no reaction occurs"
+      ],
+      "correctAnswer": "lower enzyme affinity for substrate"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "If enzyme concentration increases while substrate is saturating, Vmax:",
+      "options": [
+        "decreases",
+        "increases",
+        "stays the same",
+        "becomes zero"
+      ],
+      "correctAnswer": "increases"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "The Michaelis-Menten equation relates reaction rate to:",
+      "options": [
+        "temperature only",
+        "pH only",
+        "enzyme color only",
+        "substrate level"
+      ],
+      "correctAnswer": "substrate level"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Why does the reaction rate plateau at high substrate concentration?",
+      "options": [
+        "The substrate becomes an inhibitor.",
+        "The enzymes become saturated.",
+        "The enzymes are destroyed by the substrate.",
+        "The pH changes automatically."
+      ],
+      "correctAnswer": "The enzymes become saturated."
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The initial rate is measured:",
+      "options": [
+        "after the reaction reaches equilibrium",
+        "at the end of the reaction",
+        "after the enzyme is denatured",
+        "before product accumulates"
+      ],
+      "correctAnswer": "before product accumulates"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A competitive inhibitor affects enzyme kinetics by:",
+      "options": [
+        "decreasing Vmax",
+        "increases Km",
+        "increasing Vmax",
+        "decreasing Km"
+      ],
+      "correctAnswer": "increases Km"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "A noncompetitive inhibitor affects enzyme kinetics mainly by:",
+      "options": [
+        "increasing Vmax",
+        "decreasing Km",
+        "decreasing Vmax",
+        "changing substrate amount"
+      ],
+      "correctAnswer": "decreasing Vmax"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which equation describes Michaelis-Menten kinetics?",
+      "options": [
+        "V1 = Km[S] / (Vmax + [S])",
+        "Vmax = V1[S] / (Km + [S])",
+        "Km = Vmax[S] / (V1 + [S])",
+        "V1 = Vmax[S] / (Km + [S])"
+      ],
+      "correctAnswer": "V1 = Vmax[S] / (Km + [S])"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "If [S] equals Km, then V1 equals:",
+      "options": [
+        "Vmax value",
+        "2Vmax",
+        "zero rate",
+        "Vmax/2"
+      ],
+      "correctAnswer": "Vmax/2"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Enzyme kinetics can help determine:",
+      "options": [
+        "the color of a protein",
+        "the DNA sequence of a gene",
+        "enzyme-substrate affinity",
+        "the age of a cell"
+      ],
+      "correctAnswer": "enzyme-substrate affinity"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Why is Vmax reached only at saturating substrate concentration?",
+      "options": [
+        "The substrate becomes depleted.",
+        "The enzyme becomes denatured.",
+        "Inhibitors begin to bind.",
+        "All active sites are occupied."
+      ],
+      "correctAnswer": "All active sites are occupied."
+    }
+  ]
+}

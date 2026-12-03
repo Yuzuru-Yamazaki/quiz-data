@@ -1,0 +1,197 @@
+{
+  "title": "3.10 Malting in Ethiopian Tradition",
+  "description": "The malting process and its role in traditional Ethiopian drinks. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "malting",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A maltster wants uniform starch breakdown during steeping. What is most important?",
+      "options": [
+        "reaching sufficient grain moisture",
+        "keeping the grain completely dry",
+        "excluding all oxygen from the tank",
+        "allowing complete germination before steeping"
+      ],
+      "correctAnswer": "reaching sufficient grain moisture"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why is aeration important during steeping?",
+      "options": [
+        "It removes enzymes from the grain.",
+        "It adds starch to the grain.",
+        "It stops all germination in the grain.",
+        "It supports grain enzyme production."
+      ],
+      "correctAnswer": "It supports grain enzyme production."
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Why must germination be carefully controlled during malting?",
+      "options": [
+        "Uncontrolled growth depletes starch.",
+        "It would produce too much malt.",
+        "It would stop all enzyme production.",
+        "It would add proteins to the grain."
+      ],
+      "correctAnswer": "Uncontrolled growth depletes starch."
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Why is kilning described as drying and stabilizing rather than cooking the grain?",
+      "options": [
+        "It boils the grain in water.",
+        "It completely denatures every enzyme.",
+        "It ferments the grain into alcohol.",
+        "It dries malt while keeping enzymes."
+      ],
+      "correctAnswer": "It dries malt while keeping enzymes."
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "What is the likely consequence of kilning at an excessively high temperature?",
+      "options": [
+        "More enzymes are produced.",
+        "Starch content increases sharply.",
+        "Germination restarts in the grain.",
+        "Malt enzymes may be destroyed."
+      ],
+      "correctAnswer": "Malt enzymes may be destroyed."
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why does barley's adhering husk matter in malting?",
+      "options": [
+        "It provides most of the starch.",
+        "It protects the grain and aids processing.",
+        "It contains all of the amylase enzymes.",
+        "It prevents the grain from taking up water."
+      ],
+      "correctAnswer": "It protects the grain and aids processing."
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which sequence correctly describes traditional malting?",
+      "options": [
+        "germinating, soaking, milling",
+        "kilning, soaking, germinating",
+        "soaking, germinating, kilning",
+        "milling, fermenting, drying"
+      ],
+      "correctAnswer": "soaking, germinating, kilning"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Why is barley often preferred over other grains for making Tella?",
+      "options": [
+        "It has no enzymes at all.",
+        "It has a higher fat content.",
+        "It cannot germinate under moist conditions.",
+        "Good starch-protein ratio and husk suit it."
+      ],
+      "correctAnswer": "Good starch-protein ratio and husk suit it."
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "What is the role of protease during malting?",
+      "options": [
+        "It breaks down proteins.",
+        "It breaks down starch into sugar.",
+        "It joins DNA fragments.",
+        "It produces alcohol directly."
+      ],
+      "correctAnswer": "It breaks down proteins."
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Why are maltodextrins produced during malting?",
+      "options": [
+        "Proteins are converted into amino acids.",
+        "Lipids are converted into fatty acids.",
+        "DNA is replicated in the grain.",
+        "Starch breaks into intermediate sugars."
+      ],
+      "correctAnswer": "Starch breaks into intermediate sugars."
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "A brewer notices poor fermentation after malting. Which is a likely cause?",
+      "options": [
+        "too much enzyme activity in the malt",
+        "too much malt added to the mixture",
+        "poor starch-to-sugar conversion",
+        "too much water added during steeping"
+      ],
+      "correctAnswer": "poor starch-to-sugar conversion"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Why does malting improve grain for brewing?",
+      "options": [
+        "It increases only the fiber content.",
+        "It removes every enzyme from the malted grain.",
+        "It sterilizes the grain completely.",
+        "It triggers starch and protein modification."
+      ],
+      "correctAnswer": "It triggers starch and protein modification."
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which condition would most likely reduce malt quality?",
+      "options": [
+        "uniform water spray during germination",
+        "controlled temperature during germination",
+        "adequate airflow during steeping",
+        "uneven moisture and poor aeration"
+      ],
+      "correctAnswer": "uneven moisture and poor aeration"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why is the statement \"malting is the same as brewing\" incorrect?",
+      "options": [
+        "Malting produces alcohol directly.",
+        "Brewing only dries the grain.",
+        "Malting makes malt; brewing ferments it.",
+        "The two processes are completely identical."
+      ],
+      "correctAnswer": "Malting makes malt; brewing ferments it."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "In traditional Ethiopian malting, which grains may be used besides barley?",
+      "options": [
+        "only rice",
+        "only wheat",
+        "maize, millet, and sorghum",
+        "only oats and nothing else"
+      ],
+      "correctAnswer": "maize, millet, and sorghum"
+    }
+  ]
+}

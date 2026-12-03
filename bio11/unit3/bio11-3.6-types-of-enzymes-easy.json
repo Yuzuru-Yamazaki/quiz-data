@@ -1,0 +1,197 @@
+{
+  "title": "3.6 Types of Enzymes",
+  "description": "Structural classification and the six basic enzyme classes. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "types of enzymes",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Simple enzyme proteins are:",
+      "options": [
+        "inactive without a cofactor",
+        "active without a cofactor",
+        "made only of lipids",
+        "made only of nucleic acids"
+      ],
+      "correctAnswer": "active without a cofactor"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A conjugated protein enzyme is called a:",
+      "options": [
+        "apoenzyme",
+        "coenzyme",
+        "holoenzyme",
+        "prosthetic group"
+      ],
+      "correctAnswer": "holoenzyme"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "The protein part of a holoenzyme is the:",
+      "options": [
+        "coenzyme",
+        "prosthetic group",
+        "substrate",
+        "apoenzyme"
+      ],
+      "correctAnswer": "apoenzyme"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The non-protein part of a conjugated enzyme is the:",
+      "options": [
+        "cofactor",
+        "apoenzyme",
+        "substrate",
+        "product"
+      ],
+      "correctAnswer": "cofactor"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A cofactor that is loosely attached and is often a vitamin B complex is a:",
+      "options": [
+        "prosthetic group",
+        "coenzyme",
+        "substrate",
+        "product"
+      ],
+      "correctAnswer": "coenzyme"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "A cofactor that is firmly attached and is often a metal ion is a:",
+      "options": [
+        "coenzyme molecule",
+        "substrate",
+        "apoenzyme",
+        "prosthetic group"
+      ],
+      "correctAnswer": "prosthetic group"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Apoenzyme plus coenzyme equals:",
+      "options": [
+        "substrate",
+        "product",
+        "holoenzyme",
+        "inhibitor molecule"
+      ],
+      "correctAnswer": "holoenzyme"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "The inactive protein part of an enzyme is the:",
+      "options": [
+        "holoenzyme",
+        "coenzyme",
+        "substrate",
+        "apoenzyme"
+      ],
+      "correctAnswer": "apoenzyme"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Enzymes are classified into how many main classes?",
+      "options": [
+        "4",
+        "6",
+        "3",
+        "10"
+      ],
+      "correctAnswer": "6"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Most enzyme names end with the suffix:",
+      "options": [
+        "-ose",
+        "-ine",
+        "-ol",
+        "-ase"
+      ],
+      "correctAnswer": "-ase"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Oxidoreductases catalyze:",
+      "options": [
+        "oxidation-reduction",
+        "hydrolysis reactions",
+        "isomerization reactions",
+        "ligation reactions"
+      ],
+      "correctAnswer": "oxidation-reduction"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Transferases catalyze the:",
+      "options": [
+        "functional group transfer",
+        "transfer of electrons only",
+        "hydrolysis of bonds only",
+        "conversion of isomers"
+      ],
+      "correctAnswer": "functional group transfer"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Hydrolases catalyze:",
+      "options": [
+        "electron transfer only",
+        "group transfer",
+        "hydrolysis of bonds",
+        "isomerization"
+      ],
+      "correctAnswer": "hydrolysis of bonds"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Lyases catalyze the:",
+      "options": [
+        "hydrolysis of bonds only",
+        "oxidation of substrates only",
+        "joining of two molecules",
+        "cleavage without hydrolysis"
+      ],
+      "correctAnswer": "cleavage without hydrolysis"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Isomerases catalyze the:",
+      "options": [
+        "joining of two molecules",
+        "hydrolysis of peptide bonds",
+        "transfer of electrons",
+        "conversion of isomers"
+      ],
+      "correctAnswer": "conversion of isomers"
+    }
+  ]
+}

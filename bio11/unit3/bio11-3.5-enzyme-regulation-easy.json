@@ -1,0 +1,197 @@
+{
+  "title": "3.5 Enzyme Regulation",
+  "description": "Allosteric enzymes, covalent modification and enzyme inhibition. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "enzyme regulation",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Enzyme regulation is the control of enzyme activity by:",
+      "options": [
+        "changing the genetic code",
+        "turning enzymes on or off",
+        "destroying all enzymes in a cell",
+        "removing substrates from the cell"
+      ],
+      "correctAnswer": "turning enzymes on or off"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Enzyme regulation allows a cell to:",
+      "options": [
+        "destroy all of its enzymes permanently",
+        "remove every substrate from the cell",
+        "change its DNA sequence at will",
+        "adjust enzyme activity to its needs"
+      ],
+      "correctAnswer": "adjust enzyme activity to its needs"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Enzyme activity can be increased by a molecule called a(n):",
+      "options": [
+        "inhibitor",
+        "substrate",
+        "activator",
+        "product"
+      ],
+      "correctAnswer": "activator"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Allosteric enzymes have:",
+      "options": [
+        "no active site at all",
+        "only one binding site",
+        "no protein structure",
+        "a regulatory site"
+      ],
+      "correctAnswer": "a regulatory site"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "The site where a substrate binds is called the:",
+      "options": [
+        "allosteric site",
+        "active site",
+        "prosthetic group",
+        "coenzyme"
+      ],
+      "correctAnswer": "active site"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "The site where an effector binds is called the:",
+      "options": [
+        "active site region",
+        "peptide bond",
+        "allosteric site",
+        "product site"
+      ],
+      "correctAnswer": "allosteric site"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Effectors are best described as:",
+      "options": [
+        "large DNA molecules",
+        "membrane lipids",
+        "inorganic salts only",
+        "regulatory molecules"
+      ],
+      "correctAnswer": "regulatory molecules"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Phosphorylation is the addition of:",
+      "options": [
+        "amino acids to DNA",
+        "fatty acids to sugars",
+        "water to enzymes",
+        "phosphate groups"
+      ],
+      "correctAnswer": "phosphate groups"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Covalent modification of an enzyme involves:",
+      "options": [
+        "adding or removing groups",
+        "changing the genetic code",
+        "denaturing all cell proteins",
+        "removing water from the cell"
+      ],
+      "correctAnswer": "adding or removing groups"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "An irreversible inhibitor:",
+      "options": [
+        "temporarily blocks the enzyme",
+        "permanently blocks action",
+        "increases enzyme activity",
+        "becomes a substrate"
+      ],
+      "correctAnswer": "permanently blocks action"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "A reversible inhibitor:",
+      "options": [
+        "permanently destroys the enzyme",
+        "increases enzyme activity",
+        "binds noncovalently, can leave",
+        "acts as a substrate"
+      ],
+      "correctAnswer": "binds noncovalently, can leave"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "A competitive inhibitor binds to the:",
+      "options": [
+        "allosteric site",
+        "product",
+        "active site",
+        "DNA of the cell"
+      ],
+      "correctAnswer": "active site"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A noncompetitive inhibitor binds to the enzyme:",
+      "options": [
+        "only at the active site",
+        "only to the product",
+        "only to DNA",
+        "with substrate bound"
+      ],
+      "correctAnswer": "with substrate bound"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "An uncompetitive inhibitor binds:",
+      "options": [
+        "only to free enzyme",
+        "only to the ES complex",
+        "directly to the active site",
+        "directly to DNA"
+      ],
+      "correctAnswer": "only to the ES complex"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Regulatory enzymes are often controlled by:",
+      "options": [
+        "sunlight only",
+        "gravity only",
+        "the color of the cell membrane",
+        "substrate and effectors"
+      ],
+      "correctAnswer": "substrate and effectors"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "3.6 Types of Enzymes",
+  "description": "Structural classification and the six basic enzyme classes. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "types of enzymes",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A holoenzyme becomes inactive after its cofactor is removed. Why?",
+      "options": [
+        "The protein part becomes a substrate.",
+        "The cofactor is needed for catalysis.",
+        "The enzyme is converted into a lipid.",
+        "Water permanently destroys the active site."
+      ],
+      "correctAnswer": "The cofactor is needed for catalysis."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "An enzyme requires a metal ion for activity. The metal ion is a:",
+      "options": [
+        "an organic coenzyme",
+        "a substrate",
+        "a prosthetic group",
+        "a product"
+      ],
+      "correctAnswer": "a prosthetic group"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "An enzyme requires a loosely bound vitamin derivative for activity. This is a:",
+      "options": [
+        "prosthetic group",
+        "substrate",
+        "coenzyme",
+        "inhibitor"
+      ],
+      "correctAnswer": "coenzyme"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which statement correctly distinguishes an apoenzyme from a holoenzyme?",
+      "options": [
+        "Apoenzyme lacks a cofactor; holoenzyme has one.",
+        "Apoenzyme has a cofactor; holoenzyme lacks one.",
+        "Both are inactive protein molecules.",
+        "Both are active protein molecules with cofactors."
+      ],
+      "correctAnswer": "Apoenzyme lacks a cofactor; holoenzyme has one."
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A person lacks a vitamin needed to form an enzyme coenzyme. The most direct effect is that the enzyme:",
+      "options": [
+        "becomes a substrate molecule",
+        "cannot form an active holoenzyme",
+        "changes its DNA sequence",
+        "is converted into an inorganic catalyst"
+      ],
+      "correctAnswer": "cannot form an active holoenzyme"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which class would catalyze the transfer of an amino group between molecules?",
+      "options": [
+        "hydrolase",
+        "ligase",
+        "transferase",
+        "oxidoreductase"
+      ],
+      "correctAnswer": "transferase"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which class would catalyze the rearrangement of a molecule without changing its formula?",
+      "options": [
+        "hydrolase",
+        "oxidoreductase",
+        "ligase",
+        "isomerase"
+      ],
+      "correctAnswer": "isomerase"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which class would catalyze the hydrolysis of a glycosidic bond?",
+      "options": [
+        "ligase",
+        "lyase",
+        "isomerase",
+        "hydrolase"
+      ],
+      "correctAnswer": "hydrolase"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A reaction joins two molecules and uses ATP. The enzyme is a:",
+      "options": [
+        "hydrolase",
+        "lyase",
+        "isomerase",
+        "ligase"
+      ],
+      "correctAnswer": "ligase"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "An enzyme catalyzes A– + B → A + B–. Which class does it belong to?",
+      "options": [
+        "a transferase enzyme",
+        "oxidoreductase",
+        "hydrolase",
+        "isomerase"
+      ],
+      "correctAnswer": "oxidoreductase"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Why is the \"-ase\" suffix useful in biochemistry?",
+      "options": [
+        "It shows that the enzyme is a lipid.",
+        "It indicates the substrate of the enzyme.",
+        "It identifies a molecule as an enzyme.",
+        "It shows that the enzyme is inorganic."
+      ],
+      "correctAnswer": "It identifies a molecule as an enzyme."
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "An enzyme needs a cofactor that is tightly bound. Removing it would most likely:",
+      "options": [
+        "increase enzyme activity sharply",
+        "inactivate the enzyme",
+        "change the enzyme into a substrate",
+        "make the enzyme into a coenzyme"
+      ],
+      "correctAnswer": "inactivate the enzyme"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which enzyme class and reaction are correctly matched?",
+      "options": [
+        "Lyase: cleavage without hydrolysis or oxidation.",
+        "Ligase: hydrolysis of all chemical bonds present.",
+        "Hydrolase: joining of two molecules.",
+        "Isomerase: transfer of electrons."
+      ],
+      "correctAnswer": "Lyase: cleavage without hydrolysis or oxidation."
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why are coenzymes often derived from vitamins?",
+      "options": [
+        "Vitamins are complete protein enzymes.",
+        "Vitamins act as substrates in every reaction.",
+        "Vitamins supply groups needed for catalysis.",
+        "Vitamins are inorganic metal ions."
+      ],
+      "correctAnswer": "Vitamins supply groups needed for catalysis."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A conjugated enzyme loses its non-protein part. What remains?",
+      "options": [
+        "an active holoenzyme",
+        "a substrate molecule",
+        "an inactive apoenzyme",
+        "a final product of the reaction"
+      ],
+      "correctAnswer": "an inactive apoenzyme"
+    }
+  ]
+}

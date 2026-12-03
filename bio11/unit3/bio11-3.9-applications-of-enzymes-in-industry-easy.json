@@ -1,0 +1,197 @@
+{
+  "title": "3.9 Applications of Enzymes in Industry",
+  "description": "Industrial uses of enzymes and their benefits. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "applications of enzymes",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Enzymes are used in industries mainly because they:",
+      "options": [
+        "slow down chemical reactions",
+        "add color to products",
+        "replace all other chemicals used",
+        "speed up biochemical reactions"
+      ],
+      "correctAnswer": "speed up biochemical reactions"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Which industry uses enzymes to remove stains from clothes?",
+      "options": [
+        "the detergent industry",
+        "the construction industry",
+        "the mining industry",
+        "the automotive industry"
+      ],
+      "correctAnswer": "the detergent industry"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Protease in a biological detergent removes:",
+      "options": [
+        "starch stains only",
+        "protein stains",
+        "fat stains",
+        "rust deposits"
+      ],
+      "correctAnswer": "protein stains"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Amylase in a biological detergent removes:",
+      "options": [
+        "protein stains",
+        "fat stains",
+        "starch stains",
+        "ink stains"
+      ],
+      "correctAnswer": "starch stains"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Lipase in a biological detergent removes:",
+      "options": [
+        "protein stains only",
+        "starch stains",
+        "grass stains",
+        "fat or oil stains"
+      ],
+      "correctAnswer": "fat or oil stains"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Papain is used in cooking mainly to:",
+      "options": [
+        "tenderize meat",
+        "clarify fruit juice",
+        "make cheese",
+        "bake bread"
+      ],
+      "correctAnswer": "tenderize meat"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Rennin is used mainly in the:",
+      "options": [
+        "textile industry",
+        "dairy industry",
+        "paper industry",
+        "biofuel industry"
+      ],
+      "correctAnswer": "dairy industry"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Cellulases are used mainly in the:",
+      "options": [
+        "dairy industry",
+        "baking industry",
+        "biofuel industry",
+        "detergent industry only"
+      ],
+      "correctAnswer": "biofuel industry"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Ligninase is used in:",
+      "options": [
+        "cheese making",
+        "meat tenderizing",
+        "juice clarification",
+        "biofuel production"
+      ],
+      "correctAnswer": "biofuel production"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Trypsin is used in food processing to make:",
+      "options": [
+        "beer",
+        "cheese products only",
+        "paper",
+        "hypoallergenic foods"
+      ],
+      "correctAnswer": "hypoallergenic foods"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Pectinase is used mainly to:",
+      "options": [
+        "tenderize meat",
+        "make cheese",
+        "clarify juices",
+        "produce insulin"
+      ],
+      "correctAnswer": "clarify juices"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Betaglucanase is used in the:",
+      "options": [
+        "dairy industry",
+        "brewing industry",
+        "textile industry",
+        "paper industry"
+      ],
+      "correctAnswer": "brewing industry"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Enzymes used in molecular biology include:",
+      "options": [
+        "lipase and amylase",
+        "rennin and papain",
+        "cellulase and pectinase enzymes",
+        "DNA ligase and polymerase"
+      ],
+      "correctAnswer": "DNA ligase and polymerase"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Enzymes in washing powders break down:",
+      "options": [
+        "only pure water",
+        "only mineral salts and water",
+        "protein, starch, and fat",
+        "only DNA molecules"
+      ],
+      "correctAnswer": "protein, starch, and fat"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Most enzymes used in food processing are now obtained by:",
+      "options": [
+        "mining them from rocks",
+        "microbial fermentation",
+        "chemical synthesis only",
+        "distillation from water"
+      ],
+      "correctAnswer": "microbial fermentation"
+    }
+  ]
+}

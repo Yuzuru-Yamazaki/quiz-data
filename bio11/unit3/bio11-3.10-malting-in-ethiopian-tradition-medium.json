@@ -1,0 +1,197 @@
+{
+  "title": "3.10 Malting in Ethiopian Tradition",
+  "description": "The malting process and its role in traditional Ethiopian drinks. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "malting",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Why is water important during steeping?",
+      "options": [
+        "It adds new starch to the grain.",
+        "It removes all enzymes from the grain.",
+        "It sterilizes the grain completely.",
+        "It activates enzyme production."
+      ],
+      "correctAnswer": "It activates enzyme production."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Steeping usually takes about:",
+      "options": [
+        "4-6 days exactly",
+        "2 hours",
+        "24-48 hours",
+        "2 weeks"
+      ],
+      "correctAnswer": "24-48 hours"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Germination produces green malt after about:",
+      "options": [
+        "24–48 hours",
+        "4–6 days",
+        "2 hours",
+        "2 months"
+      ],
+      "correctAnswer": "4–6 days"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "What is modification during germination?",
+      "options": [
+        "synthesis of new DNA",
+        "formation of lipid droplets",
+        "loss of all enzyme activity",
+        "breakdown of food reserves"
+      ],
+      "correctAnswer": "breakdown of food reserves"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Why is kilning necessary?",
+      "options": [
+        "It adds water to the malt.",
+        "It starts germination again.",
+        "It removes all starch from the grain.",
+        "It dries the malt and stops growth."
+      ],
+      "correctAnswer": "It dries the malt and stops growth."
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "What would happen if germination continued during kilning?",
+      "options": [
+        "The grain would make more starch.",
+        "All enzymes would disappear.",
+        "The malt would become sweeter.",
+        "The plant would use its starch."
+      ],
+      "correctAnswer": "The plant would use its starch."
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Why is barley especially suitable for malting?",
+      "options": [
+        "It has a low starch content and no husk.",
+        "It has a high fat content.",
+        "It lacks enzymes entirely.",
+        "high starch-to-protein ratio and husk"
+      ],
+      "correctAnswer": "high starch-to-protein ratio and husk"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "What is the main purpose of malting?",
+      "options": [
+        "to produce proteins from starch",
+        "to make starch-converting enzymes",
+        "to produce lipids from proteins",
+        "to produce vitamins from minerals"
+      ],
+      "correctAnswer": "to make starch-converting enzymes"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Which enzymes convert starch to sugars during malting?",
+      "options": [
+        "protease and lipase",
+        "ligase and polymerase",
+        "catalase and peroxidase",
+        "α-amylase and β-amylase"
+      ],
+      "correctAnswer": "α-amylase and β-amylase"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "What does yeast do after malting produces sugars?",
+      "options": [
+        "It produces starch from sugar.",
+        "It produces proteins from sugar.",
+        "It ferments sugars to alcohol.",
+        "It produces lipids from sugar."
+      ],
+      "correctAnswer": "It ferments sugars to alcohol."
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which local drink is made from malted barley in Ethiopia?",
+      "options": [
+        "coffee",
+        "tea",
+        "Tella",
+        "fruit juice"
+      ],
+      "correctAnswer": "Tella"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which malting step cleans the grain kernels?",
+      "options": [
+        "kilning",
+        "germination",
+        "milling",
+        "steeping"
+      ],
+      "correctAnswer": "steeping"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Green malt is best defined as:",
+      "options": [
+        "dried malt after kilning",
+        "germinated grain",
+        "milled flour from barley",
+        "fermented beer from malt"
+      ],
+      "correctAnswer": "germinated grain"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "How does kilning contribute to malt flavor and color?",
+      "options": [
+        "By adding water to the grain",
+        "By adding sugar to the grain",
+        "By adding enzymes to the grain",
+        "Through drying and heating"
+      ],
+      "correctAnswer": "Through drying and heating"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Traditional malting is used mainly to produce:",
+      "options": [
+        "paper products",
+        "medicines",
+        "alcoholic drinks",
+        "fuel for vehicles"
+      ],
+      "correctAnswer": "alcoholic drinks"
+    }
+  ]
+}

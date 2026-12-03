@@ -1,0 +1,197 @@
+{
+  "title": "3.4 Enzyme Substrate Models",
+  "description": "Lock-and-key and induced-fit models plus the enzymatic transition state. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "enzyme substrate models",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "The lock-and-key model compares an enzyme's active site to a:",
+      "options": [
+        "key that changes shape",
+        "lock that fits a specific key",
+        "door with no lock at all",
+        "universal solvent for substrates"
+      ],
+      "correctAnswer": "lock that fits a specific key"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "The induced-fit model states that the enzyme:",
+      "options": [
+        "never changes its shape",
+        "has no active site",
+        "is consumed during binding",
+        "changes shape when binding"
+      ],
+      "correctAnswer": "changes shape when binding"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "In the lock-and-key model, the substrate fits the active site through:",
+      "options": [
+        "covalent peptide bonds",
+        "ionic fusion of atoms",
+        "non-covalent binding",
+        "nuclear forces"
+      ],
+      "correctAnswer": "non-covalent binding"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The active site of an enzyme is the part that:",
+      "options": [
+        "stores genetic information",
+        "provides energy for the cell",
+        "forms the cell membrane",
+        "binds the substrate"
+      ],
+      "correctAnswer": "binds the substrate"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which model assumes the active site is already complementary to the substrate?",
+      "options": [
+        "induced fit",
+        "lock and key",
+        "neither model",
+        "both models equally"
+      ],
+      "correctAnswer": "lock and key"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which model allows the active site to adjust to the shape of the substrate?",
+      "options": [
+        "lock and key",
+        "neither model",
+        "induced fit",
+        "both models equally"
+      ],
+      "correctAnswer": "induced fit"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "The enzyme-substrate complex is represented by the symbol:",
+      "options": [
+        "E only",
+        "P only",
+        "ES",
+        "S only"
+      ],
+      "correctAnswer": "ES"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "In the transition state, the substrate is:",
+      "options": [
+        "already a stable product",
+        "permanently denatured",
+        "converted into a coenzyme",
+        "in an unstable form"
+      ],
+      "correctAnswer": "in an unstable form"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The symbol ES* represents:",
+      "options": [
+        "the transition-state complex",
+        "the free enzyme without substrate",
+        "the final product of the reaction",
+        "the substrate before binding"
+      ],
+      "correctAnswer": "the transition-state complex"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "The product of an enzyme-catalyzed reaction is represented by:",
+      "options": [
+        "E",
+        "S",
+        "ES",
+        "P"
+      ],
+      "correctAnswer": "P"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which step comes first in the catalytic cycle?",
+      "options": [
+        "E + S → ES",
+        "E + P → EP",
+        "ES* → E + S",
+        "P → S"
+      ],
+      "correctAnswer": "E + S → ES"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "The enzyme is released from the complex after:",
+      "options": [
+        "substrate binding only",
+        "transition-state formation only",
+        "product formation",
+        "it is permanently consumed"
+      ],
+      "correctAnswer": "product formation"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "The shape of an enzyme's active site is important because it:",
+      "options": [
+        "stores ATP for the cell",
+        "carries the genetic code",
+        "selects the substrate",
+        "synthesizes lipids"
+      ],
+      "correctAnswer": "selects the substrate"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which statement about the lock-and-key model is correct?",
+      "options": [
+        "The active site changes shape dramatically.",
+        "The substrate is always a protein.",
+        "The enzyme is consumed in the reaction.",
+        "The substrate fits the active site."
+      ],
+      "correctAnswer": "The substrate fits the active site."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "In the induced-fit model, substrate binding can:",
+      "options": [
+        "only destroy the enzyme",
+        "change the substrate into DNA",
+        "enhance or suppress activity",
+        "remove the active site permanently"
+      ],
+      "correctAnswer": "enhance or suppress activity"
+    }
+  ]
+}

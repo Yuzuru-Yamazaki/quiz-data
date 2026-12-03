@@ -1,0 +1,197 @@
+{
+  "title": "3.4 Enzyme Substrate Models",
+  "description": "Lock-and-key and induced-fit models plus the enzymatic transition state. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "enzyme substrate models",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "An enzyme catalyzes a reaction even though its active site is not a perfect fit initially. This is best explained by:",
+      "options": [
+        "the lock-and-key model",
+        "the induced-fit model",
+        "irreversible inhibition",
+        "permanent denaturation"
+      ],
+      "correctAnswer": "the induced-fit model"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why does the lock-and-key model fail to explain some experimental data?",
+      "options": [
+        "Substrates never bind to enzymes.",
+        "Enzymes are not proteins at all.",
+        "Active sites can change shape upon binding.",
+        "Transition states do not exist in catalysis."
+      ],
+      "correctAnswer": "Active sites can change shape upon binding."
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "In the induced-fit model, the energy that distorts the substrate comes from:",
+      "options": [
+        "enzyme-substrate binding interactions",
+        "ATP hydrolysis in every reaction",
+        "the product after it is released",
+        "the cell membrane surrounding the enzyme"
+      ],
+      "correctAnswer": "enzyme-substrate binding interactions"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A competitive inhibitor resembles the substrate. Which concept does this best support?",
+      "options": [
+        "The enzyme has no active site.",
+        "The substrate is actually a lipid.",
+        "The enzyme is consumed during catalysis.",
+        "The active site has a specific shape."
+      ],
+      "correctAnswer": "The active site has a specific shape."
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which observation would help distinguish induced fit from lock and key?",
+      "options": [
+        "The substrate is always perfectly complementary.",
+        "The enzyme changes shape after binding.",
+        "The enzyme is consumed in the reaction.",
+        "Products never form in the reaction."
+      ],
+      "correctAnswer": "The enzyme changes shape after binding."
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "The transition state of an enzyme-catalyzed reaction is:",
+      "options": [
+        "stabilized more than the substrate",
+        "always the final product of the reaction",
+        "the same thing as the free enzyme",
+        "identical in shape to the active site"
+      ],
+      "correctAnswer": "stabilized more than the substrate"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Why is ES* called an activated complex?",
+      "options": [
+        "It is the most stable form in the reaction pathway.",
+        "It is the free enzyme without substrate.",
+        "It has higher energy and is poised to form product.",
+        "It is a coenzyme bound to the substrate."
+      ],
+      "correctAnswer": "It has higher energy and is poised to form product."
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "If an enzyme's active site is rigid and exactly complementary to its substrate, which model is supported?",
+      "options": [
+        "the induced-fit model",
+        "both models equally",
+        "neither of the two models",
+        "the lock-and-key model"
+      ],
+      "correctAnswer": "the lock-and-key model"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "An enzyme binds a substrate and changes conformation, improving catalysis. This illustrates:",
+      "options": [
+        "induced fit",
+        "lock and key",
+        "denaturation",
+        "enzyme precipitation"
+      ],
+      "correctAnswer": "induced fit"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which part of E + S ⇄ ES ⇄ ES* ⇄ EP ⇄ E + P involves the actual chemical transformation?",
+      "options": [
+        "E + S → ES only",
+        "ES → ES* → EP",
+        "EP → E + P only",
+        "E + P → E + S"
+      ],
+      "correctAnswer": "ES → ES* → EP"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Why can the induced-fit model help explain enzyme regulation by effectors?",
+      "options": [
+        "Effectors are always substrates.",
+        "Effectors permanently destroy the active site.",
+        "Effectors alter enzyme shape and activity.",
+        "Effectors are lipid molecules."
+      ],
+      "correctAnswer": "Effectors alter enzyme shape and activity."
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "A drug binds to an enzyme's allosteric site and changes the active site shape. This is most similar to:",
+      "options": [
+        "lock-and-key binding only",
+        "substrate specificity only",
+        "irreversible denaturation",
+        "a conformational change"
+      ],
+      "correctAnswer": "a conformational change"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which statement best explains why the transition state cannot be isolated?",
+      "options": [
+        "It is unstable and rapidly forms products.",
+        "It is the most stable molecule in the cell.",
+        "It is identical to the enzyme molecule.",
+        "It is a lipid that dissolves in water."
+      ],
+      "correctAnswer": "It is unstable and rapidly forms products."
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why does the enzyme reappear unchanged at the end of the catalytic cycle?",
+      "options": [
+        "It is consumed during each reaction cycle.",
+        "It is regenerated after product release.",
+        "It becomes one of the products.",
+        "It is destroyed by the substrate."
+      ],
+      "correctAnswer": "It is regenerated after product release."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "The ability of an enzyme to release products depends mainly on:",
+      "options": [
+        "the enzyme remaining permanently rigid",
+        "the absence of a transition state",
+        "the active site's changing affinity",
+        "the color of the substrate molecule"
+      ],
+      "correctAnswer": "the active site's changing affinity"
+    }
+  ]
+}

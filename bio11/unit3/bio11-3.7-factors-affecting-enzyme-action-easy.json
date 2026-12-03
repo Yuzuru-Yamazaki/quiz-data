@@ -1,0 +1,197 @@
+{
+  "title": "3.7 Factors Affecting Enzyme Action",
+  "description": "Temperature, pH, concentration, inhibitors and feedback effects. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "factors affecting enzyme action",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Enzymes work best at:",
+      "options": [
+        "any temperature whatsoever",
+        "optimum temperature and pH",
+        "a temperature of 0 °C",
+        "a pH of exactly zero"
+      ],
+      "correctAnswer": "optimum temperature and pH"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "High temperature can:",
+      "options": [
+        "denature an enzyme",
+        "increase activity forever",
+        "make an enzyme inorganic",
+        "remove all of its amino acids"
+      ],
+      "correctAnswer": "denature an enzyme"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Once an enzyme has been denatured, it usually:",
+      "options": [
+        "always regains full activity",
+        "becomes more active than before",
+        "cannot be renatured",
+        "turns into a substrate"
+      ],
+      "correctAnswer": "cannot be renatured"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The optimum pH is the pH at which an enzyme is:",
+      "options": [
+        "completely destroyed",
+        "without any substrate",
+        "converted into a product",
+        "most active"
+      ],
+      "correctAnswer": "most active"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Enzymes can lose activity at pH values that are:",
+      "options": [
+        "far from the optimum",
+        "always exactly neutral",
+        "always slightly acidic",
+        "always slightly alkaline"
+      ],
+      "correctAnswer": "far from the optimum"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which factor is listed as affecting enzyme activity?",
+      "options": [
+        "the color of the container",
+        "temperature",
+        "the shape of the lab bench",
+        "the name of the enzyme"
+      ],
+      "correctAnswer": "temperature"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Radiation can affect enzymes by:",
+      "options": [
+        "increasing activity without limit",
+        "having no effect at all",
+        "damaging their activity",
+        "turning them into substrates"
+      ],
+      "correctAnswer": "damaging their activity"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Feedback inhibition is a way of:",
+      "options": [
+        "regulating enzyme activity",
+        "building new cell walls",
+        "stopping all digestion",
+        "increasing activation energy"
+      ],
+      "correctAnswer": "regulating enzyme activity"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The allosteric site is a place where:",
+      "options": [
+        "a regulator binds the enzyme",
+        "the substrate is broken down",
+        "peptide bonds are formed",
+        "new amino acids are added"
+      ],
+      "correctAnswer": "a regulator binds the enzyme"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Activators are molecules that:",
+      "options": [
+        "decrease enzyme activity",
+        "increase enzyme activity",
+        "denature the enzyme",
+        "replace the enzyme"
+      ],
+      "correctAnswer": "increase enzyme activity"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Inhibitors are molecules that:",
+      "options": [
+        "increase enzyme activity",
+        "become substrates",
+        "decrease enzyme activity",
+        "provide activation energy"
+      ],
+      "correctAnswer": "decrease enzyme activity"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Substrate concentration affects the:",
+      "options": [
+        "rate of the enzyme reaction",
+        "color of the enzyme",
+        "DNA sequence of the cell",
+        "amino acid sequence of the enzyme"
+      ],
+      "correctAnswer": "rate of the enzyme reaction"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Enzyme concentration affects the:",
+      "options": [
+        "identity of the substrate",
+        "rate of the reaction",
+        "pH of the solution only",
+        "color of the product"
+      ],
+      "correctAnswer": "rate of the reaction"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Water affects enzyme activity mainly when it is:",
+      "options": [
+        "completely absent",
+        "pure and cold",
+        "present at any level",
+        "beyond its optimum"
+      ],
+      "correctAnswer": "beyond its optimum"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "The optimum temperature for enzymes in the human body is about:",
+      "options": [
+        "0 °C",
+        "37 °C",
+        "100 °C",
+        "20 °C"
+      ],
+      "correctAnswer": "37 °C"
+    }
+  ]
+}
