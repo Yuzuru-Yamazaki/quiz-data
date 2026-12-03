@@ -1,0 +1,197 @@
+{
+  "title": "3.7 Factors Affecting Enzyme Action",
+  "description": "Temperature, pH, concentration, inhibitors and feedback effects. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "factors affecting enzyme action",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Why does enzyme activity decrease above the optimum temperature?",
+      "options": [
+        "The substrate evaporates from the tube.",
+        "The enzyme becomes a product.",
+        "The pH becomes more optimal.",
+        "The enzyme is denatured."
+      ],
+      "correctAnswer": "The enzyme is denatured."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why does enzyme activity decrease at very low temperature?",
+      "options": [
+        "Molecular motion and rate slow.",
+        "The enzyme is permanently destroyed.",
+        "The substrate turns into an enzyme.",
+        "The active site disappears completely."
+      ],
+      "correctAnswer": "Molecular motion and rate slow."
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "An enzyme has an optimum pH of 2. In which environment would it work best?",
+      "options": [
+        "a neutral environment",
+        "a strongly acidic environment",
+        "a strongly alkaline environment",
+        "slightly alkaline"
+      ],
+      "correctAnswer": "a strongly acidic environment"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "An enzyme has an optimum pH of 8. In which environment would it work best?",
+      "options": [
+        "a strongly acidic environment",
+        "a neutral environment only",
+        "slightly alkaline",
+        "an environment with no water"
+      ],
+      "correctAnswer": "slightly alkaline"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A graph shows the rate increasing with substrate concentration and then plateauing. The plateau occurs because:",
+      "options": [
+        "the substrate has denatured the enzyme",
+        "the enzyme molecules have been destroyed",
+        "the active sites have become saturated",
+        "the pH has changed suddenly"
+      ],
+      "correctAnswer": "the active sites have become saturated"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Adding more enzyme to a reaction with saturating substrate will:",
+      "options": [
+        "have no effect on the rate",
+        "decrease the reaction rate",
+        "denature the substrate",
+        "raise the maximum rate"
+      ],
+      "correctAnswer": "raise the maximum rate"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "A molecule that increases enzyme activity is called an:",
+      "options": [
+        "inhibitor",
+        "substrate",
+        "product",
+        "activator"
+      ],
+      "correctAnswer": "activator"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A molecule that decreases enzyme activity is called an:",
+      "options": [
+        "activator",
+        "substrate",
+        "inhibitor",
+        "product"
+      ],
+      "correctAnswer": "inhibitor"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Feedback inhibition helps a cell by:",
+      "options": [
+        "increasing product formation forever",
+        "preventing product overproduction",
+        "destroying all of its enzymes",
+        "removing substrates from the cell"
+      ],
+      "correctAnswer": "preventing product overproduction"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "In feedback inhibition, the end product changes the:",
+      "options": [
+        "shape of the active site",
+        "amino acid sequence of the enzyme",
+        "DNA sequence of the cell",
+        "identity of the substrate"
+      ],
+      "correctAnswer": "shape of the active site"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Why is pH important for enzyme activity?",
+      "options": [
+        "It supplies energy for the reaction.",
+        "It becomes the substrate of the enzyme.",
+        "It is the final product of the reaction.",
+        "It affects active site shape."
+      ],
+      "correctAnswer": "It affects active site shape."
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which condition would most likely denature an enzyme?",
+      "options": [
+        "optimum pH",
+        "low substrate concentration",
+        "boiling temperature",
+        "cold water"
+      ],
+      "correctAnswer": "boiling temperature"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "If temperature rises from 20 °C to 37 °C, enzyme activity usually:",
+      "options": [
+        "decreases to zero",
+        "increases toward the optimum",
+        "stays exactly the same",
+        "becomes permanently irreversible"
+      ],
+      "correctAnswer": "increases toward the optimum"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "The drug Tipranivir blocks a viral enzyme as a:",
+      "options": [
+        "permanent enzyme activator",
+        "substrate molecule",
+        "reversible inhibitor",
+        "coenzyme"
+      ],
+      "correctAnswer": "reversible inhibitor"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Why can extreme pH stop an enzyme from working?",
+      "options": [
+        "It adds new amino acids to the enzyme.",
+        "It removes the substrate from the cell.",
+        "It alters enzyme shape and active site.",
+        "It increases the activation energy to zero."
+      ],
+      "correctAnswer": "It alters enzyme shape and active site."
+    }
+  ]
+}

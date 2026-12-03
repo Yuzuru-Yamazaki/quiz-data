@@ -1,0 +1,197 @@
+{
+  "title": "3.2 Properties and Functions of Enzymes",
+  "description": "Physical and chemical properties plus the functions of enzymes. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "properties and functions",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Denaturation of an enzyme mainly changes its:",
+      "options": [
+        "substrate identity",
+        "shape and active site",
+        "product energy content",
+        "amino acid sequence order"
+      ],
+      "correctAnswer": "shape and active site"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Which condition can denature an enzyme?",
+      "options": [
+        "high heat above 40 °C",
+        "optimum temperature",
+        "a low substrate supply",
+        "the presence of water"
+      ],
+      "correctAnswer": "high heat above 40 °C"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Enzymes are soluble in:",
+      "options": [
+        "gasoline only",
+        "molten metal",
+        "all organic solvents equally",
+        "water and salt solutions"
+      ],
+      "correctAnswer": "water and salt solutions"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The colloidal nature of enzymes is due to their:",
+      "options": [
+        "very small molecular size",
+        "complete lack of charge",
+        "large size and high molar mass",
+        "composition entirely of lipids"
+      ],
+      "correctAnswer": "large size and high molar mass"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A small amount of enzyme can convert a large amount of substrate because enzymes are:",
+      "options": [
+        "consumed during the reaction",
+        "regenerated biocatalysts",
+        "converted into the substrate",
+        "stored in the cell as fat"
+      ],
+      "correctAnswer": "regenerated biocatalysts"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Enzyme precipitation is used mainly to:",
+      "options": [
+        "separate enzymes for analysis",
+        "increase the activation energy",
+        "synthesize new proteins",
+        "denature DNA molecules"
+      ],
+      "correctAnswer": "separate enzymes for analysis"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Enzymes show their highest activity at:",
+      "options": [
+        "any temperature whatsoever",
+        "a pH of exactly zero",
+        "a temperature of 0 °C",
+        "optimum temperature and pH"
+      ],
+      "correctAnswer": "optimum temperature and pH"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which of the following is a chemical property of enzymes?",
+      "options": [
+        "molecular weight",
+        "solubility in water only",
+        "substrate specificity",
+        "colloidal behavior"
+      ],
+      "correctAnswer": "substrate specificity"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "An activator is a molecule that:",
+      "options": [
+        "decreases enzyme activity",
+        "increases enzyme activity",
+        "destroys the enzyme permanently",
+        "replaces the substrate in the active site"
+      ],
+      "correctAnswer": "increases enzyme activity"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "An inhibitor is a molecule that:",
+      "options": [
+        "decreases enzyme activity",
+        "increases enzyme activity",
+        "becomes the reaction product",
+        "provides activation energy"
+      ],
+      "correctAnswer": "decreases enzyme activity"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Enzyme specificity means that an enzyme:",
+      "options": [
+        "acts equally on every substrate",
+        "has no active site at all",
+        "is always a lipid molecule",
+        "acts on a specific substrate"
+      ],
+      "correctAnswer": "acts on a specific substrate"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which enzyme breaks down lactose?",
+      "options": [
+        "lipase",
+        "protease",
+        "lactase",
+        "amylase"
+      ],
+      "correctAnswer": "lactase"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which enzyme breaks down fats into fatty acids?",
+      "options": [
+        "lactase",
+        "lipase",
+        "sucrase",
+        "protease"
+      ],
+      "correctAnswer": "lipase"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which enzyme breaks down proteins into amino acids?",
+      "options": [
+        "protease",
+        "amylase",
+        "lipase",
+        "catalase"
+      ],
+      "correctAnswer": "protease"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "The turnover number is the number of substrate molecules converted by one enzyme molecule per:",
+      "options": [
+        "minute",
+        "hour",
+        "day",
+        "second"
+      ],
+      "correctAnswer": "second"
+    }
+  ]
+}

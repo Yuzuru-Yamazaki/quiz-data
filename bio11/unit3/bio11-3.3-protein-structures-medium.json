@@ -1,0 +1,197 @@
+{
+  "title": "3.3 Protein Structures",
+  "description": "Primary, secondary, tertiary and quaternary protein structure. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "protein structures",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "When a protein is denatured, which levels of structure are usually disrupted first?",
+      "options": [
+        "the primary structure only",
+        "the quaternary structure only",
+        "secondary and tertiary levels",
+        "the amino acid sequence only"
+      ],
+      "correctAnswer": "secondary and tertiary levels"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A protein made of two identical folded subunits has:",
+      "options": [
+        "quaternary structure",
+        "only primary structure",
+        "only secondary structure",
+        "no tertiary structure"
+      ],
+      "correctAnswer": "quaternary structure"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Which statement correctly distinguishes a peptide from a polypeptide?",
+      "options": [
+        "A peptide has more than 50 amino acids.",
+        "A polypeptide has no peptide bonds.",
+        "A peptide is a lipid molecule.",
+        "A peptide has under 50 amino acids."
+      ],
+      "correctAnswer": "A peptide has under 50 amino acids."
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which statement distinguishes the β-pleated sheet from the α-helix?",
+      "options": [
+        "The β-sheet has strands side by side, while the α-helix is coiled.",
+        "The β-sheet is coiled, while the α-helix is fully extended.",
+        "Both structures contain no hydrogen bonds at all.",
+        "Both structures are formed only by peptide bonds between subunits."
+      ],
+      "correctAnswer": "The β-sheet has strands side by side, while the α-helix is coiled."
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "In a β-pleated sheet, hydrogen bonds form mainly between:",
+      "options": [
+        "nucleotides in a chain",
+        "lipid molecules in a membrane",
+        "strands lying side by side",
+        "monosaccharides in a polysaccharide"
+      ],
+      "correctAnswer": "strands lying side by side"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which force contributes most to the tertiary structure of a protein?",
+      "options": [
+        "interactions between side chains",
+        "peptide bonds along the backbone",
+        "DNA base pairing",
+        "glycosidic bonds between sugars"
+      ],
+      "correctAnswer": "interactions between side chains"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Why is the primary structure of a protein important?",
+      "options": [
+        "It is the final three-dimensional shape.",
+        "It joins separate subunits together.",
+        "It converts the protein into a lipid.",
+        "It determines how the protein folds."
+      ],
+      "correctAnswer": "It determines how the protein folds."
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which order correctly goes from simplest to most complex protein structure?",
+      "options": [
+        "quaternary, tertiary, secondary, primary",
+        "primary, secondary, tertiary, quaternary",
+        "secondary, primary, quaternary, tertiary",
+        "tertiary, primary, secondary, quaternary"
+      ],
+      "correctAnswer": "primary, secondary, tertiary, quaternary"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A protein loses its function after heating. Which explanation best fits?",
+      "options": [
+        "Its amino acid sequence is always reversed.",
+        "Its peptide bonds are converted into lipids.",
+        "Its tertiary structure is disrupted.",
+        "Its DNA has been mutated by the heat."
+      ],
+      "correctAnswer": "Its tertiary structure is disrupted."
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "The quaternary structure of hemoglobin involves:",
+      "options": [
+        "multiple folded subunits",
+        "one straight polypeptide chain",
+        "only free amino acids",
+        "a carbohydrate chain attached to DNA"
+      ],
+      "correctAnswer": "multiple folded subunits"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which part of an amino acid is most involved in stabilizing tertiary structure?",
+      "options": [
+        "the amino group only",
+        "the carboxyl group only",
+        "the peptide bond only",
+        "the R-group side chain"
+      ],
+      "correctAnswer": "the R-group side chain"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which statement about the α-helix is correct?",
+      "options": [
+        "It is a flat extended sheet.",
+        "Side chains point outward.",
+        "It contains no hydrogen bonds.",
+        "It is a type of lipid molecule."
+      ],
+      "correctAnswer": "Side chains point outward."
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which statement about the β-pleated sheet is correct?",
+      "options": [
+        "Chains are nearly fully extended.",
+        "It is a single tightly coiled strand.",
+        "It contains no hydrogen bonds at all.",
+        "It is found only in DNA molecules."
+      ],
+      "correctAnswer": "Chains are nearly fully extended."
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "What would most likely happen if a protein's primary sequence changed?",
+      "options": [
+        "Its function would never change.",
+        "It would become a carbohydrate.",
+        "Its folding and function could change.",
+        "It would lose all of its peptide bonds."
+      ],
+      "correctAnswer": "Its folding and function could change."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which structural level describes a single polypeptide chain folded into a three-dimensional shape?",
+      "options": [
+        "primary",
+        "secondary",
+        "quaternary",
+        "tertiary"
+      ],
+      "correctAnswer": "tertiary"
+    }
+  ]
+}

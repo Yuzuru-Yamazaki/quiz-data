@@ -1,0 +1,197 @@
+{
+  "title": "3.3 Protein Structures",
+  "description": "Primary, secondary, tertiary and quaternary protein structure. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "protein structures",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A mutation replaces one amino acid in an enzyme. What is most likely to happen?",
+      "options": [
+        "The enzyme becomes a carbohydrate molecule.",
+        "The tertiary structure and activity may change.",
+        "The primary structure remains completely unchanged.",
+        "The enzyme automatically gains a quaternary structure."
+      ],
+      "correctAnswer": "The tertiary structure and activity may change."
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why can two proteins with the same amino acid composition have different properties?",
+      "options": [
+        "Amino acid composition decides all properties.",
+        "Same composition always means identical proteins.",
+        "Different sequences fold into different shapes.",
+        "Peptide bonds differ in every protein type."
+      ],
+      "correctAnswer": "Different sequences fold into different shapes."
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Which observation best supports the importance of primary structure?",
+      "options": [
+        "One amino acid change can alter function.",
+        "All proteins share the same sequence.",
+        "Secondary structure ignores the sequence.",
+        "Heating never affects protein structure."
+      ],
+      "correctAnswer": "One amino acid change can alter function."
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "In an α-helix, hydrogen bonds form between:",
+      "options": [
+        "side chains of distant subunits",
+        "two separate polypeptide chains",
+        "the amino and carboxyl ends of one amino acid",
+        "backbone N-H and C=O groups of adjacent turns"
+      ],
+      "correctAnswer": "backbone N-H and C=O groups of adjacent turns"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A protein made of four polypeptide subunits is best described as having:",
+      "options": [
+        "primary structure only",
+        "quaternary structure",
+        "secondary structure only",
+        "tertiary structure only"
+      ],
+      "correctAnswer": "quaternary structure"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which interaction is least likely to maintain the tertiary structure of a protein?",
+      "options": [
+        "peptide bonds along the chain",
+        "hydrogen bonds between side chains",
+        "ionic interactions between side chains",
+        "hydrophobic interactions between side chains"
+      ],
+      "correctAnswer": "peptide bonds along the chain"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Why does denaturation usually destroy enzyme activity?",
+      "options": [
+        "The amino acid sequence is always deleted.",
+        "The enzyme is converted into a substrate.",
+        "The active site loses its precise shape.",
+        "The activation energy increases to zero."
+      ],
+      "correctAnswer": "The active site loses its precise shape."
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A reagent that breaks hydrogen bonds would most affect which protein structures?",
+      "options": [
+        "the primary structure only",
+        "the quaternary structure only",
+        "the secondary and quaternary levels only",
+        "the secondary and tertiary structures"
+      ],
+      "correctAnswer": "the secondary and tertiary structures"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The fact that hemoglobin has multiple subunits allows it to:",
+      "options": [
+        "lack any defined tertiary structure",
+        "function as a lipid molecule",
+        "avoid using amino acids",
+        "show cooperativity between subunits"
+      ],
+      "correctAnswer": "show cooperativity between subunits"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which statement about protein structure is most accurate?",
+      "options": [
+        "All four structural levels are exactly the same thing.",
+        "Primary structure is the linear amino acid sequence.",
+        "Quaternary structure is another name for the amino acid sequence.",
+        "Secondary structure is the final three-dimensional shape."
+      ],
+      "correctAnswer": "Primary structure is the linear amino acid sequence."
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "A protein with fewer than 50 amino acids is called a:",
+      "options": [
+        "polypeptide",
+        "nucleotide",
+        "peptide",
+        "polysaccharide"
+      ],
+      "correctAnswer": "peptide"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Why are hydrogen bonds important in protein structure even though each one is weak?",
+      "options": [
+        "They are stronger than covalent peptide bonds.",
+        "They form the primary sequence that defines the protein.",
+        "They replace amino acids within the chain.",
+        "They stabilize the folded shape in large numbers."
+      ],
+      "correctAnswer": "They stabilize the folded shape in large numbers."
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which procedure would most directly reveal a protein's primary structure?",
+      "options": [
+        "determining the order of its amino acids",
+        "measuring its overall three-dimensional shape",
+        "counting the number of its subunits",
+        "measuring its total molecular weight"
+      ],
+      "correctAnswer": "determining the order of its amino acids"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "A protein loses activity at high temperature although its amino acid sequence is unchanged. The best explanation is that:",
+      "options": [
+        "all of its peptide bonds have broken",
+        "weak bonds break and the 3D shape is lost",
+        "new amino acids have been added to the chain",
+        "the protein has been converted into a gene"
+      ],
+      "correctAnswer": "weak bonds break and the 3D shape is lost"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which level of protein structure is directly affected when subunits separate from one another?",
+      "options": [
+        "primary",
+        "secondary",
+        "quaternary",
+        "none of the levels"
+      ],
+      "correctAnswer": "quaternary"
+    }
+  ]
+}

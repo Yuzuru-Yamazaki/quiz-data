@@ -1,0 +1,197 @@
+{
+  "title": "3.11 Renowned Biochemists in Ethiopia",
+  "description": "The work of biochemists and the scope of biochemistry. Medium level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "biochemists",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Which best describes the work of a biochemist?",
+      "options": [
+        "studying only the names of plants",
+        "studying only animal behavior",
+        "chemical processes in organisms",
+        "studying only the structure of rocks"
+      ],
+      "correctAnswer": "chemical processes in organisms"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why would a biochemist study gene expression?",
+      "options": [
+        "to classify rocks by their age",
+        "to measure earthquake strength",
+        "to design stronger buildings",
+        "chemical control of cells"
+      ],
+      "correctAnswer": "chemical control of cells"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A biochemist investigating a new drug would most likely:",
+      "options": [
+        "study only its color and packaging",
+        "study only its price in shops",
+        "its chemical effects in cells",
+        "study only its shelf location"
+      ],
+      "correctAnswer": "its chemical effects in cells"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which field is closest to biochemistry?",
+      "options": [
+        "astronomy",
+        "geology",
+        "civil engineering",
+        "molecular biology"
+      ],
+      "correctAnswer": "molecular biology"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A biochemist studying cancer would focus mainly on:",
+      "options": [
+        "tectonic plate movement",
+        "planetary orbits",
+        "bridge design",
+        "mutations in cells"
+      ],
+      "correctAnswer": "mutations in cells"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why do biochemists study immune systems?",
+      "options": [
+        "Immune systems are made of rocks.",
+        "Immune responses involve chemistry.",
+        "Immune systems are unrelated to chemistry.",
+        "Immune systems are purely physical structures."
+      ],
+      "correctAnswer": "Immune responses involve chemistry."
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "A biochemist working in a hospital laboratory would most likely:",
+      "options": [
+        "analyze blood and tissue samples",
+        "repair broken laboratory equipment",
+        "schedule patient appointments",
+        "manage hospital food supplies"
+      ],
+      "correctAnswer": "analyze blood and tissue samples"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which task is most likely performed by a biochemist?",
+      "options": [
+        "designing a suspension bridge",
+        "mapping a distant galaxy",
+        "classifying a sedimentary rock",
+        "protein isolation and analysis"
+      ],
+      "correctAnswer": "protein isolation and analysis"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Why is biochemistry important in medicine?",
+      "options": [
+        "It explains planetary motion.",
+        "It explains how rocks are formed.",
+        "It explains chemical changes in disease.",
+        "It explains how electrical circuits work."
+      ],
+      "correctAnswer": "It explains chemical changes in disease."
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A biochemist studying a food additive would investigate mainly:",
+      "options": [
+        "its chemical effects and safety",
+        "the color of its outer packaging",
+        "its price in the market",
+        "the shape of its container"
+      ],
+      "correctAnswer": "its chemical effects and safety"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which is a typical biochemistry laboratory technique?",
+      "options": [
+        "telescope observation of stars",
+        "dating rocks by radioactivity",
+        "stress testing of bridges",
+        "protein isolation and analysis"
+      ],
+      "correctAnswer": "protein isolation and analysis"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "How does biochemistry relate to genetics?",
+      "options": [
+        "It studies only physical inheritance.",
+        "It ignores DNA completely.",
+        "It studies only whole ecosystems.",
+        "It studies the chemistry of genes."
+      ],
+      "correctAnswer": "It studies the chemistry of genes."
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A biochemist might evaluate the toxicological effects of:",
+      "options": [
+        "a newly discovered star",
+        "a newly formed rock",
+        "a newly designed building",
+        "a new chemical compound"
+      ],
+      "correctAnswer": "a new chemical compound"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why is biochemistry considered a laboratory science?",
+      "options": [
+        "It relies only on observing stars.",
+        "It relies only on fieldwork.",
+        "It relies on experiments and analysis.",
+        "It relies only on mathematical proofs."
+      ],
+      "correctAnswer": "It relies on experiments and analysis."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which question would a biochemist most likely ask?",
+      "options": [
+        "How old is this rock formation?",
+        "How far away is that star?",
+        "How strong is this bridge?",
+        "How do molecules affect cells?"
+      ],
+      "correctAnswer": "How do molecules affect cells?"
+    }
+  ]
+}

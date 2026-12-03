@@ -1,0 +1,197 @@
+{
+  "title": "3.1 What Are Enzymes?",
+  "description": "Enzyme definitions, activation energy and metabolism. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "what are enzymes",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Enzymes are best described as:",
+      "options": [
+        "biological catalysts",
+        "inorganic metal catalysts",
+        "structural lipids",
+        "genetic material"
+      ],
+      "correctAnswer": "biological catalysts"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Enzymes are made up of chains of:",
+      "options": [
+        "fatty acids",
+        "amino acids",
+        "nucleotides",
+        "simple sugars"
+      ],
+      "correctAnswer": "amino acids"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "The bonds that link amino acids together in an enzyme are:",
+      "options": [
+        "ionic bonds",
+        "hydrogen bonds",
+        "peptide bonds",
+        "glycosidic bonds"
+      ],
+      "correctAnswer": "peptide bonds"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Activation energy is the minimum energy required for:",
+      "options": [
+        "an enzyme to be destroyed",
+        "a product to be stored away",
+        "a cell to divide",
+        "reactants to form products"
+      ],
+      "correctAnswer": "reactants to form products"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Enzymes speed up chemical reactions by:",
+      "options": [
+        "lowering activation energy",
+        "raising activation energy",
+        "increasing product energy levels",
+        "removing the substrate"
+      ],
+      "correctAnswer": "lowering activation energy"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "The molecule on which an enzyme acts is called the:",
+      "options": [
+        "product",
+        "substrate",
+        "cofactor",
+        "inhibitor"
+      ],
+      "correctAnswer": "substrate"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "After catalyzing a reaction, an enzyme normally:",
+      "options": [
+        "is consumed completely",
+        "becomes the product",
+        "remains unchanged",
+        "is permanently destroyed"
+      ],
+      "correctAnswer": "remains unchanged"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "The breakdown of molecules in a cell is called:",
+      "options": [
+        "anabolism",
+        "metabolism",
+        "catalysis",
+        "catabolism"
+      ],
+      "correctAnswer": "catabolism"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The synthesis of molecules in a cell is called:",
+      "options": [
+        "anabolism",
+        "catabolism",
+        "hydrolysis",
+        "oxidation"
+      ],
+      "correctAnswer": "anabolism"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "The sum of chemical and physical changes in a cell is called:",
+      "options": [
+        "catalysis",
+        "metabolism",
+        "denaturation",
+        "specificity"
+      ],
+      "correctAnswer": "metabolism"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Salivary amylase converts starch into:",
+      "options": [
+        "glucose",
+        "galactose",
+        "maltose",
+        "fatty acids"
+      ],
+      "correctAnswer": "maltose"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which of the following is a biological catalyst?",
+      "options": [
+        "a hormone",
+        "a vitamin",
+        "a mineral",
+        "an enzyme"
+      ],
+      "correctAnswer": "an enzyme"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Enzymes belong to which class of biomolecules?",
+      "options": [
+        "proteins",
+        "carbohydrates",
+        "lipids",
+        "nucleic acids"
+      ],
+      "correctAnswer": "proteins"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "The reactant that is converted into a product in an enzyme reaction is the:",
+      "options": [
+        "active site",
+        "substrate",
+        "coenzyme",
+        "prosthetic group"
+      ],
+      "correctAnswer": "substrate"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "What is the main role of enzymes in cells?",
+      "options": [
+        "store genetic information",
+        "build cell membranes",
+        "speed up cell reactions",
+        "carry oxygen in the blood"
+      ],
+      "correctAnswer": "speed up cell reactions"
+    }
+  ]
+}

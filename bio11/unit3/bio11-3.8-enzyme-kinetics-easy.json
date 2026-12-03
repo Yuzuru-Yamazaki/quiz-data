@@ -1,0 +1,197 @@
+{
+  "title": "3.8 Enzyme Kinetics",
+  "description": "Reaction rates, the Michaelis-Menten model, Vmax and Km. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "enzyme kinetics",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Enzyme kinetics is the study of:",
+      "options": [
+        "protein structure only",
+        "DNA replication only",
+        "enzyme reaction rates",
+        "cell division only"
+      ],
+      "correctAnswer": "enzyme reaction rates"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "The Michaelis-Menten model describes:",
+      "options": [
+        "enzyme reaction rate",
+        "the shape of a DNA molecule",
+        "the pH of the stomach",
+        "the structure of a lipid"
+      ],
+      "correctAnswer": "enzyme reaction rate"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "In the Michaelis-Menten equation, Vmax represents the:",
+      "options": [
+        "substrate concentration",
+        "enzyme concentration",
+        "inhibitor concentration",
+        "maximum reaction rate"
+      ],
+      "correctAnswer": "maximum reaction rate"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "In the Michaelis-Menten equation, Km represents the:",
+      "options": [
+        "maximum velocity",
+        "substrate at half Vmax",
+        "enzyme concentration",
+        "product concentration level"
+      ],
+      "correctAnswer": "substrate at half Vmax"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "The initial velocity of an enzyme reaction is represented by:",
+      "options": [
+        "V1",
+        "Vmax",
+        "Km",
+        "[S]"
+      ],
+      "correctAnswer": "V1"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "The substrate concentration is represented by:",
+      "options": [
+        "Vmax",
+        "Km",
+        "V1",
+        "[S]"
+      ],
+      "correctAnswer": "[S]"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Enzyme kinetics explains that enzymes speed up reactions by:",
+      "options": [
+        "raising activation energy",
+        "adding products directly",
+        "lowering energy barrier",
+        "removing substrates"
+      ],
+      "correctAnswer": "lowering energy barrier"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "The rate of an enzyme reaction depends on:",
+      "options": [
+        "the color of the glass tube only",
+        "the DNA sequence only",
+        "temperature only",
+        "enzyme and substrate levels"
+      ],
+      "correctAnswer": "enzyme and substrate levels"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The Michaelis constant Km is a measure of:",
+      "options": [
+        "maximum enzyme activity",
+        "substrate at half Vmax",
+        "product concentration",
+        "enzyme molecular weight"
+      ],
+      "correctAnswer": "substrate at half Vmax"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A high Vmax indicates:",
+      "options": [
+        "a high maximum reaction rate",
+        "a low substrate concentration",
+        "the absence of any enzyme",
+        "the absence of any reaction"
+      ],
+      "correctAnswer": "a high maximum reaction rate"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Enzyme kinetics mainly measures:",
+      "options": [
+        "protein colors",
+        "cell sizes",
+        "reaction rates",
+        "DNA sequences"
+      ],
+      "correctAnswer": "reaction rates"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Reaction rate is usually expressed as:",
+      "options": [
+        "product formed per unit time",
+        "grams per mole of enzyme",
+        "meters per second of motion",
+        "liters per mole of substrate"
+      ],
+      "correctAnswer": "product formed per unit time"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "In enzyme kinetics, [S] stands for:",
+      "options": [
+        "enzyme concentration",
+        "product concentration",
+        "inhibitor concentration",
+        "substrate concentration"
+      ],
+      "correctAnswer": "substrate concentration"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "The maximum rate of an enzyme-catalyzed reaction is called:",
+      "options": [
+        "Km",
+        "V1",
+        "[S] value",
+        "Vmax"
+      ],
+      "correctAnswer": "Vmax"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Enzyme kinetics is useful for understanding:",
+      "options": [
+        "how DNA is replicated",
+        "how cells divide",
+        "how substrate affects rate",
+        "how proteins are digested only"
+      ],
+      "correctAnswer": "how substrate affects rate"
+    }
+  ]
+}

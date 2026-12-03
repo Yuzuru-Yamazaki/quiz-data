@@ -1,0 +1,197 @@
+{
+  "title": "3.5 Enzyme Regulation",
+  "description": "Allosteric enzymes, covalent modification and enzyme inhibition. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "enzyme regulation",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "In feedback inhibition, the end product usually acts as a(n):",
+      "options": [
+        "competitive substrate",
+        "irreversible activator",
+        "allosteric inhibitor",
+        "coenzyme"
+      ],
+      "correctAnswer": "allosteric inhibitor"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why does an allosteric activator increase enzyme activity?",
+      "options": [
+        "It directly donates phosphate to the substrate.",
+        "It destroys the allosteric site permanently.",
+        "It stabilizes the active conformation.",
+        "It removes the active site from the enzyme."
+      ],
+      "correctAnswer": "It stabilizes the active conformation."
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A competitive inhibitor raises the apparent Km but does not change Vmax. This is consistent with:",
+      "options": [
+        "active-site competition",
+        "irreversible denaturation",
+        "uncompetitive inhibition",
+        "allosteric activation"
+      ],
+      "correctAnswer": "active-site competition"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A noncompetitive inhibitor lowers Vmax. This is consistent with:",
+      "options": [
+        "competition for the active site",
+        "binding outside the active site",
+        "increasing the affinity for substrate",
+        "strongly activating the enzyme"
+      ],
+      "correctAnswer": "binding outside the active site"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "An uncompetitive inhibitor binds only to ES. Why does its effect increase at higher substrate concentrations?",
+      "options": [
+        "More enzyme-substrate complexes form.",
+        "Free enzyme molecules increase in number.",
+        "The inhibitor binds directly to the substrate.",
+        "The active site disappears at high substrate."
+      ],
+      "correctAnswer": "More enzyme-substrate complexes form."
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why is phosphorylation a suitable reversible regulatory switch?",
+      "options": [
+        "It permanently destroys the protein.",
+        "It changes the DNA sequence of the cell.",
+        "It removes amino acids from the protein.",
+        "Phosphate groups are added and removed."
+      ],
+      "correctAnswer": "Phosphate groups are added and removed."
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "A cell needs to shut down a metabolic pathway quickly. Which mechanism is fastest?",
+      "options": [
+        "synthesizing new DNA for the pathway",
+        "waiting for the enzymes to degrade",
+        "covalent modification of enzymes",
+        "increasing the substrate concentration"
+      ],
+      "correctAnswer": "covalent modification of enzymes"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "An allosteric inhibitor binds the regulatory site. What happens to the active site?",
+      "options": [
+        "It becomes permanently destroyed.",
+        "It turns into a substrate molecule.",
+        "It moves into the nucleus.",
+        "Its shape changes; catalysis falls."
+      ],
+      "correctAnswer": "Its shape changes; catalysis falls."
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Why do regulatory enzymes require an extra activation process?",
+      "options": [
+        "They must adopt an active form.",
+        "They are not proteins at all.",
+        "They completely lack active sites.",
+        "They are consumed in every reaction."
+      ],
+      "correctAnswer": "They must adopt an active form."
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A drug that permanently blocks an enzyme is best classified as:",
+      "options": [
+        "a reversible enzyme inhibitor",
+        "an allosteric activator",
+        "a substrate molecule",
+        "an irreversible inhibitor"
+      ],
+      "correctAnswer": "an irreversible inhibitor"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which observation supports allosteric regulation?",
+      "options": [
+        "A substrate binds to the active site.",
+        "A molecule binds outside the active site.",
+        "The enzyme is heated until it fully denatures.",
+        "The enzyme is precipitated with ethanol."
+      ],
+      "correctAnswer": "A molecule binds outside the active site."
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "In the pathway A → B → C → D, accumulation of D inhibits the enzyme for A → B. This is:",
+      "options": [
+        "competitive activation",
+        "irreversible inhibition",
+        "feedback inhibition",
+        "enzyme denaturation"
+      ],
+      "correctAnswer": "feedback inhibition"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Why can increasing substrate concentration overcome competitive inhibition?",
+      "options": [
+        "Substrate outcompetes the inhibitor.",
+        "The inhibitor is permanently destroyed.",
+        "The enzyme becomes an irreversible inhibitor.",
+        "The allosteric site closes completely."
+      ],
+      "correctAnswer": "Substrate outcompetes the inhibitor."
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which of the following is an example of covalent modification?",
+      "options": [
+        "A substrate binding to the active site.",
+        "An effector binding to the allosteric site.",
+        "Heating the enzyme to 80 °C.",
+        "Adding a phosphate group to a protein."
+      ],
+      "correctAnswer": "Adding a phosphate group to a protein."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A mutation removes an enzyme's allosteric site. What is most likely to happen?",
+      "options": [
+        "The enzyme loses its active site as well.",
+        "The enzyme becomes a lipid molecule.",
+        "Effectors can no longer regulate it.",
+        "The enzyme cannot catalyze any reaction at all."
+      ],
+      "correctAnswer": "Effectors can no longer regulate it."
+    }
+  ]
+}

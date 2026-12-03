@@ -1,0 +1,197 @@
+{
+  "title": "3.10 Malting in Ethiopian Tradition",
+  "description": "The malting process and its role in traditional Ethiopian drinks. Easy level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "malting",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Malting is the process of:",
+      "options": [
+        "freezing grain to preserve it",
+        "milling grain into fine flour",
+        "steep, germinate, dry grain",
+        "boiling grain in cooking oil"
+      ],
+      "correctAnswer": "steep, germinate, dry grain"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "The three steps of modern malting are:",
+      "options": [
+        "washing, milling, and baking",
+        "soaking, boiling, and frying",
+        "drying, grinding, and packaging",
+        "steeping, germinating, kilning"
+      ],
+      "correctAnswer": "steeping, germinating, kilning"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Steeping involves:",
+      "options": [
+        "heating grain to 200 °C",
+        "soaking grain in water",
+        "grinding grain into flour",
+        "fermenting grain into alcohol"
+      ],
+      "correctAnswer": "soaking grain in water"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Germination during malting involves:",
+      "options": [
+        "drying the grain completely",
+        "milling the grain into powder",
+        "boiling the grain in water",
+        "growth and modification"
+      ],
+      "correctAnswer": "growth and modification"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Kilning is the:",
+      "options": [
+        "soaking of grain in water",
+        "grinding of grain into flour",
+        "drying germinated grain by heat",
+        "fermentation of grain into beer"
+      ],
+      "correctAnswer": "drying germinated grain by heat"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Malting converts grain into:",
+      "options": [
+        "milk",
+        "meat",
+        "juice",
+        "malt"
+      ],
+      "correctAnswer": "malt"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Barley is commonly used for malting because of its:",
+      "options": [
+        "high fat content",
+        "low starch content",
+        "colorful husk and strong aroma",
+        "high starch-to-protein ratio"
+      ],
+      "correctAnswer": "high starch-to-protein ratio"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "In Ethiopia, barley malt is used to produce:",
+      "options": [
+        "coffee",
+        "tea",
+        "Tella",
+        "milk"
+      ],
+      "correctAnswer": "Tella"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The main enzymes produced during malting are:",
+      "options": [
+        "lipase and protease only",
+        "DNA polymerase and ligase",
+        "catalase and peroxidase",
+        "α-amylase and β-amylase"
+      ],
+      "correctAnswer": "α-amylase and β-amylase"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Malt is used in:",
+      "options": [
+        "mining and construction",
+        "brewing, distilling, food",
+        "textile manufacturing only",
+        "papermaking only"
+      ],
+      "correctAnswer": "brewing, distilling, food"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "During steeping, water activates:",
+      "options": [
+        "enzymes in the grain",
+        "DNA in the grain",
+        "lipids in the grain",
+        "pigments in the grain"
+      ],
+      "correctAnswer": "enzymes in the grain"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Green malt is formed during:",
+      "options": [
+        "steeping stage",
+        "germination",
+        "kilning",
+        "milling"
+      ],
+      "correctAnswer": "germination"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Kilning prevents:",
+      "options": [
+        "further germination of the grain",
+        "all enzyme activity in the malt",
+        "any starch breakdown in the grain",
+        "the development of malt flavor"
+      ],
+      "correctAnswer": "further germination of the grain"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Malting is best described as:",
+      "options": [
+        "unlimited grain growth",
+        "complete fermentation of grain",
+        "chemical synthesis of starch",
+        "limited controlled germination"
+      ],
+      "correctAnswer": "limited controlled germination"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Traditional malting grains include:",
+      "options": [
+        "only polished rice",
+        "only wheat, oats, rice, and rye",
+        "barley, maize, millet, sorghum",
+        "only whole oats"
+      ],
+      "correctAnswer": "barley, maize, millet, sorghum"
+    }
+  ]
+}

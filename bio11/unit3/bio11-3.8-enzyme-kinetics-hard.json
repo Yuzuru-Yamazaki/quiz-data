@@ -1,0 +1,197 @@
+{
+  "title": "3.8 Enzyme Kinetics",
+  "description": "Reaction rates, the Michaelis-Menten model, Vmax and Km. Hard level, 15 questions.",
+  "folder": "School/Grade 11/Biology/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "biology",
+    "grade11",
+    "unit3",
+    "enzyme kinetics",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "An enzyme has Km = 5 mM. At a substrate concentration of 5 mM, V1 is equal to:",
+      "options": [
+        "Vmax",
+        "Vmax/4",
+        "Vmax/2",
+        "zero"
+      ],
+      "correctAnswer": "Vmax/2"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "An enzyme with a lower Km than another enzyme has:",
+      "options": [
+        "lower substrate affinity",
+        "higher substrate affinity",
+        "a higher Vmax in every case",
+        "a lower Vmax in every case"
+      ],
+      "correctAnswer": "higher substrate affinity"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A competitive inhibitor increases Km but leaves Vmax unchanged because:",
+      "options": [
+        "the enzyme is permanently destroyed",
+        "the inhibitor binds directly to the substrate",
+        "the active site is removed from the enzyme",
+        "substrate outcompetes inhibitor at high [S]"
+      ],
+      "correctAnswer": "substrate outcompetes inhibitor at high [S]"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A noncompetitive inhibitor lowers Vmax mainly because it:",
+      "options": [
+        "competes for the active site",
+        "reduces functional enzyme levels",
+        "increases substrate affinity",
+        "acts as an alternative substrate"
+      ],
+      "correctAnswer": "reduces functional enzyme levels"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Why does the Michaelis-Menten curve plateau at high substrate concentration?",
+      "options": [
+        "The substrate is completely used up.",
+        "The enzyme becomes denatured.",
+        "The enzyme is fully saturated.",
+        "The product inhibits the substrate."
+      ],
+      "correctAnswer": "The enzyme is fully saturated."
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "If Vmax is 100 µmol/min and [S] equals Km, the reaction rate is:",
+      "options": [
+        "100 µmol/min",
+        "200 µmol/min",
+        "zero µmol/min",
+        "50 µmol/min"
+      ],
+      "correctAnswer": "50 µmol/min"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "An experiment doubles the enzyme concentration at saturating substrate. Vmax will:",
+      "options": [
+        "stay the same",
+        "double",
+        "halve",
+        "become zero"
+      ],
+      "correctAnswer": "double"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which condition gives the highest initial reaction rate?",
+      "options": [
+        "low enzyme and low substrate",
+        "denatured enzyme and high substrate",
+        "competitive inhibitor and low substrate",
+        "high enzyme and saturating substrate"
+      ],
+      "correctAnswer": "high enzyme and saturating substrate"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The Michaelis constant Km is numerically equal to:",
+      "options": [
+        "the maximum reaction rate",
+        "the enzyme concentration",
+        "the substrate concentration at Vmax/2",
+        "the product concentration at equilibrium"
+      ],
+      "correctAnswer": "the substrate concentration at Vmax/2"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Why is the initial rate used in enzyme kinetics?",
+      "options": [
+        "It is always zero at the start.",
+        "It ignores enzyme concentration completely.",
+        "It reflects rate before product buildup.",
+        "It is the same as the final equilibrium rate."
+      ],
+      "correctAnswer": "It reflects rate before product buildup."
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "A drug raises Km without changing Vmax. The drug is most likely:",
+      "options": [
+        "a noncompetitive inhibitor",
+        "an irreversible inhibitor",
+        "a competitive inhibitor",
+        "an enzyme activator"
+      ],
+      "correctAnswer": "a competitive inhibitor"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "A drug lowers Vmax without changing Km. The drug is most likely:",
+      "options": [
+        "a reversible competitive inhibitor",
+        "an enzyme activator",
+        "an alternative substrate",
+        "a noncompetitive inhibitor"
+      ],
+      "correctAnswer": "a noncompetitive inhibitor"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "In V1 = Vmax[S] / (Km + [S]), as [S] becomes very large, V1 approaches:",
+      "options": [
+        "Km",
+        "zero",
+        "Vmax",
+        "infinity"
+      ],
+      "correctAnswer": "Vmax"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Why does a very low substrate concentration limit the reaction rate?",
+      "options": [
+        "Enzymes are denatured at low substrate.",
+        "Fewer collisions with active sites.",
+        "The active site disappears completely.",
+        "The pH changes automatically."
+      ],
+      "correctAnswer": "Fewer collisions with active sites."
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which data set would best allow estimation of Vmax and Km?",
+      "options": [
+        "one rate measured at one substrate concentration",
+        "measurements of protein color at several pH values",
+        "reaction rates at several substrate concentrations",
+        "the DNA sequence of the enzyme gene"
+      ],
+      "correctAnswer": "reaction rates at several substrate concentrations"
+    }
+  ]
+}
