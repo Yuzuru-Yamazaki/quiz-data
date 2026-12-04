@@ -1,0 +1,197 @@
+{
+  "title": "6.3 Farm Animal Reproductive Technologies (Easy)",
+  "description": "Definitions and basic facts about artificial insemination and embryo transfer",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "reproductive-technologies",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Artificial insemination is a method of",
+      "options": [
+        "Breeding without natural mating",
+        "Feeding without natural grazing",
+        "Breeding with natural mating",
+        "Recording milk production"
+      ],
+      "correctAnswer": "Breeding without natural mating"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Semen for AI is usually stored in",
+      "options": [
+        "Liquid nitrogen",
+        "A cold water bath",
+        "Warm water",
+        "Dry sand"
+      ],
+      "correctAnswer": "Liquid nitrogen"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Semen is stored at a temperature of",
+      "options": [
+        "-196 °C",
+        "-120 °C",
+        "-80 °C",
+        "-20 °C"
+      ],
+      "correctAnswer": "-196 °C"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The best method of insemination in cattle is",
+      "options": [
+        "The recto-vaginal method",
+        "The intramuscular method",
+        "The oral method",
+        "The nasal method"
+      ],
+      "correctAnswer": "The recto-vaginal method"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Effective AI work requires accurate heat detection and",
+      "options": [
+        "Herd supervision",
+        "Accurate herd records",
+        "Feed storage",
+        "Housing design"
+      ],
+      "correctAnswer": "Herd supervision"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "One sign of oestrus in females is",
+      "options": [
+        "Restlessness",
+        "Deep sleep",
+        "Loss of hair",
+        "Constant coughing"
+      ],
+      "correctAnswer": "Restlessness"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "During oestrus, the vulva becomes",
+      "options": [
+        "Redder and more moist",
+        "Redder and completely dry",
+        "Paler and very dry",
+        "Covered with hair"
+      ],
+      "correctAnswer": "Redder and more moist"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "AI reduces the spread of infectious diseases such as",
+      "options": [
+        "Contagious abortion",
+        "Contagious foot rot",
+        "Bloat",
+        "Milk fever"
+      ],
+      "correctAnswer": "Contagious abortion"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "AI allows old, heavy or injured males to be",
+      "options": [
+        "Used for breeding",
+        "Sold for meat quickly",
+        "Removed from the farm",
+        "Used only for transport"
+      ],
+      "correctAnswer": "Used for breeding"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Embryo transfer moves embryos from a donor to a",
+      "options": [
+        "Recipient female",
+        "Young male",
+        "Different species",
+        "Feed supplier"
+      ],
+      "correctAnswer": "Recipient female"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "In embryo transfer, the donor female is usually",
+      "options": [
+        "Highly productive",
+        "Poorly productive",
+        "Very young",
+        "Infertile"
+      ],
+      "correctAnswer": "Highly productive"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "In embryo transfer, the recipient female is usually",
+      "options": [
+        "Less productive",
+        "More productive",
+        "A different species",
+        "A young male"
+      ],
+      "correctAnswer": "Less productive"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Embryos are recovered about seven days after",
+      "options": [
+        "Artificial insemination",
+        "Hormone treatment has ended",
+        "Natural mating only",
+        "Weaning of the calf"
+      ],
+      "correctAnswer": "Artificial insemination"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "On average, embryo transfer produces about six good embryos per",
+      "options": [
+        "Cow",
+        "Bull",
+        "Farm",
+        "Month"
+      ],
+      "correctAnswer": "Cow"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Embryo transfer is especially useful for multiplying offspring of",
+      "options": [
+        "Top female animals",
+        "Average male animals",
+        "Local crop varieties",
+        "Weak female animals"
+      ],
+      "correctAnswer": "Top female animals"
+    }
+  ]
+}

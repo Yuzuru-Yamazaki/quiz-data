@@ -1,0 +1,197 @@
+{
+    "title":  "5.1 Feed Resources in Ethiopia (Medium)",
+    "description":  "Comparisons and functions of major Ethiopian livestock feed resources",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "medium",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-resources",
+                 "medium"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "Why is proper feeding central to livestock enterprise feasibility?",
+                          "options":  [
+                                          "Feed is the largest operating cost",
+                                          "Feed removes all animal health care",
+                                          "Feed removes the need for water",
+                                          "Feed makes breeding unnecessary"
+                                      ],
+                          "correctAnswer":  "Feed is the largest operating cost"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "A farmer notices poor animal performance during a dry season. Which pasture fact explains this?",
+                          "options":  [
+                                          "Pasture quality drops in dry seasons",
+                                          "Pasture has no grasses in wet seasons",
+                                          "Pasture is richest during drought",
+                                          "Pasture cannot be grazed by cattle"
+                                      ],
+                          "correctAnswer":  "Pasture quality drops in dry seasons"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Which pasture practice helps ensure rapid and succulent growth?",
+                          "options":  [
+                                          "Applying urea and DAP fertilizers",
+                                          "Leaving weeds to protect soil",
+                                          "Increasing grazing pressure greatly",
+                                          "Stopping all pasture management"
+                                      ],
+                          "correctAnswer":  "Applying urea and DAP fertilizers"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "Why is overgrazing discouraged on natural pasture?",
+                          "options":  [
+                                          "It reduces pasture productivity",
+                                          "It increases legume protein greatly",
+                                          "It makes grasses grow faster there",
+                                          "It improves soil fertility a lot"
+                                      ],
+                          "correctAnswer":  "It reduces pasture productivity"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Which statement best describes crop residues as feed?",
+                          "options":  [
+                                          "Bulky, fibrous, and low in protein",
+                                          "Succulent, sweet, and high in fat",
+                                          "Balanced, complete, and very rich feed",
+                                          "Soft, juicy, and high in vitamins"
+                                      ],
+                          "correctAnswer":  "Bulky, fibrous, and low in protein"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "How can the feeding value of crop residues be improved?",
+                          "options":  [
+                                          "Supplement with legumes or concentrates",
+                                          "Store them in water for many months long",
+                                          "Mix them with sand and ash only always",
+                                          "Feed them only to poultry farms nearby"
+                                      ],
+                          "correctAnswer":  "Supplement with legumes or concentrates"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Why are crop residues generally unsuitable for pigs and poultry?",
+                          "options":  [
+                                          "They are fibrous and low in digestibility",
+                                          "They contain too much animal protein matter",
+                                          "They are too high in sugar content always",
+                                          "They dissolve quickly in clean water"
+                                      ],
+                          "correctAnswer":  "They are fibrous and low in digestibility"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "A farmer wants cheap protein to supplement straw. Which forage type fits best?",
+                          "options":  [
+                                          "Forage legumes such as vetch",
+                                          "Dry cereal straws only",
+                                          "Mature woody crop stalks",
+                                          "Unprocessed sugarcane bagasse"
+                                      ],
+                          "correctAnswer":  "Forage legumes such as vetch"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "How do grasses compare with legumes as forage crops?",
+                          "options":  [
+                                          "Grasses yield more per unit area",
+                                          "Legumes yield more per unit area",
+                                          "Grasses contain more protein",
+                                          "Legumes are higher in fiber"
+                                      ],
+                          "correctAnswer":  "Grasses yield more per unit area"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "What happens to forage nutritive value as plants mature?",
+                          "options":  [
+                                          "It generally declines with maturity",
+                                          "It generally increases with maturity",
+                                          "It stays the same at all stages",
+                                          "It becomes highest at full maturity"
+                                      ],
+                          "correctAnswer":  "It generally declines with maturity"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "Why might forage production be a profitable business in Ethiopia?",
+                          "options":  [
+                                          "Feed shortage creates strong demand",
+                                          "Forage can replace all cash crops grown",
+                                          "Animals do not need other feeds ever now",
+                                          "Pasture land needs no planning at all"
+                                      ],
+                          "correctAnswer":  "Feed shortage creates strong demand"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "Which product mix can a forage producer sell for income?",
+                          "options":  [
+                                          "Green forage, hay, and planting materials",
+                                          "Only bottled milk and butter products sold",
+                                          "Only meat and animal hides for sale only",
+                                          "Only fertilizer and pesticide inputs used"
+                                      ],
+                          "correctAnswer":  "Green forage, hay, and planting materials"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "What is the main feeding role of agro-industrial by-products?",
+                          "options":  [
+                                          "They supplement low-quality roughages",
+                                          "They replace drinking water fully always",
+                                          "They are used only for animal bedding now",
+                                          "They prevent animals from grazing land"
+                                      ],
+                          "correctAnswer":  "They supplement low-quality roughages"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "Which feature makes wheat bran useful in animal feeding?",
+                          "options":  [
+                                          "It is palatable and laxative",
+                                          "It is woody and indigestible",
+                                          "It is high in fat and wax",
+                                          "It is toxic to ruminants"
+                                      ],
+                          "correctAnswer":  "It is palatable and laxative"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Why is molasses often added to dry feeds?",
+                          "options":  [
+                                          "It is an appetizer and dust settler",
+                                          "It supplies most of the needed protein",
+                                          "It raises fiber content greatly always",
+                                          "It makes dry feeds hard to chew well"
+                                      ],
+                          "correctAnswer":  "It is an appetizer and dust settler"
+                      }
+                  ]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "6.2 Breed Improvement Methods (Medium)",
+  "description": "Comparing selection methods and breeding systems with their effects",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "breed-improvement-methods",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "How do local and exotic breeds differ in Ethiopia?",
+      "options": [
+        "Local adapt well; exotic yield more",
+        "Local yield more; exotic adapt well",
+        "Both are identical in all traits",
+        "Both are native to the country"
+      ],
+      "correctAnswer": "Local adapt well; exotic yield more"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why are cross-breeds often preferred by farmers?",
+      "options": [
+        "They combine useful traits of both parents",
+        "They combine useful housing traits of both",
+        "They always lack disease resistance",
+        "They grow more slowly than locals"
+      ],
+      "correctAnswer": "They combine useful traits of both parents"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A major disadvantage of importing exotic breeds is that they may",
+      "options": [
+        "Bring new diseases to the area",
+        "Improve local disease resistance",
+        "Reduce farm production costs",
+        "Adapt too easily to the farm"
+      ],
+      "correctAnswer": "Bring new diseases to the area"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Selection differs from culling because selection",
+      "options": [
+        "Keeps superior animals as parents",
+        "Removes all animals from the herd",
+        "Introduces foreign breeds",
+        "Changes the animal's feed"
+      ],
+      "correctAnswer": "Keeps superior animals as parents"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "What is the function of the breeding stock?",
+      "options": [
+        "To pass good qualities to offspring",
+        "To pass production records to the next herd",
+        "To supply meat for the market",
+        "To protect the farm from pests"
+      ],
+      "correctAnswer": "To pass good qualities to offspring"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Family selection is most useful when the family is",
+      "options": [
+        "Large in number",
+        "Small in number",
+        "Newly introduced",
+        "Poorly recorded"
+      ],
+      "correctAnswer": "Large in number"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Mass selection differs from progeny selection because mass selection uses",
+      "options": [
+        "Own performance only",
+        "Offspring performance only",
+        "Ancestor performance only",
+        "Relative performance only"
+      ],
+      "correctAnswer": "Own performance only"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Why is selection repeated over many generations?",
+      "options": [
+        "To fix desirable qualities in the herd",
+        "To fix many undesirable traits in the herd",
+        "To remove all records from the farm",
+        "To increase the number of diseases"
+      ],
+      "correctAnswer": "To fix desirable qualities in the herd"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "What is a key advantage of selection?",
+      "options": [
+        "Undesirable animals are detected and culled",
+        "Undesirable animals are kept and well protected",
+        "New genes are always introduced",
+        "It costs very little time and money"
+      ],
+      "correctAnswer": "Undesirable animals are detected and culled"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which statement describes a limitation of selection?",
+      "options": [
+        "It works only with existing genes",
+        "It works only with imported breeds",
+        "It removes all bad animals",
+        "It costs very little money"
+      ],
+      "correctAnswer": "It works only with existing genes"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "In-breeding is used mainly to produce",
+      "options": [
+        "Inbred lines for cross-breeding",
+        "Inbred lines for the local market",
+        "New species for the farm",
+        "Feed for other animals"
+      ],
+      "correctAnswer": "Inbred lines for cross-breeding"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Line-breeding differs from in-breeding because line-breeding mates",
+      "options": [
+        "Distantly related animals",
+        "Closely related animals",
+        "Animals of different species",
+        "Unrelated animals of one breed"
+      ],
+      "correctAnswer": "Distantly related animals"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Out-breeding is the opposite of",
+      "options": [
+        "In-breeding",
+        "Cross-breeding",
+        "Line-breeding",
+        "Selection"
+      ],
+      "correctAnswer": "In-breeding"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Cross-breeding can give offspring that",
+      "options": [
+        "Withstand climatic variation",
+        "Lose all disease resistance",
+        "Grow more slowly than parents",
+        "Produce fewer eggs and less milk"
+      ],
+      "correctAnswer": "Withstand climatic variation"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Heterosis, or hybrid vigor, refers to offspring that",
+      "options": [
+        "Outperform both parental breeds",
+        "Perform exactly like the weaker parent",
+        "Produce fewer offspring",
+        "Lose all desirable traits"
+      ],
+      "correctAnswer": "Outperform both parental breeds"
+    }
+  ]
+}

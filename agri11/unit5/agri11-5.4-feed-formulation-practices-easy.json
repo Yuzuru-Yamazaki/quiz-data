@@ -1,0 +1,197 @@
+{
+    "title":  "5.4 Feed Formulation Practices (Easy)",
+    "description":  "Basic ideas of ration formulation and the Pearson Square method",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "easy",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-formulation",
+                 "easy"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "Feed formulation is the process of",
+                          "options":  [
+                                          "Quantifying feed ingredients to mix",
+                                          "Selling animals at local markets now",
+                                          "Growing pasture on fenced land well",
+                                          "Milking cows twice each day now"
+                                      ],
+                          "correctAnswer":  "Quantifying feed ingredients to mix"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "A ration is the amount of feed given in",
+                          "options":  [
+                                          "A twenty-four hour period",
+                                          "A one-week period only now",
+                                          "A one-month period only now",
+                                          "A whole production year now"
+                                      ],
+                          "correctAnswer":  "A twenty-four hour period"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "A balanced ration supplies nutrients in the",
+                          "options":  [
+                                          "Right proportion and amount",
+                                          "Largest possible amount only",
+                                          "Cheapest price only",
+                                          "Smallest possible amount only"
+                                      ],
+                          "correctAnswer":  "Right proportion and amount"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "Maintenance ration is the minimum feed needed to",
+                          "options":  [
+                                          "Maintain the animal",
+                                          "Fatten the animal quickly",
+                                          "Increase egg production",
+                                          "Double milk production"
+                                      ],
+                          "correctAnswer":  "Maintain the animal"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Production ration is feed given",
+                          "options":  [
+                                          "Beyond maintenance needs",
+                                          "Instead of drinking water",
+                                          "Only during drought years",
+                                          "Only to newborn calves"
+                                      ],
+                          "correctAnswer":  "Beyond maintenance needs"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Which is an example of a production purpose?",
+                          "options":  [
+                                          "Milk production",
+                                          "Body maintenance only",
+                                          "Resting in shade",
+                                          "Breathing and walking"
+                                      ],
+                          "correctAnswer":  "Milk production"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "A good ration should be",
+                          "options":  [
+                                          "Palatable to the target animal",
+                                          "Moldy and dusty for storage now",
+                                          "Too hard to digest fully now",
+                                          "Free of all dry matter now"
+                                      ],
+                          "correctAnswer":  "Palatable to the target animal"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "A good ration should be fairly bulky to",
+                          "options":  [
+                                          "Satisfy hunger and aid passage",
+                                          "Reduce all feed intake quickly",
+                                          "Make feed difficult to chew",
+                                          "Prevent animals from drinking"
+                                      ],
+                          "correctAnswer":  "Satisfy hunger and aid passage"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Which method is described as the most well-known for balancing diets?",
+                          "options":  [
+                                          "Pearson Square method",
+                                          "Silage making method",
+                                          "Hay curing method",
+                                          "Tripod storage method"
+                                      ],
+                          "correctAnswer":  "Pearson Square method"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "The Pearson Square method can balance a ration for",
+                          "options":  [
+                                          "Protein or energy requirements",
+                                          "Color or smell requirements only",
+                                          "Height or age requirements only",
+                                          "Breed or coat requirements only"
+                                      ],
+                          "correctAnswer":  "Protein or energy requirements"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "In the Pearson Square method, the desired value is placed",
+                          "options":  [
+                                          "In the middle of the square",
+                                          "Outside the square only now",
+                                          "At the top right corner now",
+                                          "Below the square only now"
+                                      ],
+                          "correctAnswer":  "In the middle of the square"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "To use the Pearson Square, one feed must be above and the other",
+                          "options":  [
+                                          "Below the desired level",
+                                          "Equal to the desired level",
+                                          "Twice the desired level",
+                                          "Unrelated to the desired level"
+                                      ],
+                          "correctAnswer":  "Below the desired level"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "In the example, the desired crude protein level was",
+                          "options":  [
+                                          "16%",
+                                          "9.5%",
+                                          "23%",
+                                          "42%"
+                                      ],
+                          "correctAnswer":  "16%"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "In the example, maize was used as a feed with",
+                          "options":  [
+                                          "9.5% crude protein",
+                                          "16% crude protein now",
+                                          "42% crude protein now",
+                                          "23% crude protein now"
+                                      ],
+                          "correctAnswer":  "9.5% crude protein"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "In the example, soybean meal was used as a feed with",
+                          "options":  [
+                                          "42% crude protein",
+                                          "9.5% crude protein",
+                                          "16% crude protein",
+                                          "10.5% crude protein"
+                                      ],
+                          "correctAnswer":  "42% crude protein"
+                      }
+                  ]
+}

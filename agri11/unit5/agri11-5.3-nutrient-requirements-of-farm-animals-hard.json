@@ -1,0 +1,197 @@
+{
+    "title":  "5.3 Nutrient Requirements of Farm Animals (Hard)",
+    "description":  "Applied and scenario-based questions on nutrient functions and deficiencies",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "hard",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "nutrient-requirements",
+                 "hard"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "A cow receives enough feed energy but too little water. Which problem is most likely first?",
+                          "options":  [
+                                          "Poor digestion and body regulation",
+                                          "Excess bone growth and hardness",
+                                          "Higher vitamin storage in tissues",
+                                          "Increased protein storage in muscle"
+                                      ],
+                          "correctAnswer":  "Poor digestion and body regulation"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "A farmer feeds mostly mature straw and low-energy residues. Which nutrient gap is most likely?",
+                          "options":  [
+                                          "Insufficient carbohydrate energy supply",
+                                          "Excess water-soluble vitamin supply now",
+                                          "Too much fat from normal roughages only",
+                                          "Too much stored protein in the body"
+                                      ],
+                          "correctAnswer":  "Insufficient carbohydrate energy supply"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Young animals are growing slowly on a ration low in oilseed cakes and legumes. Which nutrient is most limiting?",
+                          "options":  [
+                                          "Protein for tissue growth",
+                                          "Water for body cooling",
+                                          "Carbohydrate for fiber digestion",
+                                          "Vitamin K for blood clotting only"
+                                      ],
+                          "correctAnswer":  "Protein for tissue growth"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "A ration is rich in energy but animals show poor reproduction and weak condition. Which explanation fits the text?",
+                          "options":  [
+                                          "Fat or protein deficiency may be limiting performance",
+                                          "Energy alone guarantees reproduction and growth always",
+                                          "Minerals are never linked to reproduction in animals",
+                                          "Water-soluble vitamins are stored for many months"
+                                      ],
+                          "correctAnswer":  "Fat or protein deficiency may be limiting performance"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "A herd has stiff joints, weakened bones, and reduced milk yield. Which nutrient issue is most consistent?",
+                          "options":  [
+                                          "Mineral deficiency",
+                                          "Vitamin C excess",
+                                          "Carbohydrate excess",
+                                          "Protein oversupply"
+                                      ],
+                          "correctAnswer":  "Mineral deficiency"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "A farmer gives large mineral doses thinking more is always better. What risk does the text mention?",
+                          "options":  [
+                                          "Excess mineral intake can cause toxicity",
+                                          "Excess minerals turn into vitamins",
+                                          "Excess minerals improve water balance only",
+                                          "Excess minerals have no effect on animals"
+                                      ],
+                          "correctAnswer":  "Excess mineral intake can cause toxicity"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Animals fed no green fodder or vegetables develop scaly skin and poor resistance. Which nutrient group is most likely lacking?",
+                          "options":  [
+                                          "Vitamins",
+                                          "Carbohydrates",
+                                          "Fats only",
+                                          "Macro minerals only"
+                                      ],
+                          "correctAnswer":  "Vitamins"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "Why is daily supply important for vitamin B and C but not the main issue for vitamin A and D storage in the same way?",
+                          "options":  [
+                                          "B and C are water-soluble and not stored",
+                                          "A and D are water-soluble and not stored",
+                                          "B and C are fat-soluble and stored long term",
+                                          "A and D must be supplied every hour"
+                                      ],
+                          "correctAnswer":  "B and C are water-soluble and not stored"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "A diet has enough carbohydrates but almost no oilseed cakes, fish meal, or legumes. Which outcome is most likely?",
+                          "options":  [
+                                          "Poor growth due to inadequate protein",
+                                          "Better growth due to low protein intake",
+                                          "No change because carbohydrates replace protein",
+                                          "Improved reproduction from low amino acids"
+                                      ],
+                          "correctAnswer":  "Poor growth due to inadequate protein"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "A farmer asks why grazing pasture alone may not supply enough fat. Which answer matches the text?",
+                          "options":  [
+                                          "Normal roughages contain very little fat",
+                                          "Normal roughages contain too much fat",
+                                          "Pasture fat cannot be digested by animals",
+                                          "Fat is only found in drinking water"
+                                      ],
+                          "correctAnswer":  "Normal roughages contain very little fat"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "A lactating cow needs feed for maintenance and milk production. Which concept explains this increased need?",
+                          "options":  [
+                                          "Nutrient requirement includes production needs",
+                                          "Maintenance ration covers all production needs",
+                                          "Lactation reduces total nutrient demand",
+                                          "Water can replace production nutrients"
+                                      ],
+                          "correctAnswer":  "Nutrient requirement includes production needs"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "A feed plan includes grains, oilseed cake, mineral lick, green fodder, and clean water. What is the main strength of this plan?",
+                          "options":  [
+                                          "It covers the major nutrient groups together",
+                                          "It focuses only on carbohydrates and fiber",
+                                          "It removes the need for vitamins and minerals",
+                                          "It supplies protein but no energy sources"
+                                      ],
+                          "correctAnswer":  "It covers the major nutrient groups together"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "An animal chews wood and metal and has low feed intake. Which adjustment is most justified?",
+                          "options":  [
+                                          "Check and correct mineral supply",
+                                          "Reduce all water offered to the animal",
+                                          "Remove roughage and feed only molasses",
+                                          "Increase fiber and lower mineral intake"
+                                      ],
+                          "correctAnswer":  "Check and correct mineral supply"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "A farmer sees reduced feed intake and prolonged fattening in cattle. Which deficiency from the table best matches this pattern?",
+                          "options":  [
+                                          "Carbohydrate deficiency",
+                                          "Vitamin A excess in feed",
+                                          "Water oversupply problem",
+                                          "Sodium toxicity problem"
+                                      ],
+                          "correctAnswer":  "Carbohydrate deficiency"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Which feeding decision best reflects the text\u0027s overall message on nutrients?",
+                          "options":  [
+                                          "Provide balanced nutrients according to animal needs",
+                                          "Focus on one nutrient and ignore the other needs now",
+                                          "Use excess protein to replace all mineral needs now",
+                                          "Feed only roughages to every class of farm animal"
+                                      ],
+                          "correctAnswer":  "Provide balanced nutrients according to animal needs"
+                      }
+                  ]
+}

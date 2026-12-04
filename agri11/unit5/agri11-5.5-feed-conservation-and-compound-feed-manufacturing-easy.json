@@ -1,0 +1,197 @@
+{
+    "title":  "5.5 Feed Conservation and Compound Feed Manufacturing (Easy)",
+    "description":  "Basic facts about hay, silage, and compound feed manufacturing",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "easy",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-conservation",
+                 "easy"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "Feed conservation helps livestock during periods of",
+                          "options":  [
+                                          "Feed shortage",
+                                          "Rapid breeding",
+                                          "High rainfall only",
+                                          "Daily milking"
+                                      ],
+                          "correctAnswer":  "Feed shortage"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "The two common methods of forage conservation are",
+                          "options":  [
+                                          "Hay and silage making",
+                                          "Grazing and browsing now",
+                                          "Milling and mixing now",
+                                          "Drying and roasting now"
+                                      ],
+                          "correctAnswer":  "Hay and silage making"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Hay is forage preserved by",
+                          "options":  [
+                                          "Drying",
+                                          "Freezing",
+                                          "Boiling",
+                                          "Smoking"
+                                      ],
+                          "correctAnswer":  "Drying"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "The aim of hay making is to reduce moisture to about",
+                          "options":  [
+                                          "15 to 20 percent",
+                                          "30 to 40 percent",
+                                          "50 to 60 percent",
+                                          "70 to 90 percent"
+                                      ],
+                          "correctAnswer":  "15 to 20 percent"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "The process of reducing moisture in hay making is called",
+                          "options":  [
+                                          "Curing",
+                                          "Ensiling",
+                                          "Pelleting",
+                                          "Grinding"
+                                      ],
+                          "correctAnswer":  "Curing"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Hay can be stored in a bale or a",
+                          "options":  [
+                                          "Tripod system",
+                                          "Silo pit only",
+                                          "Metal drum only",
+                                          "Plastic bottle"
+                                      ],
+                          "correctAnswer":  "Tripod system"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Silage is made by controlled fermentation under",
+                          "options":  [
+                                          "Anaerobic conditions",
+                                          "Aerobic conditions now",
+                                          "Sunny conditions now",
+                                          "Flooded conditions now"
+                                      ],
+                          "correctAnswer":  "Anaerobic conditions"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "The process of making silage is also called",
+                          "options":  [
+                                          "Ensilage",
+                                          "Baling",
+                                          "Curing",
+                                          "Threshing"
+                                      ],
+                          "correctAnswer":  "Ensilage"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "A structure used for ensiling feed is called a",
+                          "options":  [
+                                          "Silo",
+                                          "Barn",
+                                          "Trough",
+                                          "Hutch"
+                                      ],
+                          "correctAnswer":  "Silo"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "Silage fermentation usually takes about",
+                          "options":  [
+                                          "2 to 4 weeks",
+                                          "2 to 4 days",
+                                          "5 to 6 months",
+                                          "1 to 2 years"
+                                      ],
+                          "correctAnswer":  "2 to 4 weeks"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "Silage is best fed to",
+                          "options":  [
+                                          "Ruminants",
+                                          "Poultry only",
+                                          "Fish only",
+                                          "Bees only"
+                                      ],
+                          "correctAnswer":  "Ruminants"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "Compound feed manufacturing blends ingredients into a",
+                          "options":  [
+                                          "Homogenous mixture",
+                                          "Loose dry residue now",
+                                          "Single green crop now",
+                                          "Liquid fertilizer now"
+                                      ],
+                          "correctAnswer":  "Homogenous mixture"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "The main ingredients of commercial feeds in Ethiopia are cereals and",
+                          "options":  [
+                                          "Agro-industrial by-products",
+                                          "Imported fish products only",
+                                          "Forest tree leaves only",
+                                          "Household plastic wastes"
+                                      ],
+                          "correctAnswer":  "Agro-industrial by-products"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "Premixes are added to compound feed in",
+                          "options":  [
+                                          "Small levels",
+                                          "Equal halves",
+                                          "Large bulk only",
+                                          "Random amounts"
+                                      ],
+                          "correctAnswer":  "Small levels"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Premixes are mixtures of vitamins, minerals, trace elements, and",
+                          "options":  [
+                                          "Other feed additives",
+                                          "Only drinking water",
+                                          "Only cereal grains",
+                                          "Only pasture grasses"
+                                      ],
+                          "correctAnswer":  "Other feed additives"
+                      }
+                  ]
+}

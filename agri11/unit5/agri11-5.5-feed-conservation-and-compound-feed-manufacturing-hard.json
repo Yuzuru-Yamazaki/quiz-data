@@ -1,0 +1,197 @@
+{
+    "title":  "5.5 Feed Conservation and Compound Feed Manufacturing (Hard)",
+    "description":  "Scenario-based questions on hay, silage, and compound feed production decisions",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "hard",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-conservation",
+                 "hard"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "A farmer stores green forage at 80% moisture without drying. Which conservation step was missed?",
+                          "options":  [
+                                          "Curing the forage to make safe hay",
+                                          "Packing the forage for silage fermentation",
+                                          "Adding premixes to the forage mix",
+                                          "Grinding the forage into compound feed"
+                                      ],
+                          "correctAnswer":  "Curing the forage to make safe hay"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "Rainy weather makes sun drying unreliable. Which conservation method is better suited to succulent forage?",
+                          "options":  [
+                                          "Silage making under anaerobic conditions",
+                                          "Hay making with long field curing time now",
+                                          "Open-air drying without any cover now",
+                                          "Leaving forage uncut until it dries now"
+                                      ],
+                          "correctAnswer":  "Silage making under anaerobic conditions"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "A silage pit is filled loosely and sealed late. What is the most likely result?",
+                          "options":  [
+                                          "Poor fermentation due to trapped air",
+                                          "Faster pH drop and better preservation",
+                                          "Immediate hay formation in the pit",
+                                          "Higher protein content without losses"
+                                      ],
+                          "correctAnswer":  "Poor fermentation due to trapped air"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "A farmer opens the whole silage pit each day for feeding. What problem does this practice create?",
+                          "options":  [
+                                          "Air enters and spoilage increases",
+                                          "Fermentation stops and hay improves",
+                                          "Moisture drops to ideal hay level",
+                                          "Nutrient content becomes uniform"
+                                      ],
+                          "correctAnswer":  "Air enters and spoilage increases"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "A worker plans to feed fresh silage to hungry calves under six months old. What should be done instead?",
+                          "options":  [
+                                          "Do not feed it to those calves",
+                                          "Feed a larger amount immediately",
+                                          "Feed it before any other ration",
+                                          "Mix it with soil to reduce acidity"
+                                      ],
+                          "correctAnswer":  "Do not feed it to those calves"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "A farmer ensiles maize at the right stage but does not chop it. Which difficulty is most likely?",
+                          "options":  [
+                                          "Packing will be harder and air removal poor",
+                                          "Fermentation will finish in a few hours now",
+                                          "The silage will turn into dry hay quickly",
+                                          "The crop will gain extra sugar content now"
+                                      ],
+                          "correctAnswer":  "Packing will be harder and air removal poor"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "After two weeks, a well-sealed silage pit is opened. Which outcome indicates normal fermentation?",
+                          "options":  [
+                                          "Organic acids formed and pH dropped",
+                                          "Oxygen increased and molds dominated",
+                                          "The forage stayed fully fresh and green",
+                                          "Carbohydrates remained unchanged"
+                                      ],
+                          "correctAnswer":  "Organic acids formed and pH dropped"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "A producer wants conserved feed that is easy to market as a cash crop. Which option best fits the text?",
+                          "options":  [
+                                          "Baled hay",
+                                          "Open silage face",
+                                          "Uncut green pasture",
+                                          "Loose wet forage"
+                                      ],
+                          "correctAnswer":  "Baled hay"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Late harvesting produced hay with lower nutrient content. What lesson does this illustrate?",
+                          "options":  [
+                                          "Harvest stage affects hay quality",
+                                          "Hay quality depends only on storage",
+                                          "Baling always improves nutrient value",
+                                          "Tripod storage prevents nutrient loss"
+                                      ],
+                          "correctAnswer":  "Harvest stage affects hay quality"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "A feed mill mixes cereals, bran, salt, limestone, and a vitamin-mineral premix for layers. What is the main purpose of this process?",
+                          "options":  [
+                                          "Produce a balanced compound feed for the species",
+                                          "Preserve green fodder by anaerobic fermentation now",
+                                          "Convert crop residues into pasture grass only",
+                                          "Increase moisture for long-term storage only"
+                                      ],
+                          "correctAnswer":  "Produce a balanced compound feed for the species"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "A manager skips quality control during grinding and mixing. Why is this a serious mistake?",
+                          "options":  [
+                                          "Quality control is essential at all stages",
+                                          "Quality control is needed only at feeding",
+                                          "Quality control matters only for silage pits",
+                                          "Quality control applies only to hay baling"
+                                      ],
+                          "correctAnswer":  "Quality control is essential at all stages"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "A farmer wants to include premix in a ration. Which use is correct?",
+                          "options":  [
+                                          "Add it in small levels to balance nutrients",
+                                          "Use it as the main bulk ingredient",
+                                          "Replace all cereals and by-products with it",
+                                          "Feed it alone as the only energy source"
+                                      ],
+                          "correctAnswer":  "Add it in small levels to balance nutrients"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "Which situation best justifies choosing silage over hay?",
+                          "options":  [
+                                          "Succulent fodder is available but drying is difficult",
+                                          "The farmer needs a dry feed for easy long transport now",
+                                          "The crop is already cured to 18% moisture level",
+                                          "The goal is to make compact bales for market sale"
+                                      ],
+                          "correctAnswer":  "Succulent fodder is available but drying is difficult"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "A cooperative follows the silage checklist: wilt, chop, add molasses, pack, and seal. What is the next key step?",
+                          "options":  [
+                                          "Allow fermentation for 2 to 4 weeks",
+                                          "Open the whole pit the same day",
+                                          "Dry the material until it becomes hay",
+                                          "Feed it immediately to all animals"
+                                      ],
+                          "correctAnswer":  "Allow fermentation for 2 to 4 weeks"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "A farmer compares hay and compound feed. Which distinction is accurate?",
+                          "options":  [
+                                          "Hay conserves forage; compound feed blends ingredients",
+                                          "Hay is a premix; compound feed is a pasture crop only now",
+                                          "Both are made only by anaerobic fermentation process now",
+                                          "Both are mainly used to replace drinking water only now"
+                                      ],
+                          "correctAnswer":  "Hay conserves forage; compound feed blends ingredients"
+                      }
+                  ]
+}

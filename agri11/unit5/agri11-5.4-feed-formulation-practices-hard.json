@@ -1,0 +1,197 @@
+{
+    "title":  "5.4 Feed Formulation Practices (Hard)",
+    "description":  "Problem-solving questions on ration design and Pearson Square calculations",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "hard",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-formulation",
+                 "hard"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "A farmer uses the Pearson Square with maize (9.5% CP) and soybean meal (42% CP) for a 16% CP ration. Which result is correct for 100 kg?",
+                          "options":  [
+                                          "80 kg maize and 20 kg soybean meal",
+                                          "20 kg maize and 80 kg soybean meal",
+                                          "65 kg maize and 35 kg soybean meal",
+                                          "50 kg maize and 50 kg soybean meal"
+                                      ],
+                          "correctAnswer":  "80 kg maize and 20 kg soybean meal"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "Selam wants a 23% CP broiler starter ration using maize (10.5% CP) and soybean meal (37.4% CP). Which mix is closest for 2000 kg?",
+                          "options":  [
+                                          "1070 kg maize and 930 kg soybean meal",
+                                          "930 kg maize and 1070 kg soybean meal",
+                                          "1600 kg maize and 400 kg soybean meal",
+                                          "400 kg maize and 1600 kg soybean meal"
+                                      ],
+                          "correctAnswer":  "1070 kg maize and 930 kg soybean meal"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Why would the Pearson Square fail if both available feeds had lower protein than the target?",
+                          "options":  [
+                                          "Neither feed can pull the mixture up to the target",
+                                          "The square only works with three feeds total only now",
+                                          "The target must always be below both feed values",
+                                          "The method ignores nutrient percentages in feeds"
+                                      ],
+                          "correctAnswer":  "Neither feed can pull the mixture up to the target"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "A cow is neither gaining nor losing weight on its current ration. This ration is best described as",
+                          "options":  [
+                                          "A maintenance ration",
+                                          "A production ration",
+                                          "A finishing ration only",
+                                          "A starter ration only"
+                                      ],
+                          "correctAnswer":  "A maintenance ration"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "A dairy cow needs extra feed for milk after maintenance needs are met. What should be added?",
+                          "options":  [
+                                          "A production ration",
+                                          "A lower dry matter ration",
+                                          "Only clean water",
+                                          "Only a mineral lick"
+                                      ],
+                          "correctAnswer":  "A production ration"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "A ration meets protein on paper but animals refuse it. Which ration quality was neglected?",
+                          "options":  [
+                                          "Palatability",
+                                          "Crude protein value",
+                                          "Dry matter calculation",
+                                          "Ingredient availability"
+                                      ],
+                          "correctAnswer":  "Palatability"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "A feed is cheap and available but moldy and dusty. Why should it be rejected for a good ration?",
+                          "options":  [
+                                          "A good ration should be fresh and clean",
+                                          "A good ration should be hard to digest now",
+                                          "A good ration should avoid dry matter now",
+                                          "A good ration should contain many weeds"
+                                      ],
+                          "correctAnswer":  "A good ration should be fresh and clean"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "A farmer wants to balance a ration for energy instead of protein. Can the Pearson Square still be used?",
+                          "options":  [
+                                          "Yes, it can be used for ME or CP",
+                                          "No, it works only for protein needs",
+                                          "No, it works only for mineral needs",
+                                          "Yes, but only for vitamin needs"
+                                      ],
+                          "correctAnswer":  "Yes, it can be used for ME or CP"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Which mistake would make a Pearson Square setup invalid?",
+                          "options":  [
+                                          "Using two feeds both above the target level",
+                                          "Placing the target value in the middle box",
+                                          "Subtracting diagonally across the square now",
+                                          "Using the result to calculate feed weights now"
+                                      ],
+                          "correctAnswer":  "Using two feeds both above the target level"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "A farmer has a high-protein supplement and a low-protein grain. What is the first step in the Pearson Square method?",
+                          "options":  [
+                                          "Draw a square and put the desired value in the middle",
+                                          "Mix the feeds before calculating the percentages now",
+                                          "Multiply the two protein values together first now only",
+                                          "Subtract the feed weights from the target value now"
+                                      ],
+                          "correctAnswer":  "Draw a square and put the desired value in the middle"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "A balanced ration is most useful when feed supply is scarce because it helps the farmer",
+                          "options":  [
+                                          "Meet animal needs efficiently from available ingredients",
+                                          "Feed animals randomly without measuring the amounts given",
+                                          "Use only one ingredient regardless of feed quality now",
+                                          "Avoid considering nutrient requirements for animals"
+                                      ],
+                          "correctAnswer":  "Meet animal needs efficiently from available ingredients"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "If a ration is too low in bulk, which problem is most likely according to the text?",
+                          "options":  [
+                                          "It may not satisfy hunger properly",
+                                          "It will always supply too much protein",
+                                          "It will become impossible to digest",
+                                          "It will eliminate the need for water"
+                                      ],
+                          "correctAnswer":  "It may not satisfy hunger properly"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "A student computes Pearson Square parts as 26 and 6.5. What is the total part used for percentage calculation?",
+                          "options":  [
+                                          "32.5 parts",
+                                          "19.5 parts",
+                                          "16.0 parts",
+                                          "42.0 parts"
+                                      ],
+                          "correctAnswer":  "32.5 parts"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "A farmer wants 100 kg of feed at 16% CP using maize at 9.5% CP and SBM at 42% CP. Which reasoning is correct?",
+                          "options":  [
+                                          "More maize is needed because it is closer to 16%",
+                                          "More SBM is needed because it is closer to 16%",
+                                          "Equal amounts are needed because there are two feeds",
+                                          "Only SBM should be used because protein is higher"
+                                      ],
+                          "correctAnswer":  "More maize is needed because it is closer to 16%"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Which plan best reflects good ration formulation practice?",
+                          "options":  [
+                                          "Set a target, choose suitable feeds, and calculate proportions",
+                                          "Buy cheap feed and ignore animal nutrient needs completely now",
+                                          "Use one feed only to keep mixing simple for everyone here",
+                                          "Increase ration size until animals stop eating feed now"
+                                      ],
+                          "correctAnswer":  "Set a target, choose suitable feeds, and calculate proportions"
+                      }
+                  ]
+}

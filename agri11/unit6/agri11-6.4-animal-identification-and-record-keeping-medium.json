@@ -1,0 +1,197 @@
+{
+  "title": "6.4 Animal Identification and Record Keeping (Medium)",
+  "description": "How records support selection, culling and treatment tracking",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "animal-identification",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "How do performance records support culling decisions?",
+      "options": [
+        "They show which animals perform poorly",
+        "They show which animals perform strongly",
+        "They show which animals are oldest",
+        "They replace the need for observation"
+      ],
+      "correctAnswer": "They show which animals perform poorly"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why are accurate records important for genetic progress?",
+      "options": [
+        "They guide selection decisions",
+        "They confuse selection decisions",
+        "They replace genetic selection",
+        "They slow all breeding work"
+      ],
+      "correctAnswer": "They guide selection decisions"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Which record is directly linked to an animal's parentage?",
+      "options": [
+        "Its individual identification",
+        "Its individual pen number only",
+        "Its housing colour",
+        "Its feed brand"
+      ],
+      "correctAnswer": "Its individual identification"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A farmer wants to know which cows responded to treatment. The best tool is",
+      "options": [
+        "Individual treatment records",
+        "Group-level treatment records",
+        "A new animal house",
+        "A feed storage plan"
+      ],
+      "correctAnswer": "Individual treatment records"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Permanent identification differs from temporary marking because permanent methods",
+      "options": [
+        "Remain on the animal",
+        "Fade after one season",
+        "Use only chalk",
+        "Last for one day"
+      ],
+      "correctAnswer": "Remain on the animal"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which method is suitable for quickly marking animals for a short period?",
+      "options": [
+        "Tail marking with chalk",
+        "Branding with a hot iron",
+        "Implanting a microchip",
+        "Tattooing the ear"
+      ],
+      "correctAnswer": "Tail marking with chalk"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Why do breeders record phenotypic traits such as height and colour?",
+      "options": [
+        "To measure observable performance",
+        "To measure observable market prices",
+        "To change the animal's genes",
+        "To stop all animal selection"
+      ],
+      "correctAnswer": "To measure observable performance"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which farm decision is best supported by production records?",
+      "options": [
+        "Choosing which stock to keep",
+        "Choosing which buildings to paint",
+        "Choosing the house paint",
+        "Choosing the market day"
+      ],
+      "correctAnswer": "Choosing which stock to keep"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "How does identification help with medication tracking?",
+      "options": [
+        "It links treatment to one animal",
+        "It links treatment to the whole herd",
+        "It treats all animals at once",
+        "It removes the need for drugs"
+      ],
+      "correctAnswer": "It links treatment to one animal"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Why is data accuracy critical in a breeding programme?",
+      "options": [
+        "Decisions depend on correct data",
+        "Decisions depend on incorrect data",
+        "Decisions depend on old data",
+        "Records are never used again"
+      ],
+      "correctAnswer": "Decisions depend on correct data"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which set contains only permanent identification methods?",
+      "options": [
+        "Branding, ear tags and microchips",
+        "Chalk, hair clipping and dye",
+        "Tail marking and fur dyeing",
+        "Chalk, branding and hair clipping"
+      ],
+      "correctAnswer": "Branding, ear tags and microchips"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which set contains only temporary identification methods?",
+      "options": [
+        "Tail marking, hair clipping and dye",
+        "Tail marking, hair clipping and branding",
+        "Ear tags, tattoos and microchips",
+        "Branding, ear notches and tags"
+      ],
+      "correctAnswer": "Tail marking, hair clipping and dye"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which statement about identification methods is supported by the text?",
+      "options": [
+        "Branding and ear tags are permanent",
+        "Branding and chalk marks are permanent",
+        "Ear tags and dye are temporary",
+        "Microchips and chalk are permanent"
+      ],
+      "correctAnswer": "Branding and ear tags are permanent"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "A farmer dyes an animal's fur before a show. This is an example of",
+      "options": [
+        "Temporary identification",
+        "Permanent identification",
+        "Genetic improvement",
+        "Embryo transfer"
+      ],
+      "correctAnswer": "Temporary identification"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Why are birth dates recorded for individual animals?",
+      "options": [
+        "To track age and performance",
+        "To track age and market prices",
+        "To choose the feed brand",
+        "To design the animal house"
+      ],
+      "correctAnswer": "To track age and performance"
+    }
+  ]
+}

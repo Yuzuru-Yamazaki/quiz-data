@@ -1,0 +1,197 @@
+{
+  "title": "6.3 Farm Animal Reproductive Technologies (Hard)",
+  "description": "Applied scenarios on planning and troubleshooting AI and embryo transfer",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "reproductive-technologies",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A farmer uses one superior bull's semen on 200 cows. This is an advantage because AI",
+      "options": [
+        "Extends the reach of superior males",
+        "Extends the reach of inferior males",
+        "Extends the reach of local males",
+        "Limits superior males to few cows"
+      ],
+      "correctAnswer": "Extends the reach of superior males"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Semen is stored at -196 °C. What does this allow?",
+      "options": [
+        "Long-term preservation of semen",
+        "Short-term preservation of semen",
+        "Rapid spoilage of the semen",
+        "Growth of bacteria in semen"
+      ],
+      "correctAnswer": "Long-term preservation of semen"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A cow is in heat but inseminated two days later. The likely result is",
+      "options": [
+        "Lower conception success",
+        "Higher conception success",
+        "Unchanged conception success",
+        "Immediate pregnancy"
+      ],
+      "correctAnswer": "Lower conception success"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "An AI technician skips sterilizing the gun. The likely consequence is",
+      "options": [
+        "Lower fertility and infection risk",
+        "Lower fertility and record accuracy",
+        "Higher fertility in the herd",
+        "Faster genetic improvement"
+      ],
+      "correctAnswer": "Lower fertility and infection risk"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A farmer wants to multiply a top cow's offspring quickly. The best method is",
+      "options": [
+        "Embryo transfer",
+        "Breed introduction",
+        "Mass selection",
+        "In-breeding"
+      ],
+      "correctAnswer": "Embryo transfer"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why can ET spread superior female genes faster than natural breeding?",
+      "options": [
+        "A donor can produce many embryos",
+        "A donor can produce very few embryos",
+        "A donor produces one calf per year",
+        "Recipients produce no calves"
+      ],
+      "correctAnswer": "A donor can produce many embryos"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which practice requires trained staff and specialist equipment?",
+      "options": [
+        "Artificial insemination",
+        "Improved record keeping",
+        "Natural mating",
+        "Pasture grazing"
+      ],
+      "correctAnswer": "Artificial insemination"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which sequence correctly describes embryo transfer?",
+      "options": [
+        "Hormone, insemination, recovery, transfer",
+        "Recovery, hormone, transfer, insemination",
+        "Transfer, recovery, hormone, insemination",
+        "Insemination, transfer, recovery, hormone"
+      ],
+      "correctAnswer": "Hormone, insemination, recovery, transfer"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "An embryo is recovered seven days after insemination. Why is timing important?",
+      "options": [
+        "The embryo must be pre-implantation",
+        "The embryo must be post-implantation",
+        "The embryo must be fully grown",
+        "The recipient must be male"
+      ],
+      "correctAnswer": "The embryo must be pre-implantation"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A farmer uses ET but keeps recipients under poor feeding. The likely result is",
+      "options": [
+        "Poor pregnancy and calving rates",
+        "Perfect pregnancy in all recipients",
+        "Little effect of feed on pregnancy",
+        "Faster embryo development"
+      ],
+      "correctAnswer": "Poor pregnancy and calving rates"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which pair of techniques best matches male and female genetic exploitation?",
+      "options": [
+        "AI for males; ET for females",
+        "ET for males; AI for females",
+        "AI and ET both for males",
+        "Both techniques ignore genetics"
+      ],
+      "correctAnswer": "AI for males; ET for females"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "A farmer's AI results are poor despite healthy cows. Which factor is most likely?",
+      "options": [
+        "Inaccurate heat detection",
+        "Excessively clean equipment",
+        "Too many breeding records",
+        "Very fertile superior bulls"
+      ],
+      "correctAnswer": "Inaccurate heat detection"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Why is ET described as a tool for exchanging genetic material between countries?",
+      "options": [
+        "Embryos can be shipped without live animals",
+        "Embryos can be shipped together with live animals",
+        "Live animals must always be transported",
+        "Embryos spoil during any storage"
+      ],
+      "correctAnswer": "Embryos can be shipped without live animals"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "An untested bull is used in AI. The herd risk is",
+      "options": [
+        "Increased spread of genital disease",
+        "Reduced spread of genital infections",
+        "Improved fertility in all cows",
+        "Stable herd health"
+      ],
+      "correctAnswer": "Increased spread of genital disease"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which plan best combines AI and ET on a dairy farm?",
+      "options": [
+        "Use AI on donors, then transfer embryos",
+        "Use AI only on recipients after transfer",
+        "Use ET on donors, then AI on embryos",
+        "Use both techniques on local markets"
+      ],
+      "correctAnswer": "Use AI on donors, then transfer embryos"
+    }
+  ]
+}

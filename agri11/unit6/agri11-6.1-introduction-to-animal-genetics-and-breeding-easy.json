@@ -1,0 +1,197 @@
+{
+  "title": "6.1 Introduction to Animal Genetics and Breeding (Easy)",
+  "description": "Basic definitions of genetics, genes, DNA and the objectives of animal breeding",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "animal-genetics-and-breeding",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Genetics is the study of",
+      "options": [
+        "Heredity and inherited traits",
+        "Heredity, nutrition and housing",
+        "Feeding and animal health",
+        "Housing and farm records"
+      ],
+      "correctAnswer": "Heredity and inherited traits"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "The passing of genetic information from parents to offspring is called",
+      "options": [
+        "Heredity",
+        "Breeding",
+        "Selection",
+        "Culling"
+      ],
+      "correctAnswer": "Heredity"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Genes are small sections of",
+      "options": [
+        "DNA",
+        "RNA",
+        "Protein",
+        "Water"
+      ],
+      "correctAnswer": "DNA"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The molecule that contains the genetic code of an organism is",
+      "options": [
+        "DNA",
+        "RNA",
+        "Protein",
+        "Cellulose"
+      ],
+      "correctAnswer": "DNA"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Genes are found within",
+      "options": [
+        "Chromosomes",
+        "Cell membranes",
+        "Cell walls",
+        "Cytoplasm"
+      ],
+      "correctAnswer": "Chromosomes"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Animal breeding means mating selected animals to improve",
+      "options": [
+        "Desirable traits in offspring",
+        "The health of the current herd",
+        "The quality of animal feed",
+        "The design of animal housing"
+      ],
+      "correctAnswer": "Desirable traits in offspring"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "One objective of animal breeding is to increase",
+      "options": [
+        "Animal yield or productivity",
+        "The cost of animal feeds",
+        "The size of modern farm buildings",
+        "The number of farm workers"
+      ],
+      "correctAnswer": "Animal yield or productivity"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Another objective of animal breeding is to produce animals that are",
+      "options": [
+        "Resistant to disease",
+        "Larger than wild species",
+        "Free of all parasites",
+        "Adapted to all climates"
+      ],
+      "correctAnswer": "Resistant to disease"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Animal breeding aims to improve",
+      "options": [
+        "Product quality and yield",
+        "Housing and farm equipment",
+        "Feed storage methods",
+        "Farm record formats"
+      ],
+      "correctAnswer": "Product quality and yield"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Animal genetics is one of the pillars of livestock development alongside animal health, animal nutrition and",
+      "options": [
+        "Husbandry and housing",
+        "Crop production and marketing",
+        "Wildlife conservation",
+        "Soil fertility management"
+      ],
+      "correctAnswer": "Husbandry and housing"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Genetic advances can increase production and reduce",
+      "options": [
+        "Environmental impacts",
+        "The need for animal housing",
+        "Farm labour needs",
+        "Record keeping costs"
+      ],
+      "correctAnswer": "Environmental impacts"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Animal geneticists have identified gene elements that enhance growth, health and",
+      "options": [
+        "Feed use efficiency",
+        "Nutrient digestibility rates",
+        "Housing design",
+        "Record accuracy"
+      ],
+      "correctAnswer": "Feed use efficiency"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "The improvement of farm animals from one generation to the next is ensured by",
+      "options": [
+        "Animal breeding",
+        "Regular record keeping",
+        "Animal housing",
+        "Feed storage"
+      ],
+      "correctAnswer": "Animal breeding"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Breeders use the best animals as parent animals so that offspring",
+      "options": [
+        "Improve each generation",
+        "Continue to improve over time",
+        "Stay the same forever",
+        "Lose desirable traits"
+      ],
+      "correctAnswer": "Improve each generation"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Superior genes are accumulated and less desirable genes are",
+      "options": [
+        "Removed",
+        "Protected",
+        "Multiplied",
+        "Preserved"
+      ],
+      "correctAnswer": "Removed"
+    }
+  ]
+}

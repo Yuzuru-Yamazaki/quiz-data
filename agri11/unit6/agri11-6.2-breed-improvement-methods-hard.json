@@ -1,0 +1,197 @@
+{
+  "title": "6.2 Breed Improvement Methods (Hard)",
+  "description": "Scenario questions on choosing and managing breed improvement methods",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "breed-improvement-methods",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A farmer wants new genes but fears disease entry. Which method is being considered?",
+      "options": [
+        "Breed introduction",
+        "Pedigree selection",
+        "Line-breeding",
+        "In-breeding"
+      ],
+      "correctAnswer": "Breed introduction"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A herd is well adapted but produces little milk. Which plan best uses breed introduction?",
+      "options": [
+        "Cross local cows with high-yield exotic bulls",
+        "Cross local cows with very low-yield local bulls",
+        "Replace the whole herd with exotic animals",
+        "Keep only the lowest-yielding local cows"
+      ],
+      "correctAnswer": "Cross local cows with high-yield exotic bulls"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A farmer culls cows that produce little milk and keeps the best for mating. This is",
+      "options": [
+        "Artificial selection",
+        "Artificial insemination",
+        "Natural selection",
+        "Breed introduction"
+      ],
+      "correctAnswer": "Artificial selection"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Repeated selection within a small herd may reduce genetic variation. The best response is to",
+      "options": [
+        "Introduce unrelated animals carefully",
+        "Introduce closely related animals carefully",
+        "Keep mating the closest relatives",
+        "Cull every unrelated animal"
+      ],
+      "correctAnswer": "Introduce unrelated animals carefully"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A breeder wants to fix a trait from one outstanding ancestor. Which method fits?",
+      "options": [
+        "Line-breeding",
+        "Cross-breeding",
+        "Out-breeding",
+        "Mass selection"
+      ],
+      "correctAnswer": "Line-breeding"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why can in-breeding produce defective offspring?",
+      "options": [
+        "Recessive genes become expressed",
+        "Dominant genes become much stronger",
+        "New genes enter the herd",
+        "All diseases disappear"
+      ],
+      "correctAnswer": "Recessive genes become expressed"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "A commercial farm wants rapid growth and disease resistance. Which method is most suitable?",
+      "options": [
+        "Cross-breeding",
+        "Pedigree selection",
+        "Line-breeding",
+        "In-breeding"
+      ],
+      "correctAnswer": "Cross-breeding"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which statement explains why cross-breeds may cost more to keep?",
+      "options": [
+        "Their operating costs are higher",
+        "They need fewer inputs than local breeds",
+        "They are smaller than local breeds",
+        "They grow slower than local breeds"
+      ],
+      "correctAnswer": "Their operating costs are higher"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A farmer keeps records of ancestors and selects animals whose parents performed well. This is",
+      "options": [
+        "Pedigree-based selection",
+        "Performance-based culling",
+        "Progeny selection",
+        "Family selection"
+      ],
+      "correctAnswer": "Pedigree-based selection"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Two farmers want genetic gain. One relies on natural selection; the other uses artificial selection. The difference is that artificial selection",
+      "options": [
+        "Uses planned choice by farmers",
+        "Depends only on the environment",
+        "Lets the weakest animals breed",
+        "Avoids all human decisions"
+      ],
+      "correctAnswer": "Uses planned choice by farmers"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "A cross-bred cow yields more milk than both parents. This result is called",
+      "options": [
+        "Heterosis",
+        "In-breeding depression",
+        "Line-breeding",
+        "Natural selection"
+      ],
+      "correctAnswer": "Heterosis"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which plan best avoids in-breeding depression while keeping a breed's qualities?",
+      "options": [
+        "Use line-breeding with careful selection",
+        "Use line-breeding without any selection",
+        "Mate full brother to full sister each season",
+        "Mate father to daughter each season"
+      ],
+      "correctAnswer": "Use line-breeding with careful selection"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A farmer introduces exotic bulls but keeps local feeding. Production rises little. The best explanation is that",
+      "options": [
+        "Genes and environment both matter",
+        "Genes alone determine production",
+        "Feeding alone determines production",
+        "Breed introduction always works"
+      ],
+      "correctAnswer": "Genes and environment both matter"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which sequence correctly describes a selection programme?",
+      "options": [
+        "Record performance, cull poor animals, breed best",
+        "Record performance, keep all poor animals, then breed",
+        "Breed all animals, then record performance",
+        "Cull the best animals, then keep records"
+      ],
+      "correctAnswer": "Record performance, cull poor animals, breed best"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A farmer's herd has poor fertility and slow growth after years of close mating. The likely cause is",
+      "options": [
+        "In-breeding depression",
+        "A shortage of animal feed",
+        "Hybrid vigor",
+        "Breed introduction"
+      ],
+      "correctAnswer": "In-breeding depression"
+    }
+  ]
+}

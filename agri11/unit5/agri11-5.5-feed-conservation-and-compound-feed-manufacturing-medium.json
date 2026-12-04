@@ -1,0 +1,197 @@
+{
+    "title":  "5.5 Feed Conservation and Compound Feed Manufacturing (Medium)",
+    "description":  "Comparisons and practical steps in hay, silage, and compound feed production",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "medium",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-conservation",
+                 "medium"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "Why is feed conservation important for livestock production?",
+                          "options":  [
+                                          "It reduces seasonal feed shortages",
+                                          "It eliminates the need for grazing land",
+                                          "It stops animals from needing water",
+                                          "It replaces all purchased supplements"
+                                      ],
+                          "correctAnswer":  "It reduces seasonal feed shortages"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "What is the main goal of hay making?",
+                          "options":  [
+                                          "Lower moisture enough to preserve forage",
+                                          "Increase moisture to speed fermentation now",
+                                          "Turn forage into a liquid concentrate now",
+                                          "Mix forage with industrial premixes now"
+                                      ],
+                          "correctAnswer":  "Lower moisture enough to preserve forage"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Which condition is a major limitation of hay making?",
+                          "options":  [
+                                          "It depends heavily on weather",
+                                          "It requires anaerobic fermentation",
+                                          "It cannot be stored after baling",
+                                          "It works only with oilseed cakes"
+                                      ],
+                          "correctAnswer":  "It depends heavily on weather"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "Why is baling hay useful?",
+                          "options":  [
+                                          "It reduces storage space and eases handling",
+                                          "It increases the moisture content of hay now",
+                                          "It makes hay unsuitable for transport now",
+                                          "It prevents hay from being marketed now"
+                                      ],
+                          "correctAnswer":  "It reduces storage space and eases handling"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "What is the purpose of chopping forage before ensiling?",
+                          "options":  [
+                                          "To make packing easier and remove air",
+                                          "To increase the size of plant stems now",
+                                          "To dry the forage completely in sun now",
+                                          "To stop fermentation from starting now"
+                                      ],
+                          "correctAnswer":  "To make packing easier and remove air"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Why must a silo be sealed tightly during silage making?",
+                          "options":  [
+                                          "To keep conditions anaerobic for fermentation",
+                                          "To let fresh air enter the stored forage now please",
+                                          "To dry the crop into hay quickly now please",
+                                          "To wash sugars out of the material now please"
+                                      ],
+                          "correctAnswer":  "To keep conditions anaerobic for fermentation"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Which change happens during successful silage fermentation?",
+                          "options":  [
+                                          "Sugars break down and pH falls",
+                                          "Protein turns into crude fiber",
+                                          "Moisture rises to 90 percent",
+                                          "Aerobic bacteria multiply rapidly"
+                                      ],
+                          "correctAnswer":  "Sugars break down and pH falls"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "Why should only one end of a silo pit be opened at feeding time?",
+                          "options":  [
+                                          "To limit air entry and spoilage",
+                                          "To increase the temperature inside",
+                                          "To mix soil into the silage",
+                                          "To speed up aerobic decay"
+                                      ],
+                          "correctAnswer":  "To limit air entry and spoilage"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Which animals should not be fed silage according to the text?",
+                          "options":  [
+                                          "Calves under six months and sick animals",
+                                          "Healthy adult ruminants only in herds now",
+                                          "All cows after calving every day now",
+                                          "Only oxen used for plowing work now"
+                                      ],
+                          "correctAnswer":  "Calves under six months and sick animals"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "Which material can be used to make good silage?",
+                          "options":  [
+                                          "Grasses, legumes, or fodders like maize",
+                                          "Only dry straw and husks materials now here",
+                                          "Only oilseed cakes and premixes now here",
+                                          "Only fish meal and bone meal now here"
+                                      ],
+                          "correctAnswer":  "Grasses, legumes, or fodders like maize"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "What is a benefit of hay compared with many other feeds?",
+                          "options":  [
+                                          "It is easy to transport and store",
+                                          "It never varies in nutrient content",
+                                          "It needs no labor to make",
+                                          "It is unaffected by harvest stage"
+                                      ],
+                          "correctAnswer":  "It is easy to transport and store"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "What is a main objective of compound feed manufacturing?",
+                          "options":  [
+                                          "Meet nutrient requirements of a target species",
+                                          "Produce forage only for dry-season grazing now",
+                                          "Replace all cereals with molasses alone now",
+                                          "Store green fodder without fermentation now"
+                                      ],
+                          "correctAnswer":  "Meet nutrient requirements of a target species"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "Which ingredients are commonly included in compound feed in Ethiopia?",
+                          "options":  [
+                                          "Cereals, by-products, salt, limestone, premixes",
+                                          "Only pasture grass and fresh water for animals now",
+                                          "Only hay bales and silage pits for storage now",
+                                          "Only roots, tubers, and green leaves only now"
+                                      ],
+                          "correctAnswer":  "Cereals, by-products, salt, limestone, premixes"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "Why is quality control important in compound feed manufacturing?",
+                          "options":  [
+                                          "It is needed at all stages of the process",
+                                          "It is needed only when feeding animals now",
+                                          "It is needed only after storage ends now",
+                                          "It is needed only for packaging labels now"
+                                      ],
+                          "correctAnswer":  "It is needed at all stages of the process"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "How do hay and silage differ most clearly?",
+                          "options":  [
+                                          "Hay is dried forage; silage is fermented green forage",
+                                          "Hay is fermented feed; silage is sun-dried straw feed",
+                                          "Hay is liquid feed; silage is mineral feed only now",
+                                          "Hay is for poultry; silage is for fish only now"
+                                      ],
+                          "correctAnswer":  "Hay is dried forage; silage is fermented green forage"
+                      }
+                  ]
+}

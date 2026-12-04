@@ -1,0 +1,197 @@
+{
+    "title":  "5.1 Feed Resources in Ethiopia (Hard)",
+    "description":  "Scenario-based questions on selecting and managing Ethiopian feed resources",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "hard",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-resources",
+                 "hard"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "A dairy farm\u0027s profit falls because feed is bought without planning. What does the textbook imply is the best response?",
+                          "options":  [
+                                          "Supply the right amount of balanced feed",
+                                          "Increase feed quantity regardless of cost",
+                                          "Cut feed below the animals\u0027 needs",
+                                          "Rely only on leftover household food"
+                                      ],
+                          "correctAnswer":  "Supply the right amount of balanced feed"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "During the wet season, cattle on natural pasture perform well, but in the dry season they lose condition. Which action fits the text?",
+                          "options":  [
+                                          "Conserve or supplement feed for dry periods",
+                                          "Move all animals to much smaller pastures now",
+                                          "Stop grazing and sell the pasture land now",
+                                          "Wait for rains without changing the feeding"
+                                      ],
+                          "correctAnswer":  "Conserve or supplement feed for dry periods"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "A pasture is declining because too many animals graze it continuously. Which management change is most appropriate?",
+                          "options":  [
+                                          "Adjust stocking to avoid overgrazing",
+                                          "Add more animals to use all the grass",
+                                          "Remove all legumes from the pasture field",
+                                          "Burn the pasture after each grazing time"
+                                      ],
+                          "correctAnswer":  "Adjust stocking to avoid overgrazing"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "A farmer wants better pasture growth on poor soil. Which combined practice is supported by the text?",
+                          "options":  [
+                                          "Apply fertilizer and control weeds and pests",
+                                          "Delay grazing until grasses become woody stems",
+                                          "Use only hand weeding once every single year",
+                                          "Avoid fertilizers to protect soil life only"
+                                      ],
+                          "correctAnswer":  "Apply fertilizer and control weeds and pests"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "A smallholder has plenty of teff straw but cows produce little milk. What is the most sensible feeding strategy?",
+                          "options":  [
+                                          "Supplement straw with legumes or concentrates",
+                                          "Replace straw with more mature straw only now",
+                                          "Feed straw alone in larger amounts each day now",
+                                          "Soak straw in plain water only before use"
+                                      ],
+                          "correctAnswer":  "Supplement straw with legumes or concentrates"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "A cooperative considers feeding untreated crop residues to poultry. Based on the text, what should they conclude?",
+                          "options":  [
+                                          "Crop residues are generally unsuitable for poultry",
+                                          "Crop residues are ideal as the only poultry feed",
+                                          "Crop residues work best for chicks and layers only",
+                                          "Crop residues replace all protein supplements well"
+                                      ],
+                          "correctAnswer":  "Crop residues are generally unsuitable for poultry"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "A farmer can harvest forage now or much later. To get better nutritive value, when should harvest occur?",
+                          "options":  [
+                                          "Before the forage becomes too mature",
+                                          "Only after plants become fully woody",
+                                          "At the driest and oldest stage",
+                                          "After seeds have all shattered"
+                                      ],
+                          "correctAnswer":  "Before the forage becomes too mature"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "A youth group wants a forage venture with good market demand. Which plan matches the textbook advice?",
+                          "options":  [
+                                          "Grow forages and sell hay or planting materials",
+                                          "Grow one grass and avoid all marketing plans now",
+                                          "Depend on random grazing without management plan",
+                                          "Produce forage only when heavy rain is falling now"
+                                      ],
+                          "correctAnswer":  "Grow forages and sell hay or planting materials"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "A farmer needs a cheap bulk feed for ruminants and a protein supplement to go with it. Which pairing is most suitable?",
+                          "options":  [
+                                          "Grass for bulk and legumes for protein",
+                                          "Legumes for bulk and straw for protein",
+                                          "Molasses for bulk and bran for fiber",
+                                          "Straw for bulk and sand for minerals"
+                                      ],
+                          "correctAnswer":  "Grass for bulk and legumes for protein"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "An extension worker compares Rhodes grass and alfalfa. Which conclusion is accurate?",
+                          "options":  [
+                                          "Rhodes grass gives bulk; alfalfa adds protein",
+                                          "Alfalfa gives more fiber than Rhodes grass",
+                                          "Rhodes grass is richer in protein than alfalfa",
+                                          "Both are mainly sources of oil and fat"
+                                      ],
+                          "correctAnswer":  "Rhodes grass gives bulk; alfalfa adds protein"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "A feed mixer wants to improve intake of dusty crop residues. Which by-product would help most?",
+                          "options":  [
+                                          "Molasses, because it settles dust",
+                                          "Wheat straw, because it is bulky",
+                                          "Rice hulls, because they are dry",
+                                          "Urea alone, because it is very sweet"
+                                      ],
+                          "correctAnswer":  "Molasses, because it settles dust"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "A farmer needs a protein-rich supplement from an agro-industrial source. Which choice best fits?",
+                          "options":  [
+                                          "Soybean meal or noug seed cake",
+                                          "Molasses or cane tops as feed now",
+                                          "Wheat straw or maize stover feed",
+                                          "Rice polish or dry grass hay"
+                                      ],
+                          "correctAnswer":  "Soybean meal or noug seed cake"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "A ration based on poor pasture and straw lacks energy and protein. Which combined supplement is most justified?",
+                          "options":  [
+                                          "Oilseed cake plus a milling by-product",
+                                          "More straw plus extra pasture grazing time now",
+                                          "Only water plus mineral soil feeding only",
+                                          "Unchopped stover without supplements"
+                                      ],
+                          "correctAnswer":  "Oilseed cake plus a milling by-product"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "A brewer offers spent grain to nearby livestock keepers. Why can this be useful in a ration?",
+                          "options":  [
+                                          "It supplies protein, fiber, and energy",
+                                          "It is mainly a source of clean water",
+                                          "It replaces all roughage and minerals",
+                                          "It is useful only as pasture fertilizer"
+                                      ],
+                          "correctAnswer":  "It supplies protein, fiber, and energy"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "A farmer wants to raise animal productivity using local resources. Which overall plan best reflects the chapter?",
+                          "options":  [
+                                          "Use pastures and residues, then improve them wisely",
+                                          "Depend on one feed type throughout the whole year",
+                                          "Avoid improved forages and by-products completely now",
+                                          "Feed animals as much as they can eat every day"
+                                      ],
+                          "correctAnswer":  "Use pastures and residues, then improve them wisely"
+                      }
+                  ]
+}

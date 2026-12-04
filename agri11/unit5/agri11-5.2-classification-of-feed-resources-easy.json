@@ -1,0 +1,197 @@
+{
+    "title":  "5.2 Classification of Feed Resources (Easy)",
+    "description":  "Basic classification of livestock feeds into roughages and concentrates",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "easy",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-classification",
+                 "easy"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "Livestock feeds are broadly classified as",
+                          "options":  [
+                                          "Roughages and concentrates",
+                                          "Grains and legumes only",
+                                          "Fresh and frozen feeds only",
+                                          "Pasture and water only"
+                                      ],
+                          "correctAnswer":  "Roughages and concentrates"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "Roughages are described as",
+                          "options":  [
+                                          "Bulky feeds",
+                                          "Liquid feeds",
+                                          "Mineral blocks",
+                                          "Vitamin syrups"
+                                      ],
+                          "correctAnswer":  "Bulky feeds"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Roughages are high in",
+                          "options":  [
+                                          "Fibrous carbohydrates",
+                                          "Animal proteins only",
+                                          "Refined sugars only now",
+                                          "Added fats only too"
+                                      ],
+                          "correctAnswer":  "Fibrous carbohydrates"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "Roughages contain more than",
+                          "options":  [
+                                          "18% crude fiber",
+                                          "60% crude fat",
+                                          "40% crude protein",
+                                          "80% total starch"
+                                      ],
+                          "correctAnswer":  "18% crude fiber"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Roughages contain less than",
+                          "options":  [
+                                          "60% total digestible nutrients",
+                                          "10% total digestible nutrients",
+                                          "30% crude fiber content",
+                                          "5% dry matter content"
+                                      ],
+                          "correctAnswer":  "60% total digestible nutrients"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Roughages are the natural feed for",
+                          "options":  [
+                                          "Herbivore animals",
+                                          "Carnivore animals",
+                                          "Omnivore pets only",
+                                          "Aquatic fish only"
+                                      ],
+                          "correctAnswer":  "Herbivore animals"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Which is a dry roughage?",
+                          "options":  [
+                                          "Hay",
+                                          "Molasses",
+                                          "Fish meal",
+                                          "Soybean meal"
+                                      ],
+                          "correctAnswer":  "Hay"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "Green pasture is an example of",
+                          "options":  [
+                                          "Succulent roughage",
+                                          "Protein concentrate",
+                                          "Energy concentrate",
+                                          "Mineral supplement"
+                                      ],
+                          "correctAnswer":  "Succulent roughage"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Silage is produced from",
+                          "options":  [
+                                          "Green roughage",
+                                          "Dry minerals",
+                                          "Oilseed cakes",
+                                          "Fish by-products"
+                                      ],
+                          "correctAnswer":  "Green roughage"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "Concentrates generally have",
+                          "options":  [
+                                          "Higher nutritive value than roughages",
+                                          "Lower nutritive value than roughages",
+                                          "Same nutritive value as dry straw feed",
+                                          "No digestible nutrients at all here"
+                                      ],
+                          "correctAnswer":  "Higher nutritive value than roughages"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "Concentrates contain less than",
+                          "options":  [
+                                          "18% crude fiber",
+                                          "60% digestible nutrients",
+                                          "2% crude protein",
+                                          "10% dry matter"
+                                      ],
+                          "correctAnswer":  "18% crude fiber"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "Concentrates are classified into",
+                          "options":  [
+                                          "Energy-rich and protein-rich",
+                                          "Dry and green only feed classes",
+                                          "Sweet and sour feed classes",
+                                          "Local and imported feed classes"
+                                      ],
+                          "correctAnswer":  "Energy-rich and protein-rich"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "Energy-rich concentrates are high in",
+                          "options":  [
+                                          "Carbohydrate",
+                                          "Crude fiber",
+                                          "Moisture content",
+                                          "Indigestible lignin"
+                                      ],
+                          "correctAnswer":  "Carbohydrate"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "Protein-rich concentrates contain more than",
+                          "options":  [
+                                          "18% crude protein",
+                                          "60% crude fiber too",
+                                          "30% crude fiber too",
+                                          "5% crude protein"
+                                      ],
+                          "correctAnswer":  "18% crude protein"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Which is an animal-source protein concentrate?",
+                          "options":  [
+                                          "Fish meal",
+                                          "Maize grain",
+                                          "Wheat straw",
+                                          "Sugarcane bagasse"
+                                      ],
+                          "correctAnswer":  "Fish meal"
+                      }
+                  ]
+}

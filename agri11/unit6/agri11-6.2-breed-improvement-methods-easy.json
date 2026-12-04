@@ -1,0 +1,197 @@
+{
+  "title": "6.2 Breed Improvement Methods (Easy)",
+  "description": "Key terms for breed introduction, selection and the main breeding systems",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "breed-improvement-methods",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "The three methods of genetic improvement are",
+      "options": [
+        "Introduction, selection, breeding",
+        "Introduction, selection and culling",
+        "Feeding, housing and health care",
+        "Milking, shearing and slaughter"
+      ],
+      "correctAnswer": "Introduction, selection, breeding"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Breed introduction means bringing in",
+      "options": [
+        "High-quality livestock breeds",
+        "High-quality modern farm equipment",
+        "Low-quality local breeds",
+        "Animal feed from abroad"
+      ],
+      "correctAnswer": "High-quality livestock breeds"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Local Ethiopian breeds are usually",
+      "options": [
+        "Small and slow maturing",
+        "Large and fast maturing",
+        "Imported from other countries",
+        "Adapted to foreign farms"
+      ],
+      "correctAnswer": "Small and slow maturing"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Local breeds are valued mainly for their",
+      "options": [
+        "Adaptation to local conditions",
+        "Very high milk production per cow",
+        "Rapid growth and large size",
+        "Complete freedom from disease"
+      ],
+      "correctAnswer": "Adaptation to local conditions"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Exotic breeds in Ethiopia are often",
+      "options": [
+        "Larger and early maturing",
+        "Smaller and late maturing",
+        "Native to the local area",
+        "Poor milk producers"
+      ],
+      "correctAnswer": "Larger and early maturing"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Exotic breeds may fail in Ethiopia because they",
+      "options": [
+        "Struggle to adapt",
+        "Grow too slowly",
+        "Produce too little",
+        "Are too small"
+      ],
+      "correctAnswer": "Struggle to adapt"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Mating exotic with local breeds can produce",
+      "options": [
+        "Cross-breeds with mixed qualities",
+        "Cross-breeds with much weaker traits",
+        "Pure exotic breeds only",
+        "Completely new species"
+      ],
+      "correctAnswer": "Cross-breeds with mixed qualities"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Selection allows genetically superior animals to become",
+      "options": [
+        "Parents of future generations",
+        "Parents of the current herd only",
+        "Feed for other animals",
+        "Workers on the farm"
+      ],
+      "correctAnswer": "Parents of future generations"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Culling is the removal of animals that",
+      "options": [
+        "Perform below the desired level",
+        "Perform above the desired level",
+        "Are the best in the herd",
+        "Are kept for breeding"
+      ],
+      "correctAnswer": "Perform below the desired level"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Natural selection favors animals that are",
+      "options": [
+        "Well adapted to their environment",
+        "Poorly adapted to their environment",
+        "Largest in body size",
+        "Newest to the farm"
+      ],
+      "correctAnswer": "Well adapted to their environment"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Artificial selection is the process where farmers",
+      "options": [
+        "Select and mate the best animals",
+        "Select and mate the weakest animals",
+        "Let all animals mate freely",
+        "Remove all male animals"
+      ],
+      "correctAnswer": "Select and mate the best animals"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Mass selection is based on an animal's",
+      "options": [
+        "Own performance",
+        "Ancestors' performance",
+        "Offspring's performance",
+        "Relatives' performance"
+      ],
+      "correctAnswer": "Own performance"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Pedigree selection uses the performance of an animal's",
+      "options": [
+        "Ancestors",
+        "Offspring",
+        "Relatives",
+        "Herd-mates"
+      ],
+      "correctAnswer": "Ancestors"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Cross-breeding involves mating animals from different",
+      "options": [
+        "Breeds of the same species",
+        "Species of the same breed",
+        "Farms in the same village",
+        "Countries in the same region"
+      ],
+      "correctAnswer": "Breeds of the same species"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "In-breeding involves mating animals that are",
+      "options": [
+        "Closely related",
+        "Entirely unrelated",
+        "Of different species",
+        "From different farms"
+      ],
+      "correctAnswer": "Closely related"
+    }
+  ]
+}

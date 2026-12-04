@@ -1,0 +1,197 @@
+{
+  "title": "6.3 Farm Animal Reproductive Technologies (Medium)",
+  "description": "Functions, procedures and comparisons of AI and embryo transfer",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "reproductive-technologies",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "How does AI mainly differ from natural mating?",
+      "options": [
+        "Semen is deposited by a trained person",
+        "Semen is deposited without any instruments",
+        "Animals mate freely in the field",
+        "Females are left untreated"
+      ],
+      "correctAnswer": "Semen is deposited by a trained person"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why is AI important for genetic improvement?",
+      "options": [
+        "One superior male can serve many females",
+        "One superior male can serve only few females",
+        "One female can serve many males",
+        "It removes the need for good genes"
+      ],
+      "correctAnswer": "One superior male can serve many females"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "What is the function of liquid nitrogen in AI?",
+      "options": [
+        "It preserves semen for long periods",
+        "It preserves semen for short periods",
+        "It warms semen before use",
+        "It cleans the AI gun only"
+      ],
+      "correctAnswer": "It preserves semen for long periods"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Why must semen straws be thawed in tepid water?",
+      "options": [
+        "To make the sperm motile again",
+        "To make the sperm inactive again",
+        "To kill all the sperm cells",
+        "To freeze the semen harder"
+      ],
+      "correctAnswer": "To make the sperm motile again"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A cow shows restlessness, vocalization and a moist vulva. The farmer should",
+      "options": [
+        "Watch for heat and plan insemination",
+        "Watch for heat and then delay breeding",
+        "Treat the cow for lameness",
+        "Move the cow to a dark shed"
+      ],
+      "correctAnswer": "Watch for heat and plan insemination"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why is the recto-vaginal method preferred in cattle AI?",
+      "options": [
+        "It is the safe and best method",
+        "It is the slowest method available",
+        "It requires no trained operator",
+        "It uses only simple equipment"
+      ],
+      "correctAnswer": "It is the safe and best method"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "What happens to semen during collection for AI?",
+      "options": [
+        "It is collected hygienically from superior males",
+        "It is collected very roughly from superior males",
+        "It is collected from any weak male",
+        "It is collected from female animals"
+      ],
+      "correctAnswer": "It is collected hygienically from superior males"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "What is the main advantage of ET over AI?",
+      "options": [
+        "It multiplies offspring of superior females",
+        "It multiplies the offspring of average females",
+        "It multiplies offspring of average males",
+        "It removes the need for donors"
+      ],
+      "correctAnswer": "It multiplies offspring of superior females"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Why are hormones given to donor cows in ET?",
+      "options": [
+        "To produce more than one egg",
+        "To produce more than one embryo",
+        "To stop all egg production",
+        "To shorten the pregnancy"
+      ],
+      "correctAnswer": "To produce more than one egg"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which animals can serve as embryo donors?",
+      "options": [
+        "Horses, cattle, sheep, goats and pigs",
+        "Cattle, sheep, goats and farm poultry",
+        "Only cattle and horses",
+        "Only poultry and rabbits"
+      ],
+      "correctAnswer": "Horses, cattle, sheep, goats and pigs"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "What is a disadvantage shared by AI and ET?",
+      "options": [
+        "Both require skilled operators",
+        "Both require unskilled operators",
+        "Both need no special equipment",
+        "Both are very cheap to apply"
+      ],
+      "correctAnswer": "Both require skilled operators"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Why does ET reduce disease transmission risk?",
+      "options": [
+        "No live animals need transport",
+        "Live animals must always be moved",
+        "Embryos carry every disease",
+        "Donors are always diseased"
+      ],
+      "correctAnswer": "No live animals need transport"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "How does AI help record keeping?",
+      "options": [
+        "It supports accurate breeding records",
+        "It supports accurate animal feeding records",
+        "It removes the need for records",
+        "It makes calving dates unknown"
+      ],
+      "correctAnswer": "It supports accurate breeding records"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "What is the role of the AI gun?",
+      "options": [
+        "It deposits semen in the female",
+        "It deposits animal feed in the female",
+        "It collects feed for the bull",
+        "It holds the cow in place"
+      ],
+      "correctAnswer": "It deposits semen in the female"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Why is heat detection critical in AI?",
+      "options": [
+        "Insemination must occur at the right time",
+        "Insemination must occur at any chosen time",
+        "Cows must be inseminated when dry",
+        "Heat destroys all the semen"
+      ],
+      "correctAnswer": "Insemination must occur at the right time"
+    }
+  ]
+}

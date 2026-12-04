@@ -1,0 +1,197 @@
+{
+  "title": "6.4 Animal Identification and Record Keeping (Easy)",
+  "description": "Permanent and temporary identification methods and the value of farm records",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "animal-identification",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Herd performance records are one of the best tools for",
+      "options": [
+        "Successful genetic improvement",
+        "Successful housing construction",
+        "Building animal houses",
+        "Growing pasture grasses"
+      ],
+      "correctAnswer": "Successful genetic improvement"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Performance records help a farmer identify",
+      "options": [
+        "Weaknesses in herd performance",
+        "The best animal housing design",
+        "The cheapest feed supplier",
+        "The largest local market"
+      ],
+      "correctAnswer": "Weaknesses in herd performance"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Records help farmers make informed decisions about",
+      "options": [
+        "Flock management and culling",
+        "Flock management and marketing",
+        "House construction costs",
+        "Feed factory locations"
+      ],
+      "correctAnswer": "Flock management and culling"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Animals treated with medication can be tracked through",
+      "options": [
+        "Identification and records",
+        "Identification and housing",
+        "Housing and fencing",
+        "Feeding and grazing"
+      ],
+      "correctAnswer": "Identification and records"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Phenotypic data refers to an animal's",
+      "options": [
+        "Observable traits",
+        "Genetic code only",
+        "Feed conversion",
+        "Market value"
+      ],
+      "correctAnswer": "Observable traits"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Examples of phenotypic traits are",
+      "options": [
+        "Height and colour",
+        "Genes and DNA",
+        "Feed and water",
+        "Housing and fencing"
+      ],
+      "correctAnswer": "Height and colour"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Genetic progress depends greatly on the accuracy of",
+      "options": [
+        "The recorded data",
+        "The housing design",
+        "The market price",
+        "The feed colour"
+      ],
+      "correctAnswer": "The recorded data"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Individual animal identification allows records of parentage, birth date and",
+      "options": [
+        "Production records",
+        "Production and health records",
+        "Housing records",
+        "Feed prices"
+      ],
+      "correctAnswer": "Production records"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Which is a permanent method of animal identification?",
+      "options": [
+        "Ear tagging",
+        "Tail marking",
+        "Hair clipping",
+        "Fur dyeing"
+      ],
+      "correctAnswer": "Ear tagging"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which is a temporary method of animal identification?",
+      "options": [
+        "Tail marking",
+        "Ear notching",
+        "Branding",
+        "Tattooing"
+      ],
+      "correctAnswer": "Tail marking"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Branding, ear tags and tattooing are all methods of",
+      "options": [
+        "Permanent identification",
+        "Temporary identification",
+        "Feed preservation",
+        "Herd culling"
+      ],
+      "correctAnswer": "Permanent identification"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Microchips are used for",
+      "options": [
+        "Permanent identification",
+        "Temporary identification",
+        "Permanent feed storage",
+        "Feed storage"
+      ],
+      "correctAnswer": "Permanent identification"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Clipping an animal's hair is a",
+      "options": [
+        "Temporary identification method",
+        "Permanent identification method",
+        "Type of animal breeding",
+        "Form of record keeping"
+      ],
+      "correctAnswer": "Temporary identification method"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Medical histories of individual animals help when deciding on",
+      "options": [
+        "Culling animals",
+        "Building houses",
+        "Buying feed",
+        "Planting crops"
+      ],
+      "correctAnswer": "Culling animals"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Keeping records of animal performance supports the selection of",
+      "options": [
+        "New breeding stock",
+        "New farm equipment",
+        "New feed suppliers",
+        "New market outlets"
+      ],
+      "correctAnswer": "New breeding stock"
+    }
+  ]
+}
