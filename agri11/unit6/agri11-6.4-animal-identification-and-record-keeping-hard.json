@@ -1,0 +1,197 @@
+{
+  "title": "6.4 Animal Identification and Record Keeping (Hard)",
+  "description": "Applied questions on using identification and records in breeding programmes",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "animal-identification",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A herd's milk yield falls, but the farmer has no records. The main problem is",
+      "options": [
+        "Weaknesses stay unidentified",
+        "The cows have no identification",
+        "The feed is always perfect",
+        "The housing is too large"
+      ],
+      "correctAnswer": "Weaknesses stay unidentified"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A farmer wants to cull low producers and keep good breeders. Which records are most useful?",
+      "options": [
+        "Production and parentage records",
+        "Production and equipment records",
+        "Housing and fencing records",
+        "Feed price and market records"
+      ],
+      "correctAnswer": "Production and parentage records"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "An animal receives medication. Why should its ID and treatment be recorded?",
+      "options": [
+        "To support later culling decisions",
+        "To support earlier culling decisions",
+        "To increase the dose given",
+        "To hide the animal's history"
+      ],
+      "correctAnswer": "To support later culling decisions"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A breeder selects animals using height and colour data. This is valid because these traits are",
+      "options": [
+        "Observable phenotypic traits",
+        "Observable genotype-based traits",
+        "Hidden genetic codes",
+        "Impossible to record"
+      ],
+      "correctAnswer": "Observable phenotypic traits"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which chain best shows how records lead to genetic progress?",
+      "options": [
+        "Record traits, select parents, breed",
+        "Record prices, select parents, breed",
+        "Breed parents, then record traits",
+        "Select feeds, then record prices"
+      ],
+      "correctAnswer": "Record traits, select parents, breed"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Two farms keep similar records, but one has inaccurate data. The likely result is",
+      "options": [
+        "Poorer genetic decisions",
+        "Faster genetic progress",
+        "Stable selection results",
+        "Perfect breeding stock"
+      ],
+      "correctAnswer": "Poorer genetic decisions"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "A farmer wants a permanent identification mark that needs no electronic device. Which one fits?",
+      "options": [
+        "Ear notching",
+        "Tail chalk",
+        "Hair clipping",
+        "Fur dyeing"
+      ],
+      "correctAnswer": "Ear notching"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Why is individual identification essential before recording performance?",
+      "options": [
+        "Records must be linked to one animal",
+        "Records must be linked to the whole herd",
+        "Weighing requires no animal tags",
+        "Tags improve the animal's growth"
+      ],
+      "correctAnswer": "Records must be linked to one animal"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A farmer records only the herd average instead of individual yields. The weakness is that",
+      "options": [
+        "Individual performance is hidden",
+        "Individual housing is hidden",
+        "Herd performance is improved",
+        "Culling becomes much more accurate"
+      ],
+      "correctAnswer": "Individual performance is hidden"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which combination of records best supports a genetic improvement programme?",
+      "options": [
+        "Parentage, birth date and production",
+        "Parentage, birth date and market prices",
+        "Housing, fencing and feed prices",
+        "Market prices and rainfall data"
+      ],
+      "correctAnswer": "Parentage, birth date and production"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "A farmer uses tail chalk to mark animals for one week. Why is this suitable?",
+      "options": [
+        "It is a temporary method",
+        "It is a permanent method",
+        "It improves genetics",
+        "It replaces ear tags"
+      ],
+      "correctAnswer": "It is a temporary method"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Medical histories are useful in culling because they show",
+      "options": [
+        "Which animals were treated",
+        "Which feeds were cheapest",
+        "Which buildings need repair",
+        "Which markets pay best"
+      ],
+      "correctAnswer": "Which animals were treated"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A breeding programme improves only when recorded data are",
+      "options": [
+        "Accurate and used in selection",
+        "Accurate and used in marketing",
+        "Large and never analysed",
+        "Based on guesses only"
+      ],
+      "correctAnswer": "Accurate and used in selection"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which example best shows temporary identification being used correctly?",
+      "options": [
+        "Chalk mark for a one-day sale",
+        "Chalk mark for permanent records",
+        "Microchip implanted for life",
+        "Ear tag fitted at birth"
+      ],
+      "correctAnswer": "Chalk mark for a one-day sale"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A farmer wants to compare two rams for breeding. The most reliable approach is",
+      "options": [
+        "Use their recorded performance data",
+        "Use their unrecorded performance data",
+        "Choose the larger-looking ram",
+        "Choose the older-looking ram"
+      ],
+      "correctAnswer": "Use their recorded performance data"
+    }
+  ]
+}

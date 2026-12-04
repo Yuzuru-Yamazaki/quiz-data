@@ -1,0 +1,197 @@
+{
+    "title":  "5.2 Classification of Feed Resources (Medium)",
+    "description":  "Comparisons and applications of roughage and concentrate feed classes",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "medium",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-classification",
+                 "medium"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "Why are roughages less digestible than concentrates?",
+                          "options":  [
+                                          "They have high crude fiber content",
+                                          "They contain more added minerals too",
+                                          "They have very high fat content here",
+                                          "They contain more soluble sugars too"
+                                      ],
+                          "correctAnswer":  "They have high crude fiber content"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "Which statement best distinguishes roughages from concentrates?",
+                          "options":  [
+                                          "Roughages are bulkier and lower in energy",
+                                          "Roughages are richer and more digestible",
+                                          "Roughages are smaller and higher in protein",
+                                          "Roughages are sweeter and lower in fiber"
+                                      ],
+                          "correctAnswer":  "Roughages are bulkier and lower in energy"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "What does Total Digestible Nutrients (TDN) represent?",
+                          "options":  [
+                                          "Sum of digestible feed components",
+                                          "Total weight of daily dry matter fed",
+                                          "Amount of water in fresh forage cut",
+                                          "Percentage of crude fiber only"
+                                      ],
+                          "correctAnswer":  "Sum of digestible feed components"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "A feed contains 22% crude fiber and 50% TDN. How is it classified?",
+                          "options":  [
+                                          "As a roughage feed",
+                                          "As an energy concentrate",
+                                          "As a protein concentrate",
+                                          "As a mineral supplement"
+                                      ],
+                          "correctAnswer":  "As a roughage feed"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Which pair correctly matches roughage forms with examples?",
+                          "options":  [
+                                          "Dry: hay; succulent: silage",
+                                          "Dry: silage; succulent: straw",
+                                          "Dry: pasture; succulent: husks",
+                                          "Dry: molasses; succulent: hay"
+                                      ],
+                          "correctAnswer":  "Dry: hay; succulent: silage"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Why is green pasture called a succulent roughage?",
+                          "options":  [
+                                          "It has high water and low dry matter",
+                                          "It has low water and high dry matter",
+                                          "It has high protein and low moisture",
+                                          "It has high fiber and no water"
+                                      ],
+                          "correctAnswer":  "It has high water and low dry matter"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Which feature is typical of concentrates compared with roughages?",
+                          "options":  [
+                                          "They are highly digestible",
+                                          "They are always high in fiber",
+                                          "They are mostly indigestible",
+                                          "They are low in nutritive value"
+                                      ],
+                          "correctAnswer":  "They are highly digestible"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "A feed has 12% crude fiber and 70% TDN. Which class fits best?",
+                          "options":  [
+                                          "Concentrate feed",
+                                          "Dry roughage feed",
+                                          "Succulent roughage",
+                                          "Green pasture feed"
+                                      ],
+                          "correctAnswer":  "Concentrate feed"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Which feed is an energy-rich concentrate rather than a protein-rich one?",
+                          "options":  [
+                                          "Maize grain",
+                                          "Soybean meal",
+                                          "Fish meal",
+                                          "Cottonseed cake"
+                                      ],
+                          "correctAnswer":  "Maize grain"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "Why are molasses and bran grouped as energy-rich concentrates?",
+                          "options":  [
+                                          "They are mainly sources of energy",
+                                          "They are mainly sources of fiber",
+                                          "They are mainly sources of water",
+                                          "They are mainly sources of lignin"
+                                      ],
+                          "correctAnswer":  "They are mainly sources of energy"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "What distinguishes protein-rich concentrates from energy-rich concentrates?",
+                          "options":  [
+                                          "They contain more than 18% crude protein",
+                                          "They contain more than 18% crude fiber fed",
+                                          "They contain less than 2% crude protein",
+                                          "They contain more than 60% crude fiber"
+                                      ],
+                          "correctAnswer":  "They contain more than 18% crude protein"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "Which feed is a plant-origin protein-rich concentrate?",
+                          "options":  [
+                                          "Soybean meal",
+                                          "Dried blood meal",
+                                          "Fish meal product",
+                                          "Meat meal product"
+                                      ],
+                          "correctAnswer":  "Soybean meal"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "Which feed is an animal-origin protein-rich concentrate?",
+                          "options":  [
+                                          "Dried blood meal",
+                                          "Cottonseed cake",
+                                          "Noug seed cake now",
+                                          "Groundnut cake"
+                                      ],
+                          "correctAnswer":  "Dried blood meal"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "A farmer wants a concentrate lower in fiber but rich in energy. Which is suitable?",
+                          "options":  [
+                                          "Cereal grains such as sorghum",
+                                          "Dry hay with long stems only",
+                                          "Sugarcane bagasse residue feed",
+                                          "Mature grass straw only feed"
+                                      ],
+                          "correctAnswer":  "Cereal grains such as sorghum"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Which statement about roughages in livestock diets is supported by the text?",
+                          "options":  [
+                                          "They make up over half of feedstuff",
+                                          "They are rarely fed to livestock herds",
+                                          "They replace all concentrate feeds used",
+                                          "They are used only for poultry birds"
+                                      ],
+                          "correctAnswer":  "They make up over half of feedstuff"
+                      }
+                  ]
+}

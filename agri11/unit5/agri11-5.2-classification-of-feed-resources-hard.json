@@ -1,0 +1,197 @@
+{
+    "title":  "5.2 Classification of Feed Resources (Hard)",
+    "description":  "Scenario-based classification of feeds using nutrient and fiber criteria",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "hard",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-classification",
+                 "hard"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "A feed sample has 25% crude fiber and 45% TDN. Which feeding decision is most appropriate?",
+                          "options":  [
+                                          "Classify it as roughage and expect lower digestibility",
+                                          "Classify it as concentrate and feed as main energy source",
+                                          "Classify it as protein concentrate for rapid growth",
+                                          "Classify it as a vitamin supplement only"
+                                      ],
+                          "correctAnswer":  "Classify it as roughage and expect lower digestibility"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "A student labels silage as a dry roughage because it comes from forage. What is the best correction?",
+                          "options":  [
+                                          "Silage is a succulent roughage made from green forage",
+                                          "Silage is a protein concentrate from oilseeds only now",
+                                          "Silage is a dry roughage like straw and husks only now",
+                                          "Silage is a mineral feed with very low moisture content"
+                                      ],
+                          "correctAnswer":  "Silage is a succulent roughage made from green forage"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "A ration for dairy cows is too bulky and low in energy. Which change best addresses this using feed classes?",
+                          "options":  [
+                                          "Add an energy-rich concentrate such as maize grain",
+                                          "Add more dry roughage such as straw only feed now",
+                                          "Replace concentrate with succulent pasture only now",
+                                          "Increase the fiber content of the ration much more"
+                                      ],
+                          "correctAnswer":  "Add an energy-rich concentrate such as maize grain"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "A farmer confuses wheat bran with a roughage because it comes from plants. Which classification is correct?",
+                          "options":  [
+                                          "It is an energy-rich concentrate by-product",
+                                          "It is a dry roughage with very high fiber now",
+                                          "It is a succulent roughage from pasture land",
+                                          "It is an animal-source protein concentrate"
+                                      ],
+                          "correctAnswer":  "It is an energy-rich concentrate by-product"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Two feeds are available: hay at 85% dry matter and young pasture at 20% dry matter. Which conclusion is accurate?",
+                          "options":  [
+                                          "Hay is dry roughage; pasture is succulent roughage",
+                                          "Both are concentrates because animals eat them",
+                                          "Pasture is dry roughage; hay is succulent roughage",
+                                          "Both are protein-rich concentrates"
+                                      ],
+                          "correctAnswer":  "Hay is dry roughage; pasture is succulent roughage"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "A feed company wants a concentrate that is high in energy but below 18% crude protein. Which ingredient fits?",
+                          "options":  [
+                                          "Cassava or cereal grain",
+                                          "Fish meal from animal source",
+                                          "Soybean meal oil cake",
+                                          "Dried blood meal powder"
+                                      ],
+                          "correctAnswer":  "Cassava or cereal grain"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "A calf ration is short of protein. Which choice best solves the problem by class?",
+                          "options":  [
+                                          "Add a protein-rich concentrate like cottonseed cake",
+                                          "Add a dry roughage like sugarcane bagasse only now",
+                                          "Add more succulent roughage like green pasture only",
+                                          "Add an energy-rich feed like molasses only for now"
+                                      ],
+                          "correctAnswer":  "Add a protein-rich concentrate like cottonseed cake"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "A farmer assumes all concentrates come from plants. Which example disproves this assumption?",
+                          "options":  [
+                                          "Fish meal is an animal-origin concentrate",
+                                          "Soybean meal is an animal-origin concentrate",
+                                          "Maize grain is an animal-origin concentrate",
+                                          "Molasses is an animal-origin concentrate"
+                                      ],
+                          "correctAnswer":  "Fish meal is an animal-origin concentrate"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "An animal feed contains 10% crude fiber, 75% TDN, and 22% crude protein. How should it be classified?",
+                          "options":  [
+                                          "Protein-rich concentrate",
+                                          "Energy-rich concentrate feed",
+                                          "Dry roughage feed type now",
+                                          "Succulent roughage type now"
+                                      ],
+                          "correctAnswer":  "Protein-rich concentrate"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "A farmer has straw, silage, maize grain, and soybean meal. Which grouping is correct?",
+                          "options":  [
+                                          "Straw and silage are roughages; the others concentrates",
+                                          "All four feeds are roughages because they are plant feeds",
+                                          "Maize and soybean meal are roughages; others concentrates",
+                                          "Silage and maize grain are roughages; others concentrates"
+                                      ],
+                          "correctAnswer":  "Straw and silage are roughages; the others concentrates"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "Why would sugarcane bagasse be a poor choice when a high-energy, highly digestible feed is needed?",
+                          "options":  [
+                                          "It is a dry roughage with low digestibility",
+                                          "It is a protein-rich concentrate with low fiber",
+                                          "It is a succulent roughage with high TDN",
+                                          "It is an energy concentrate with low fiber"
+                                      ],
+                          "correctAnswer":  "It is a dry roughage with low digestibility"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "A livestock keeper wants to improve a ration dominated by roughages. Which principle from the classification section applies?",
+                          "options":  [
+                                          "Use concentrates to raise nutrient density and digestibility",
+                                          "Use more roughages to reduce total digestible nutrients here",
+                                          "Replace concentrates with husks to increase energy content",
+                                          "Avoid protein feeds because roughages are enough always"
+                                      ],
+                          "correctAnswer":  "Use concentrates to raise nutrient density and digestibility"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "A feed is described as bulky, natural for herbivores, and making up over half of feedstuff. Which class is it?",
+                          "options":  [
+                                          "Roughage",
+                                          "Energy concentrate",
+                                          "Protein concentrate",
+                                          "Premix supplement"
+                                      ],
+                          "correctAnswer":  "Roughage"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "Which ingredient would be least suitable as the main protein supplement in a concentrate mix?",
+                          "options":  [
+                                          "Molasses",
+                                          "Soybean meal",
+                                          "Fish meal",
+                                          "Cottonseed cake"
+                                      ],
+                          "correctAnswer":  "Molasses"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "A teacher asks students to select one energy-rich and one protein-rich concentrate. Which pair is correct?",
+                          "options":  [
+                                          "Wheat middlings and soybean meal",
+                                          "Hay and alfalfa pasture only",
+                                          "Silage and sugarcane bagasse feed",
+                                          "Straw and natural pasture feed"
+                                      ],
+                          "correctAnswer":  "Wheat middlings and soybean meal"
+                      }
+                  ]
+}

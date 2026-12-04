@@ -1,0 +1,197 @@
+{
+  "title": "7.2 Types of Farm Animal Housing (Medium)",
+  "description": "Comparing housing systems by comfort, movement, cost, welfare and productivity",
+  "folder": "School/Grade 11/Agriculture/Unit 7",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit7",
+    "housing-types",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Which housing system is least suitable for a hot and humid climate?",
+      "options": [
+        "Conventional barns",
+        "Loose housing system",
+        "Free range system",
+        "Open sheds"
+      ],
+      "correctAnswer": "Conventional barns"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Compared with conventional barns, loose housing gives animals",
+      "options": [
+        "More free movement",
+        "Less comfort",
+        "Tighter tying",
+        "Poorer ventilation"
+      ],
+      "correctAnswer": "More free movement"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A key welfare advantage of loose housing over tie stalls is",
+      "options": [
+        "Freedom to walk around",
+        "Much higher feeding costs",
+        "Smaller floor area",
+        "Constant tying"
+      ],
+      "correctAnswer": "Freedom to walk around"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Conventional barns keep animals protected from adverse weather because they are",
+      "options": [
+        "Completely roofed",
+        "Open on all sides",
+        "Built without walls",
+        "Located on pasture"
+      ],
+      "correctAnswer": "Completely roofed"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Why have tie stalls become less popular?",
+      "options": [
+        "Animal welfare concerns",
+        "Much higher milk production",
+        "Lower building cost",
+        "Better ventilation"
+      ],
+      "correctAnswer": "Animal welfare concerns"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "A farmer wants a cheap house that is easy to expand. The best choice is",
+      "options": [
+        "Loose housing",
+        "Conventional barn",
+        "Battery cage",
+        "Tie stall barn"
+      ],
+      "correctAnswer": "Loose housing"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Loose housing improves productivity mainly by providing",
+      "options": [
+        "Comfort and free movement",
+        "Cages and multi-tier systems",
+        "Tying and stalls",
+        "Dark and damp pens"
+      ],
+      "correctAnswer": "Comfort and free movement"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Free range gives animals more exercise and more time to",
+      "options": [
+        "Graze",
+        "Sleep",
+        "Fight",
+        "Hide"
+      ],
+      "correctAnswer": "Graze"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A disadvantage of free range is that the farmer has",
+      "options": [
+        "Less control over environment",
+        "Substantially more feed control",
+        "Greater control of breeding",
+        "Complete control of health"
+      ],
+      "correctAnswer": "Less control over environment"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Local chickens under free range produce less mainly because they are",
+      "options": [
+        "Given little prepared feed",
+        "Given regular prepared feed",
+        "Moved to fresh pasture",
+        "Housed in large night sheds"
+      ],
+      "correctAnswer": "Given little prepared feed"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Modern farms have higher investment cost per animal but better",
+      "options": [
+        "Productivity",
+        "Animal mortality",
+        "Feed waste",
+        "Labor cost"
+      ],
+      "correctAnswer": "Productivity"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Cage systems are considered the most efficient for",
+      "options": [
+        "Egg production",
+        "Beef fattening",
+        "Milk production",
+        "Wool growth"
+      ],
+      "correctAnswer": "Egg production"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Enriched cages provide limited facilities for nesting, perching and",
+      "options": [
+        "Scratching",
+        "Milking",
+        "Free grazing",
+        "Swimming"
+      ],
+      "correctAnswer": "Scratching"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Hens-aviary systems allow hens to disperse across several",
+      "options": [
+        "Levels",
+        "Farms",
+        "Markets",
+        "Breeds"
+      ],
+      "correctAnswer": "Levels"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A farmer keeps sheep on pasture by day and in a barn at night. This is",
+      "options": [
+        "Free range",
+        "Conventional barn",
+        "Modern cage",
+        "Loose housing"
+      ],
+      "correctAnswer": "Free range"
+    }
+  ]
+}

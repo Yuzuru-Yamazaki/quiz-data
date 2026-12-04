@@ -1,0 +1,197 @@
+{
+  "title": "6.1 Introduction to Animal Genetics and Breeding (Hard)",
+  "description": "Applied and multi-step questions on genetic improvement and breeding decisions",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "animal-genetics-and-breeding",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A breeder records growth, health and feed efficiency, then keeps the top animals as parents. This combines",
+      "options": [
+        "Measurement and selection",
+        "Feeding and record storage",
+        "Housing and feeding",
+        "Culling and branding"
+      ],
+      "correctAnswer": "Measurement and selection"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why can genetic improvement raise production while reducing environmental impact?",
+      "options": [
+        "Better genes improve growth and feed use",
+        "Better genes remove the need for feed",
+        "Better genes increase methane per animal",
+        "Better genes stop all animal diseases"
+      ],
+      "correctAnswer": "Better genes improve growth and feed use"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A development plan funds genetics, health, nutrition and housing. This reflects the idea that genetics is",
+      "options": [
+        "One of several livestock pillars",
+        "The only pillar of livestock work",
+        "A replacement for animal health",
+        "A branch of crop production"
+      ],
+      "correctAnswer": "One of several livestock pillars"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Two farms start with similar herds. Farm A breeds only from top producers; Farm B breeds randomly. After several generations, Farm A most likely has",
+      "options": [
+        "More desirable genes in the herd",
+        "A greater number of farm records",
+        "The same genes as Farm B",
+        "Fewer productive animals"
+      ],
+      "correctAnswer": "More desirable genes in the herd"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Breeders measure and compare traits mainly because selection should be based on",
+      "options": [
+        "Evidence from measured traits",
+        "Evidence from housing records",
+        "Herd size alone",
+        "Market rumours"
+      ],
+      "correctAnswer": "Evidence from measured traits"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why does animal breeding help eliminate less desirable genes?",
+      "options": [
+        "Only superior animals become parents",
+        "Superior animals are used for housing",
+        "All animals become parents equally",
+        "Feeding removes unwanted genes"
+      ],
+      "correctAnswer": "Only superior animals become parents"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "A breed improves slowly because only a few traits are recorded. The best response is to",
+      "options": [
+        "Record more traits for selection",
+        "Record fewer traits for selection",
+        "Stop records and cull at random",
+        "Select animals without records"
+      ],
+      "correctAnswer": "Record more traits for selection"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which sequence best describes how breeding produces genetic gain?",
+      "options": [
+        "Measure traits, select parents, breed",
+        "Measure housing, select feeds, then breed",
+        "Breed first, then measure traits",
+        "Cull all animals, then measure"
+      ],
+      "correctAnswer": "Measure traits, select parents, breed"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The statement that production is a function of genes and environment implies that",
+      "options": [
+        "Good genes need good management",
+        "Genes alone guarantee production",
+        "Environment alone determines output",
+        "Management matters very little"
+      ],
+      "correctAnswer": "Good genes need good management"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A farmer buys a high-yielding exotic breed but provides poor feed. The likely result is",
+      "options": [
+        "Production below the breed's potential",
+        "Production above the breed's potential",
+        "Feeding has little influence",
+        "Automatic adaptation to the farm"
+      ],
+      "correctAnswer": "Production below the breed's potential"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Why is animal breeding described as a continuous process?",
+      "options": [
+        "Each generation is improved further",
+        "It requires repeated housing repairs",
+        "It ends after one mating season",
+        "It works only on new breeds"
+      ],
+      "correctAnswer": "Each generation is improved further"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which combination best reflects the objectives of animal breeding?",
+      "options": [
+        "Yield, quality and disease resistance",
+        "Yield, product quality and record keeping",
+        "Housing, fencing and feed storage",
+        "Records, accounts and marketing"
+      ],
+      "correctAnswer": "Yield, quality and disease resistance"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A geneticist finds a gene element that improves nutrient use. The farm benefit is",
+      "options": [
+        "More growth with less feed",
+        "More feed with less growth",
+        "Lower feed efficiency",
+        "Growth without any feeding"
+      ],
+      "correctAnswer": "More growth with less feed"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which example shows genetics supporting sustainability?",
+      "options": [
+        "Animals that grow well on less feed",
+        "Animals that need more feed for each kg",
+        "Animals that spread more disease",
+        "Animals that mature very slowly"
+      ],
+      "correctAnswer": "Animals that grow well on less feed"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A herd has high production but poor disease resistance. A breeding plan should aim to",
+      "options": [
+        "Balance yield with disease resistance",
+        "Balance yield with record keeping work",
+        "Ignore disease and raise yield more",
+        "Cull every animal in the herd"
+      ],
+      "correctAnswer": "Balance yield with disease resistance"
+    }
+  ]
+}

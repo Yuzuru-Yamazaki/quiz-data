@@ -1,0 +1,197 @@
+{
+    "title":  "5.4 Feed Formulation Practices (Medium)",
+    "description":  "Applying ration concepts and the Pearson Square method in feeding decisions",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "medium",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "feed-formulation",
+                 "medium"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "Why must feed formulation consider nutrient content and animal requirements together?",
+                          "options":  [
+                                          "To meet needs without waste or deficiency",
+                                          "To make the ration as bulky as possible",
+                                          "To avoid using more than one ingredient",
+                                          "To replace management with calculation only"
+                                      ],
+                          "correctAnswer":  "To meet needs without waste or deficiency"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "Which information is needed before formulating a ration?",
+                          "options":  [
+                                          "Ingredient cost, availability, and nutrients",
+                                          "Animal color, breed name, and age only now here",
+                                          "Market distance and fence height only now here",
+                                          "Pasture size and weather history only now here"
+                                      ],
+                          "correctAnswer":  "Ingredient cost, availability, and nutrients"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "An animal fed only a maintenance ration will most likely",
+                          "options":  [
+                                          "Keep a nearly constant body mass",
+                                          "Produce maximum milk every day now",
+                                          "Gain weight very rapidly each day",
+                                          "Lay more eggs than usual each day"
+                                      ],
+                          "correctAnswer":  "Keep a nearly constant body mass"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "Which situation calls for a production ration?",
+                          "options":  [
+                                          "A cow producing milk",
+                                          "A mature animal resting only",
+                                          "An animal kept at constant weight",
+                                          "A dry animal with no work"
+                                      ],
+                          "correctAnswer":  "A cow producing milk"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Which is a characteristic of a good ration?",
+                          "options":  [
+                                          "It is digestible and free from dust",
+                                          "It is stale and hard to chew well now",
+                                          "It lacks minerals and vitamins now",
+                                          "It ignores dry matter requirement now"
+                                      ],
+                          "correctAnswer":  "It is digestible and free from dust"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Why should a ration be fairly bulky?",
+                          "options":  [
+                                          "To satisfy hunger and help remove undigested matter",
+                                          "To reduce the animal\u0027s desire to drink water daily now",
+                                          "To make the feed much harder to digest fully now too",
+                                          "To lower the amount of fiber eaten by animals now"
+                                      ],
+                          "correctAnswer":  "To satisfy hunger and help remove undigested matter"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Which method is one of the ways listed to balance a diet?",
+                          "options":  [
+                                          "Trial and Error method",
+                                          "Hay and silage method now",
+                                          "Crop rotation method now",
+                                          "Free grazing method now"
+                                      ],
+                          "correctAnswer":  "Trial and Error method"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "What is the Pearson Square method used to calculate?",
+                          "options":  [
+                                          "Parts of two feeds needed for a target nutrient",
+                                          "Number of animals a pasture can carry yearly now",
+                                          "Amount of water lost in silage making process",
+                                          "Storage life of hay under shade in storage"
+                                      ],
+                          "correctAnswer":  "Parts of two feeds needed for a target nutrient"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "In the Pearson Square, why must one feed be above and one below the target?",
+                          "options":  [
+                                          "So the two feeds can balance to the desired level",
+                                          "So the ration will contain only one ingredient now",
+                                          "So the cheaper feed is always used alone in mix",
+                                          "So the square can be drawn without any numbers"
+                                      ],
+                          "correctAnswer":  "So the two feeds can balance to the desired level"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "In the maize and soybean meal example, what was the target ration protein?",
+                          "options":  [
+                                          "16% crude protein",
+                                          "10% crude protein",
+                                          "23% crude protein",
+                                          "42% crude protein"
+                                      ],
+                          "correctAnswer":  "16% crude protein"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "Using the example result, how much maize was needed for 100 kg of feed?",
+                          "options":  [
+                                          "80 kg",
+                                          "20 kg",
+                                          "65 kg",
+                                          "35 kg"
+                                      ],
+                          "correctAnswer":  "80 kg"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "Using the example result, how much soybean meal was needed for 100 kg of feed?",
+                          "options":  [
+                                          "20 kg",
+                                          "80 kg",
+                                          "50 kg",
+                                          "10 kg"
+                                      ],
+                          "correctAnswer":  "20 kg"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "If the target protein were 10%, which feed would be too high in the example?",
+                          "options":  [
+                                          "Soybean meal at 42%",
+                                          "Maize at 9.5%",
+                                          "Both feeds would be too low",
+                                          "Neither feed would be usable"
+                                      ],
+                          "correctAnswer":  "Soybean meal at 42%"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "A ration that ignores palatability may fail because animals may",
+                          "options":  [
+                                          "Refuse to eat enough of it",
+                                          "Digest fiber more quickly",
+                                          "Need less water each day",
+                                          "Gain weight without eating"
+                                      ],
+                          "correctAnswer":  "Refuse to eat enough of it"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Why can grinding or crushing improve a ration?",
+                          "options":  [
+                                          "It can improve digestibility",
+                                          "It always increases crude fiber",
+                                          "It removes the need for nutrients",
+                                          "It turns roughage into water"
+                                      ],
+                          "correctAnswer":  "It can improve digestibility"
+                      }
+                  ]
+}

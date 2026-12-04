@@ -1,0 +1,197 @@
+{
+    "title":  "5.3 Nutrient Requirements of Farm Animals (Easy)",
+    "description":  "Basic nutrients and their roles in farm animal feeding",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "easy",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "nutrient-requirements",
+                 "easy"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "Nutrients are substances used for animal",
+                          "options":  [
+                                          "Nourishment and performance",
+                                          "Housing and transport",
+                                          "Marketing and breeding only",
+                                          "Fencing and watering only"
+                                      ],
+                          "correctAnswer":  "Nourishment and performance"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "How many basic animal nutrients are listed in the unit?",
+                          "options":  [
+                                          "Six",
+                                          "Four",
+                                          "Five",
+                                          "Eight"
+                                      ],
+                          "correctAnswer":  "Six"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Which nutrient makes up more than half of an animal\u0027s body?",
+                          "options":  [
+                                          "Water",
+                                          "Protein",
+                                          "Fat",
+                                          "Vitamins"
+                                      ],
+                          "correctAnswer":  "Water"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "Water helps regulate the animal\u0027s",
+                          "options":  [
+                                          "Body temperature",
+                                          "Horn growth only",
+                                          "Coat color only",
+                                          "Ear shape only"
+                                      ],
+                          "correctAnswer":  "Body temperature"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Carbohydrates are the main source of",
+                          "options":  [
+                                          "Energy in animal feed",
+                                          "Minerals in animal feed",
+                                          "Vitamins in animal feed",
+                                          "Water in animal feed"
+                                      ],
+                          "correctAnswer":  "Energy in animal feed"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Which is a common carbohydrate source for livestock?",
+                          "options":  [
+                                          "Maize grain",
+                                          "Fish meal",
+                                          "Bone meal",
+                                          "Common salt"
+                                      ],
+                          "correctAnswer":  "Maize grain"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Fats act as storehouses of",
+                          "options":  [
+                                          "Energy",
+                                          "Fiber now",
+                                          "Water",
+                                          "Salt now"
+                                      ],
+                          "correctAnswer":  "Energy"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "Proteins are made from",
+                          "options":  [
+                                          "Amino acids",
+                                          "Fatty acids only",
+                                          "Simple sugars only",
+                                          "Mineral salts only"
+                                      ],
+                          "correctAnswer":  "Amino acids"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Protein is essential for growth, maintenance, and",
+                          "options":  [
+                                          "Reproduction",
+                                          "Photosynthesis",
+                                          "Fermentation only",
+                                          "Pollination"
+                                      ],
+                          "correctAnswer":  "Reproduction"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "Which is a plant source of protein for livestock?",
+                          "options":  [
+                                          "Soybean meal",
+                                          "Molasses",
+                                          "Wheat straw",
+                                          "Maize stover"
+                                      ],
+                          "correctAnswer":  "Soybean meal"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "Minerals are required in",
+                          "options":  [
+                                          "Small amounts",
+                                          "Very large amounts only",
+                                          "No amount at all",
+                                          "Equal amount as water"
+                                      ],
+                          "correctAnswer":  "Small amounts"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "Calcium is an example of a",
+                          "options":  [
+                                          "Macro mineral",
+                                          "Micro mineral",
+                                          "Fat-soluble vitamin",
+                                          "Water-soluble vitamin"
+                                      ],
+                          "correctAnswer":  "Macro mineral"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "Iron is an example of a",
+                          "options":  [
+                                          "Micro mineral",
+                                          "Macro mineral",
+                                          "Carbohydrate source",
+                                          "Protein supplement"
+                                      ],
+                          "correctAnswer":  "Micro mineral"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "Which vitamins are fat-soluble?",
+                          "options":  [
+                                          "A, D, E, and K",
+                                          "B and C only",
+                                          "A and B only",
+                                          "C, D, and E only"
+                                      ],
+                          "correctAnswer":  "A, D, E, and K"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Water-soluble vitamins must be taken",
+                          "options":  [
+                                          "Daily",
+                                          "Once a year",
+                                          "Only at birth",
+                                          "Only in winter"
+                                      ],
+                          "correctAnswer":  "Daily"
+                      }
+                  ]
+}

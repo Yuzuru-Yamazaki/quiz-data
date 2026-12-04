@@ -1,0 +1,197 @@
+{
+  "title": "6.1 Introduction to Animal Genetics and Breeding (Medium)",
+  "description": "Comparing genetic terms and explaining how breeding improves farm animals",
+  "folder": "School/Grade 11/Agriculture/Unit 6",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit6",
+    "animal-genetics-and-breeding",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Which statement correctly compares genetics and breeding?",
+      "options": [
+        "Genetics studies heredity; breeding applies it",
+        "Genetics applies mating; breeding studies genes",
+        "Both terms mean the same farm practice",
+        "Genetics deals only with animal feeding"
+      ],
+      "correctAnswer": "Genetics studies heredity; breeding applies it"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A farmer measures milk yield before choosing parents. This best illustrates",
+      "options": [
+        "Breeding from measured traits",
+        "Selection from measured production",
+        "Feeding from measured growth",
+        "Housing from herd records"
+      ],
+      "correctAnswer": "Breeding from measured traits"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Why do breeders measure traits in farm animals?",
+      "options": [
+        "To identify the best parents",
+        "To increase available housing space",
+        "To reduce record keeping",
+        "To change the local climate"
+      ],
+      "correctAnswer": "To identify the best parents"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The main function of genes in an animal is to",
+      "options": [
+        "Code for specific traits",
+        "Supply energy for movement",
+        "Protect against all injuries",
+        "Store water in the body"
+      ],
+      "correctAnswer": "Code for specific traits"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which pair correctly matches a genetic term with its meaning?",
+      "options": [
+        "Gene: section of DNA",
+        "DNA: animal feed",
+        "Chromosome: farm record",
+        "Trait: housing type"
+      ],
+      "correctAnswer": "Gene: section of DNA"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Animal breeding mainly aims to raise production and",
+      "options": [
+        "Profitability",
+        "Housing costs",
+        "Feed losses",
+        "Labour needs"
+      ],
+      "correctAnswer": "Profitability"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Disease-resistant animals are produced through breeding to reduce",
+      "options": [
+        "Losses from disease",
+        "The need for records",
+        "Market demand",
+        "Herd size limits"
+      ],
+      "correctAnswer": "Losses from disease"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Besides better feeding, health care and management, productivity can be increased by",
+      "options": [
+        "Genetic improvement",
+        "More farm workers",
+        "Larger animal houses",
+        "Extra record books"
+      ],
+      "correctAnswer": "Genetic improvement"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "An animal's milk, meat and wool production depends on its genes and its",
+      "options": [
+        "Living environment",
+        "The local market price",
+        "Farm record book",
+        "Housing colour"
+      ],
+      "correctAnswer": "Living environment"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Breeders select parent animals to ensure that desirable traits appear in",
+      "options": [
+        "Later generations",
+        "The current herd only",
+        "Unrelated species",
+        "Farm buildings"
+      ],
+      "correctAnswer": "Later generations"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which objective belongs to animal breeding?",
+      "options": [
+        "Improving product quality",
+        "Designing modern animal housing",
+        "Preparing animal feeds",
+        "Keeping farm accounts"
+      ],
+      "correctAnswer": "Improving product quality"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "A breed with high growth but poor local adaptation shows that genetic improvement must consider",
+      "options": [
+        "Genes and environment together",
+        "The farm's record keeping system",
+        "Only the animal's age",
+        "Only the market price"
+      ],
+      "correctAnswer": "Genes and environment together"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Geneticists study gene elements because these elements can improve growth and",
+      "options": [
+        "Health and feed use",
+        "Housing and fencing",
+        "Records and accounts",
+        "Markets and prices"
+      ],
+      "correctAnswer": "Health and feed use"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "The chief difference between animal genetics and animal breeding is that breeding",
+      "options": [
+        "Uses genetics in mating decisions",
+        "Uses farm records for housing design",
+        "Ignores genetic information",
+        "Studies DNA structure only"
+      ],
+      "correctAnswer": "Uses genetics in mating decisions"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A farmer keeps only high-yielding cows as parents. The expected result is",
+      "options": [
+        "Gradual herd improvement",
+        "Immediate herd decline",
+        "Loss of all desirable genes",
+        "No change in production"
+      ],
+      "correctAnswer": "Gradual herd improvement"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+    "title":  "5.3 Nutrient Requirements of Farm Animals (Medium)",
+    "description":  "Functions, sources, and deficiency signs of major animal nutrients",
+    "folder":  "School/Grade 11/Agriculture/Unit 5",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "medium",
+    "tags":  [
+                 "agriculture",
+                 "grade11",
+                 "unit5",
+                 "nutrient-requirements",
+                 "medium"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "What does nutrient requirement mean in animal feeding?",
+                          "options":  [
+                                          "Minimum nutrients needed for body functions",
+                                          "Maximum feed an animal can eat daily now only",
+                                          "Total weight of feed stored on the farm now",
+                                          "Amount of water lost during digestion time"
+                                      ],
+                          "correctAnswer":  "Minimum nutrients needed for body functions"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "Which function is directly linked to water in animals?",
+                          "options":  [
+                                          "Digestion and waste elimination",
+                                          "Horn formation and hoof color change",
+                                          "Milk flavor and hide pattern only",
+                                          "Eggshell color and wool length only"
+                                      ],
+                          "correctAnswer":  "Digestion and waste elimination"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Why are carbohydrates important in livestock rations?",
+                          "options":  [
+                                          "They supply most of the energy",
+                                          "They supply most of the vitamins",
+                                          "They supply most of the minerals",
+                                          "They supply most of the water"
+                                      ],
+                          "correctAnswer":  "They supply most of the energy"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "Which feed combination is a good source of carbohydrates?",
+                          "options":  [
+                                          "Cereal grains and crop residues",
+                                          "Fish meal and bone meal only",
+                                          "Common salt and limestone sources",
+                                          "Vitamin premix and water only"
+                                      ],
+                          "correctAnswer":  "Cereal grains and crop residues"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Besides carbohydrates, which nutrient also supplies energy?",
+                          "options":  [
+                                          "Fats",
+                                          "Vitamins only",
+                                          "Minerals only",
+                                          "Water only"
+                                      ],
+                          "correctAnswer":  "Fats"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Why is protein needed every day in animal diets?",
+                          "options":  [
+                                          "The body does not store protein",
+                                          "The body stores protein in bones",
+                                          "The body turns protein into water",
+                                          "The body replaces protein with fiber"
+                                      ],
+                          "correctAnswer":  "The body does not store protein"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Which sign can indicate protein deficiency in animals?",
+                          "options":  [
+                                          "Stunted growth and low weight gain",
+                                          "Fast growth and excess fatness only",
+                                          "Improved milk yield and appetite",
+                                          "Thicker bones and stronger teeth now"
+                                      ],
+                          "correctAnswer":  "Stunted growth and low weight gain"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "Which pair correctly matches a mineral type with an example?",
+                          "options":  [
+                                          "Macro mineral: calcium",
+                                          "Macro mineral: iodine",
+                                          "Micro mineral: potassium",
+                                          "Micro mineral: sodium"
+                                      ],
+                          "correctAnswer":  "Macro mineral: calcium"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Why can mineral imbalance be serious even though intake is small?",
+                          "options":  [
+                                          "Deficiency or excess disrupts body functions",
+                                          "Minerals are not used by the animal body at all",
+                                          "Minerals replace all other nutrients in feeding",
+                                          "Minerals are needed only for taste in feed"
+                                      ],
+                          "correctAnswer":  "Deficiency or excess disrupts body functions"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "Which is a likely sign of mineral deficiency?",
+                          "options":  [
+                                          "Chewing wood and weakened bones",
+                                          "Shiny coat and rapid weight gain",
+                                          "Higher appetite with strong joints",
+                                          "Improved teeth and milk yield"
+                                      ],
+                          "correctAnswer":  "Chewing wood and weakened bones"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "Which statement about vitamins is correct?",
+                          "options":  [
+                                          "They are needed in small amounts",
+                                          "They are the main energy source used",
+                                          "They are required in large bulk daily",
+                                          "They replace protein in body tissues"
+                                      ],
+                          "correctAnswer":  "They are needed in small amounts"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "A farmer notices rough hair coat and watery eyes in cattle. Which nutrient lack is suggested?",
+                          "options":  [
+                                          "Vitamin deficiency",
+                                          "Water excess",
+                                          "Carbohydrate excess",
+                                          "Fat oversupply"
+                                      ],
+                          "correctAnswer":  "Vitamin deficiency"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "Which source best fits fat in livestock diets?",
+                          "options":  [
+                                          "Oilseed cakes such as soybean meal",
+                                          "Dry straw and mature hay only feed",
+                                          "Common salt and mineral lick only",
+                                          "Clean drinking water sources only"
+                                      ],
+                          "correctAnswer":  "Oilseed cakes such as soybean meal"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "What happens to excess protein in the animal body?",
+                          "options":  [
+                                          "It is converted into fat for energy storage",
+                                          "It is stored as protein in muscles only later",
+                                          "It is excreted without any body change at all",
+                                          "It is turned into vitamins and minerals only"
+                                      ],
+                          "correctAnswer":  "It is converted into fat for energy storage"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Which set of needs is included in nutrient requirements?",
+                          "options":  [
+                                          "Maintenance, growth, reproduction, lactation, work",
+                                          "Transport, marketing, storage, and sale farm work",
+                                          "Plowing, fencing, harvesting, and drying farm work",
+                                          "Breeding, housing, branding, and weaning farm work"
+                                      ],
+                          "correctAnswer":  "Maintenance, growth, reproduction, lactation, work"
+                      }
+                  ]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "7.2 Types of Farm Animal Housing (Hard)",
+  "description": "Choosing and evaluating housing systems for climate, welfare and production goals",
+  "folder": "School/Grade 11/Agriculture/Unit 7",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "agriculture",
+    "grade11",
+    "unit7",
+    "housing-types",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A farmer in a hot humid area builds a fully roofed conventional barn. The main problem is",
+      "options": [
+        "Poor suitability for the climate",
+        "Too little protection from heavy rain",
+        "Excessive free movement",
+        "Too many open windows"
+      ],
+      "correctAnswer": "Poor suitability for the climate"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A dairy farmer wants cows to walk freely and be kept in groups. The best system is",
+      "options": [
+        "Loose housing",
+        "Tie stall barn",
+        "Battery cage",
+        "Free range"
+      ],
+      "correctAnswer": "Loose housing"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A poultry farmer wants the most efficient egg production system. The best choice is",
+      "options": [
+        "Cage system",
+        "Free range",
+        "Deep litter",
+        "Loose housing"
+      ],
+      "correctAnswer": "Cage system"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A welfare-minded farmer rejects battery cages. A suitable alternative for laying hens is",
+      "options": [
+        "Hens-aviary system",
+        "Conventional tie stall barn",
+        "Feedlot pen",
+        "Milking parlour"
+      ],
+      "correctAnswer": "Hens-aviary system"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A farmer uses deep litter for pigs. The litter must be renewed when it becomes",
+      "options": [
+        "Soiled",
+        "Completely dry",
+        "Warm",
+        "Level"
+      ],
+      "correctAnswer": "Soiled"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "In a free range system, an attendant moves with the animals mainly to",
+      "options": [
+        "Protect them from predators",
+        "Increase their daily feed intake",
+        "Prevent them from grazing",
+        "Keep them in cages"
+      ],
+      "correctAnswer": "Protect them from predators"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "A farmer wants animals that express natural behavior and get more exercise. The best system is",
+      "options": [
+        "Free range",
+        "Tie stall",
+        "Battery cage",
+        "Deep litter"
+      ],
+      "correctAnswer": "Free range"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A loose housing unit keeps animals of different ages and production lines together. This is poor because the system expects animals to be",
+      "options": [
+        "Grouped by age and production",
+        "Mixed together without any grouping",
+        "Tied in separate stalls",
+        "Kept in single cages"
+      ],
+      "correctAnswer": "Grouped by age and production"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Which set of features best describes a conventional dairy barn?",
+      "options": [
+        "Roofed, walled and tied stalls",
+        "Open pasture land with shelters",
+        "Cages stacked in rows",
+        "Free stalls with self-feeding"
+      ],
+      "correctAnswer": "Roofed, walled and tied stalls"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A farmer chooses free range for fattening sheep because these animals are",
+      "options": [
+        "Left undisturbed",
+        "Milked twice daily",
+        "Kept in cages",
+        "Fed prepared rations"
+      ],
+      "correctAnswer": "Left undisturbed"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Deep litter works by adding fresh litter as the old layer is",
+      "options": [
+        "Soiled by animals",
+        "Dried by sun",
+        "Removed completely",
+        "Burned each week"
+      ],
+      "correctAnswer": "Soiled by animals"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "A modern poultry farm keeps hens at several levels to allow them to",
+      "options": [
+        "Disperse across levels",
+        "Stay inside a single cage",
+        "Avoid all perching",
+        "Reduce living space"
+      ],
+      "correctAnswer": "Disperse across levels"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A farmer wants a house that is cheap to build, easy to expand and suits all livestock. The best choice is",
+      "options": [
+        "Loose housing",
+        "Conventional barn",
+        "Battery cage",
+        "Milking parlour"
+      ],
+      "correctAnswer": "Loose housing"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Local chickens in Ethiopia are usually managed by",
+      "options": [
+        "Day range and night housing",
+        "Continuous cage confinement",
+        "Tie stalls and zero grazing",
+        "Full indoor deep litter"
+      ],
+      "correctAnswer": "Day range and night housing"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A farmer finds free range chickens are attacked by predators and produce few eggs. The best explanation is",
+      "options": [
+        "Little feed supplementation and predation",
+        "Too much prepared feed and generous shelter",
+        "Excessive cage space and perches",
+        "High biosecurity and confinement"
+      ],
+      "correctAnswer": "Little feed supplementation and predation"
+    }
+  ]
+}
