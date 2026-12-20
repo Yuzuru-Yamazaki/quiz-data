@@ -28,7 +28,7 @@
       "question": "A flat horizontal line on a displacement-time graph means the object is",
       "options": [
         "At rest",
-        "Moving at a steady nonzero speed",
+        "Steady nonzero speed",
         "Speeding up steadily",
         "Slowing down steadily"
       ],
@@ -237,6 +237,66 @@
         "Total displacement"
       ],
       "correctAnswer": "Instantaneous velocity"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "A displacement-time graph is a straight line from (0 s, 0 m) to (5 s, 20 m). The velocity represented is",
+      "options": [
+        "4 m/s",
+        "5 m/s",
+        "20 m/s",
+        "0.25 m/s"
+      ],
+      "correctAnswer": "4 m/s"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "An object moves 20 m in 4 s and then remains at rest for 2 s. The slope of its displacement-time graph during the last 2 s is",
+      "options": [
+        "0 m/s",
+        "5 m/s",
+        "10 m/s",
+        "undefined"
+      ],
+      "correctAnswer": "0 m/s"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "A displacement-time graph follows x = 2t squared. The instantaneous velocity at t = 3 s is",
+      "options": [
+        "12 m/s",
+        "6 m/s",
+        "18 m/s",
+        "4 m/s"
+      ],
+      "correctAnswer": "12 m/s"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "A displacement-time graph falls linearly from 30 m at t = 0 to 10 m at t = 5 s. The velocity is",
+      "options": [
+        "-4 m/s",
+        "4 m/s",
+        "-6 m/s",
+        "6 m/s"
+      ],
+      "correctAnswer": "-4 m/s"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "A displacement-time graph has a horizontal tangent at a turning point. This indicates that the object has",
+      "options": [
+        "Zero velocity with nonzero acceleration",
+        "Zero velocity and zero acceleration",
+        "Maximum speed at the turning point",
+        "A return to the original starting position"
+      ],
+      "correctAnswer": "Zero velocity with nonzero acceleration"
     }
   ]
 }

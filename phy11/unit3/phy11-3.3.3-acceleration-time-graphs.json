@@ -123,12 +123,12 @@
       "anki": true,
       "question": "A car increases its velocity uniformly from 0 to 20 m/s in 5 s. Its acceleration-time graph is",
       "options": [
-        "A horizontal line above the time axis",
+        "A horizontal line above the axis",
         "A line on the time axis",
         "A horizontal line below the axis",
         "A sloping line rising with time"
       ],
-      "correctAnswer": "A horizontal line above the time axis"
+      "correctAnswer": "A horizontal line above the axis"
     },
     {
       "id": 11,
@@ -189,6 +189,66 @@
         "A sloping straight line"
       ],
       "correctAnswer": "A horizontal line below axis"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "An acceleration-time graph shows 3 m/s squared from 0 to 4 s. Starting from rest, the velocity at 4 s is",
+      "options": [
+        "12 m/s",
+        "3 m/s",
+        "6 m/s",
+        "24 m/s"
+      ],
+      "correctAnswer": "12 m/s"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "An acceleration-time graph rises linearly from 0 to 4 m/s squared over 4 s. The change in velocity is",
+      "options": [
+        "8 m/s",
+        "16 m/s",
+        "4 m/s",
+        "2 m/s"
+      ],
+      "correctAnswer": "8 m/s"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "An acceleration-time graph shows 2 m/s squared from 0 to 2 s and zero from 2 to 5 s. Starting from rest, the velocity at 5 s is",
+      "options": [
+        "4 m/s",
+        "2 m/s",
+        "6 m/s",
+        "10 m/s"
+      ],
+      "correctAnswer": "4 m/s"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "A body starts at 10 m/s with acceleration -2 m/s squared for 3 s and then +1 m/s squared for 2 s. Its final velocity is",
+      "options": [
+        "6 m/s",
+        "4 m/s",
+        "8 m/s",
+        "2 m/s"
+      ],
+      "correctAnswer": "6 m/s"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "The area under an acceleration-time graph from 0 to 3 s is 9 m/s and the initial velocity is 4 m/s. The final velocity is",
+      "options": [
+        "13 m/s",
+        "9 m/s",
+        "5 m/s",
+        "36 m/s"
+      ],
+      "correctAnswer": "13 m/s"
     }
   ]
 }
