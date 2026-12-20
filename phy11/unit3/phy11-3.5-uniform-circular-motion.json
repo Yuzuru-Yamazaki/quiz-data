@@ -217,7 +217,7 @@
     {
       "id": 18,
       "anki": true,
-      "question": "The period of that car is about",
+      "question": "A car moves around a circle of radius 20 m at 14 m/s. Its period is about",
       "options": [
         "9 s",
         "6 s",
@@ -291,10 +291,10 @@
       "anki": true,
       "question": "For a conical pendulum, the vertical force balance gives",
       "options": [
-        "T = pi over omega",
-        "T cos theta = m g",
         "T = m g",
-        "T sin theta = m g"
+        "T cos theta = m g",
+        "T sin theta = m g",
+        "T = m g over sin theta"
       ],
       "correctAnswer": "T cos theta = m g"
     },

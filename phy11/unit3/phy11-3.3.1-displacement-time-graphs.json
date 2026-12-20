@@ -27,12 +27,12 @@
       "anki": true,
       "question": "A flat horizontal line on a displacement-time graph means the object is",
       "options": [
-        "Object at rest",
-        "Constant velocity",
-        "Constant acceleration",
-        "Increasing speed"
+        "At rest",
+        "Moving at a steady nonzero speed",
+        "Speeding up steadily",
+        "Slowing down steadily"
       ],
-      "correctAnswer": "Object at rest"
+      "correctAnswer": "At rest"
     },
     {
       "id": 3,

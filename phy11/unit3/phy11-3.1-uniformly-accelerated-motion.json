@@ -29,8 +29,8 @@
       "options": [
         "m/s",
         "m/s squared",
-        "meter second",
-        "Imagination"
+        "m squared per second",
+        "m/s cubed"
       ],
       "correctAnswer": "m/s squared"
     },
@@ -181,7 +181,7 @@
     {
       "id": 15,
       "anki": true,
-      "question": "The cheetah's average velocity during those 3 s is about",
+      "question": "A cheetah accelerates uniformly from rest to 26.8 m/s in 3 s. Its average velocity is about",
       "options": [
         "13.4 m/s",
         "8.9 m/s",
@@ -205,14 +205,14 @@
     {
       "id": 17,
       "anki": true,
-      "question": "A car moving at constant speed along a straight line has an acceleration of",
+      "question": "A car changes speed from 10 m/s to 25 m/s in 5 s. Its average acceleration is",
       "options": [
-        "Zero",
-        "Changing each second",
-        "Equal to its speed",
-        "Equal to its velocity"
+        "2 m/s squared",
+        "3 m/s squared",
+        "5 m/s squared",
+        "15 m/s squared"
       ],
-      "correctAnswer": "Zero"
+      "correctAnswer": "3 m/s squared"
     },
     {
       "id": 18,

@@ -37,7 +37,7 @@
     {
       "id": 3,
       "anki": true,
-      "question": "For uniformly accelerated motion, the acceleration-time graph is",
+      "question": "For uniformly accelerated motion with positive acceleration, the acceleration-time graph is",
       "options": [
         "A horizontal line above the axis",
         "A horizontal line on the axis",
@@ -85,14 +85,14 @@
     {
       "id": 7,
       "anki": true,
-      "question": "Zero acceleration appears on an acceleration-time graph as",
+      "question": "An acceleration-time graph lies above the time axis. The acceleration is",
       "options": [
-        "A line on the time axis",
-        "A straight line above the axis",
-        "A line below the axis",
-        "A steep rising line"
+        "Positive",
+        "Negative",
+        "Zero",
+        "Undefined"
       ],
-      "correctAnswer": "A line on the time axis"
+      "correctAnswer": "Positive"
     },
     {
       "id": 8,
@@ -121,14 +121,14 @@
     {
       "id": 10,
       "anki": true,
-      "question": "A car moves at constant velocity. Its acceleration-time graph is",
+      "question": "A car increases its velocity uniformly from 0 to 20 m/s in 5 s. Its acceleration-time graph is",
       "options": [
-        "A line on the t-axis",
-        "A line above the t-axis",
-        "A line below the t-axis",
-        "A rising straight line"
+        "A horizontal line above the time axis",
+        "A line on the time axis",
+        "A horizontal line below the axis",
+        "A sloping line rising with time"
       ],
-      "correctAnswer": "A line on the t-axis"
+      "correctAnswer": "A horizontal line above the time axis"
     },
     {
       "id": 11,

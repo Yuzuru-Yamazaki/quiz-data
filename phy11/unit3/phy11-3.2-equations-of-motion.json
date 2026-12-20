@@ -15,10 +15,10 @@
       "anki": true,
       "question": "Which kinematic equation links change in velocity to acceleration?",
       "options": [
-        "Slowing down",
+        "s = vi t + half a t squared",
         "s = half (vi + vf) t",
         "vf = vi + at",
-        "Oral sources"
+        "vf squared = vi squared + 2as"
       ],
       "correctAnswer": "vf = vi + at"
     },
@@ -28,7 +28,7 @@
       "question": "Which kinematic equation relates velocity and displacement?",
       "options": [
         "s = vi t + half a times t squared",
-        "Newton's law of gravity alone",
+        "a = (vf - vi) over t",
         "vf squared = vi squared + 2as",
         "s = vf t - half a t squared"
       ],
@@ -53,7 +53,7 @@
       "options": [
         "vf squared = vi squared + 2as",
         "s = vf t - half a t squared",
-        "The arithmetic sum of sizes",
+        "s = (vf squared - vi squared) over 2a",
         "s = vi t + half a times t squared"
       ],
       "correctAnswer": "s = vf t - half a t squared"
@@ -73,7 +73,7 @@
     {
       "id": 6,
       "anki": true,
-      "question": "The distance travelled by that car in the 8 s is",
+      "question": "A car accelerates uniformly from rest to 20 m/s in 8 s. The distance travelled is",
       "options": [
         "80 m",
         "40 m",
@@ -85,7 +85,7 @@
     {
       "id": 7,
       "anki": true,
-      "question": "That car then brakes from 20 m/s to rest over 50 m. Its deceleration is",
+      "question": "A car brakes from 20 m/s to rest over 50 m. Its deceleration is",
       "options": [
         "4 m/s squared",
         "2 m/s squared",
@@ -109,7 +109,7 @@
     {
       "id": 9,
       "anki": true,
-      "question": "The airplane moving on the runway for how long before stopping? The time is about",
+      "question": "An airplane lands at 40 m/s and decelerates at 1.5 m/s squared. The time to stop is about",
       "options": [
         "26.7 s",
         "40.0 s",
@@ -232,8 +232,8 @@
       "question": "Given initial velocity, acceleration, and time, the final velocity is found from",
       "options": [
         "s = half (vi + vf) t",
-        "Analyze data",
-        "Head to head",
+        "vf squared = vi squared + 2as",
+        "s = vi t + half a t squared",
         "vf = vi + at"
       ],
       "correctAnswer": "vf = vi + at"
@@ -245,8 +245,8 @@
       "options": [
         "s = vf t - half a t squared",
         "vf squared = vi squared + 2as",
-        "Sum of force and displacement",
-        "s = vi t + half a times t squared"
+        "s = half (vi + vf) t",
+        "s = vi t + half a t squared"
       ],
       "correctAnswer": "vf squared = vi squared + 2as"
     },
@@ -255,10 +255,10 @@
       "anki": true,
       "question": "When a car brakes to rest, its final velocity is",
       "options": [
-        "2015",
-        "12 s",
         "Zero",
-        "Four"
+        "Equal to the initial velocity",
+        "Greater than the initial velocity",
+        "Equal to the average velocity"
       ],
       "correctAnswer": "Zero"
     },
@@ -268,9 +268,9 @@
       "question": "If acceleration is zero, the displacement in time t is",
       "options": [
         "vi t",
-        "12 s",
-        "vf t",
-        "half a t squared"
+        "half a t squared",
+        "vi t squared",
+        "vi over t"
       ],
       "correctAnswer": "vi t"
     },

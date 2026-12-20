@@ -63,12 +63,12 @@
       "anki": true,
       "question": "Galileo concluded that in a vacuum",
       "options": [
-        "All bodies fall alike in a vacuum",
+        "All bodies fall at the same rate",
         "Heavier bodies always fall faster",
         "Lighter bodies always fall faster",
         "Mass alone sets the fall rate"
       ],
-      "correctAnswer": "All bodies fall alike in a vacuum"
+      "correctAnswer": "All bodies fall at the same rate"
     },
     {
       "id": 6,
@@ -121,7 +121,7 @@
     {
       "id": 10,
       "anki": true,
-      "question": "That ball reaches a maximum height above the release point of",
+      "question": "A ball is thrown upward at 20 m/s (g = 10). Its maximum height above the release point is",
       "options": [
         "20 m",
         "10 m",
@@ -133,7 +133,7 @@
     {
       "id": 11,
       "anki": true,
-      "question": "The highest point of that ball above the ground is",
+      "question": "A ball is thrown up at 20 m/s from a 15 m building (g = 10). The highest point above the ground is",
       "options": [
         "35 m",
         "20 m",
@@ -157,7 +157,7 @@
     {
       "id": 13,
       "anki": true,
-      "question": "That ball hits the ground with a speed of",
+      "question": "A ball thrown down at 10 m/s from a 15 m balcony (g = 10) reaches the ground with a speed of",
       "options": [
         "20 m/s",
         "10 m/s",

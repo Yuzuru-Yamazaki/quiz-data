@@ -41,8 +41,8 @@
       "options": [
         "Constant velocity",
         "Constant acceleration",
-        "Object at rest",
-        "Increasing speed"
+        "Uniform deceleration",
+        "Increasing acceleration"
       ],
       "correctAnswer": "Constant velocity"
     },
@@ -97,7 +97,7 @@
     {
       "id": 8,
       "anki": true,
-      "question": "The car covers what distance during those first 5 s?",
+      "question": "A car accelerates from rest at 2 m/s squared for 5 s. The distance covered is",
       "options": [
         "25 m",
         "10 m",
@@ -109,7 +109,7 @@
     {
       "id": 9,
       "anki": true,
-      "question": "The car then keeps 10 m/s for 4 s. The distance covered is",
+      "question": "A car travels at 10 m/s for 4 s. The distance covered is",
       "options": [
         "40 m",
         "25 m",
@@ -133,7 +133,7 @@
     {
       "id": 11,
       "anki": true,
-      "question": "The distance covered during that 2 s of braking is",
+      "question": "A car brakes from 10 m/s to rest in 2 s. The distance covered is",
       "options": [
         "10 m",
         "20 m",
@@ -145,7 +145,7 @@
     {
       "id": 12,
       "anki": true,
-      "question": "The car later returns at 15 m/s for 5 s to its start. Its total displacement over the whole trip is",
+      "question": "A car travels 75 m from its starting point and then returns to that starting point. Its total displacement is",
       "options": [
         "Zero",
         "75 m",
