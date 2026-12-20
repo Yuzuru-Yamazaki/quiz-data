@@ -249,6 +249,66 @@
         "A circle arc"
       ],
       "correctAnswer": "A straight line"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "A particle starts from rest and accelerates uniformly at 3 m/s squared for 4 s, then continues at that constant velocity for 6 s. The total distance travelled is",
+      "options": [
+        "96 m",
+        "72 m",
+        "48 m",
+        "120 m"
+      ],
+      "correctAnswer": "96 m"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "A body moving at 30 m/s is brought to rest uniformly in 6 s. The distance covered during the third second is",
+      "options": [
+        "17.5 m",
+        "20 m",
+        "15 m",
+        "22.5 m"
+      ],
+      "correctAnswer": "17.5 m"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Two cars start from the same point at the same time. Car A moves at a constant 20 m/s while car B starts from rest and accelerates at 2 m/s squared. Car B catches car A after",
+      "options": [
+        "10 s",
+        "20 s",
+        "40 s",
+        "5 s"
+      ],
+      "correctAnswer": "20 s"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "A particle's position is x(t) = 3t squared - 12t + 5. The time at which its velocity is zero is",
+      "options": [
+        "1 s",
+        "2 s",
+        "4 s",
+        "6 s"
+      ],
+      "correctAnswer": "2 s"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "A particle has velocity -4 m/s and acceleration +2 m/s squared. After 1 s its speed is",
+      "options": [
+        "2 m/s",
+        "6 m/s",
+        "-2 m/s",
+        "4 m/s"
+      ],
+      "correctAnswer": "2 m/s"
     }
   ]
 }

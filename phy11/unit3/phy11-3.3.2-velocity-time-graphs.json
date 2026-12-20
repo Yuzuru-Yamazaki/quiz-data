@@ -237,6 +237,66 @@
         "Time axis and the origin"
       ],
       "correctAnswer": "Graph line and time axis"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "A velocity-time graph rises linearly from 0 to 20 m/s in 4 s. The displacement during this interval is",
+      "options": [
+        "40 m",
+        "80 m",
+        "20 m",
+        "10 m"
+      ],
+      "correctAnswer": "40 m"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "A velocity-time graph runs from 10 m/s at t = 0 to -10 m/s at t = 4 s as a straight line. The total distance travelled is",
+      "options": [
+        "20 m",
+        "0 m",
+        "10 m",
+        "40 m"
+      ],
+      "correctAnswer": "20 m"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "A velocity-time graph stays at 8 m/s for 3 s and then drops linearly to zero in 2 s. The total displacement is",
+      "options": [
+        "32 m",
+        "24 m",
+        "28 m",
+        "16 m"
+      ],
+      "correctAnswer": "32 m"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "A velocity-time graph has slope -2 m/s squared from t = 0 to t = 5 s, starting at 15 m/s. The final velocity is",
+      "options": [
+        "5 m/s",
+        "25 m/s",
+        "-5 m/s",
+        "10 m/s"
+      ],
+      "correctAnswer": "5 m/s"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "A velocity-time graph is a horizontal line at -6 m/s for 4 s. The displacement is",
+      "options": [
+        "-24 m",
+        "24 m",
+        "-2.4 m",
+        "0 m"
+      ],
+      "correctAnswer": "-24 m"
     }
   ]
 }

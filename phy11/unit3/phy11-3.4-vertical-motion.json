@@ -309,6 +309,66 @@
         "g t"
       ],
       "correctAnswer": "half g t squared"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "A ball is thrown upward at 30 m/s (g = 10). On its way up, the time after launch when it reaches 40 m is",
+      "options": [
+        "2 s",
+        "4 s",
+        "3 s",
+        "5 s"
+      ],
+      "correctAnswer": "2 s"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "A ball is dropped from rest from a height of 45 m (g = 10). It hits the ground with a speed of",
+      "options": [
+        "30 m/s",
+        "45 m/s",
+        "20 m/s",
+        "90 m/s"
+      ],
+      "correctAnswer": "30 m/s"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "A stone is thrown upward from the top of a 20 m tower at 15 m/s (g = 10). It hits the ground after",
+      "options": [
+        "4 s",
+        "3 s",
+        "2 s",
+        "5 s"
+      ],
+      "correctAnswer": "4 s"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "A ball is thrown upward at 25 m/s (g = 10). The total time it spends above a height of 20 m is",
+      "options": [
+        "3 s",
+        "5 s",
+        "1 s",
+        "4 s"
+      ],
+      "correctAnswer": "3 s"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Two balls are released from the same height at the same time: one dropped from rest, the other thrown horizontally at 20 m/s. Ignoring air resistance, they hit the ground",
+      "options": [
+        "At the same time",
+        "The dropped ball first",
+        "The thrown ball first",
+        "Depends on their masses"
+      ],
+      "correctAnswer": "At the same time"
     }
   ]
 }
