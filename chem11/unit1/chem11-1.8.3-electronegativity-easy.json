@@ -1,0 +1,377 @@
+{
+    "title":  "1.8.3 Electronegativity (Easy)",
+    "description":  "Basic facts about electronegativity, the Pauling scale, and periodic trends.",
+    "folder":  "School/Grade 11/Chemistry/Unit 1",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "easy",
+    "tags":  [
+                 "chemistry",
+                 "grade11",
+                 "unit1",
+                 "electronegativity",
+                 "easy"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "What does electronegativity measure in a chemical bond?",
+                          "options":  [
+                                          "Attraction for a bonded electron pair",
+                                          "Total electrons in the outermost shell",
+                                          "Energy to remove an electron from atom",
+                                          "Mass contained in the atomic nucleus"
+                                      ],
+                          "correctAnswer":  "Attraction for a bonded electron pair"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "Who assigned the electronegativity value of 4.0 to fluorine in 1922?",
+                          "options":  [
+                                          "Linus Pauling",
+                                          "Dmitri Mendeleev",
+                                          "John Dalton",
+                                          "Niels Bohr"
+                                      ],
+                          "correctAnswer":  "Linus Pauling"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "On the Pauling scale, what electronegativity value was assigned to fluorine?",
+                          "options":  [
+                                          "4.0",
+                                          "3.0",
+                                          "2.0",
+                                          "1.0"
+                                      ],
+                          "correctAnswer":  "4.0"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "How does electronegativity generally change across a period from left to right?",
+                          "options":  [
+                                          "It generally increases",
+                                          "It generally decreases",
+                                          "It stays exactly the same",
+                                          "It changes in no pattern"
+                                      ],
+                          "correctAnswer":  "It generally increases"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "How does electronegativity generally change down a group in the periodic table?",
+                          "options":  [
+                                          "It generally decreases",
+                                          "It generally increases",
+                                          "It remains constant always",
+                                          "It doubles with each step"
+                                      ],
+                          "correctAnswer":  "It generally decreases"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Across Period 2 from lithium to fluorine, the electronegativity trend is:",
+                          "options":  [
+                                          "an increase from Li to F",
+                                          "a decrease from Li to F",
+                                          "no overall change from Li to F",
+                                          "a random pattern from Li to F"
+                                      ],
+                          "correctAnswer":  "an increase from Li to F"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Down Group 17 from fluorine to astatine, electronegativity values generally:",
+                          "options":  [
+                                          "decrease from top to bottom",
+                                          "increase from top to bottom",
+                                          "remain equal for all atoms",
+                                          "alternate up and down steps"
+                                      ],
+                          "correctAnswer":  "decrease from top to bottom"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "Which element has the highest electronegativity value in the tables provided (F = 4.0)?",
+                          "options":  [
+                                          "Fluorine",
+                                          "Chlorine",
+                                          "Oxygen",
+                                          "Nitrogen"
+                                      ],
+                          "correctAnswer":  "Fluorine"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Among Group 1 values shown (Li 1.0, Na 0.9, K 0.8, Rb 0.8, Cs 0.7), which element has the lowest electronegativity?",
+                          "options":  [
+                                          "Cesium",
+                                          "Lithium",
+                                          "Sodium",
+                                          "Rubidium"
+                                      ],
+                          "correctAnswer":  "Cesium"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "In Period 2 (Li 1.0, Be 1.5, B 2.0, C 2.5, N 3.0, O 3.5, F 4.0), which element has the highest electronegativity?",
+                          "options":  [
+                                          "Fluorine (4.0)",
+                                          "Oxygen (3.5)",
+                                          "Nitrogen (3.0)",
+                                          "Lithium (1.0)"
+                                      ],
+                          "correctAnswer":  "Fluorine (4.0)"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "In Period 3 (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0), which element has the lowest electronegativity?",
+                          "options":  [
+                                          "Sodium (0.9)",
+                                          "Chlorine (3.0)",
+                                          "Magnesium (1.2)",
+                                          "Aluminum (1.5)"
+                                      ],
+                          "correctAnswer":  "Sodium (0.9)"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "Comparing lithium (1.0) and fluorine (4.0), which attracts bonded electrons more strongly?",
+                          "options":  [
+                                          "Fluorine (4.0)",
+                                          "Lithium (1.0)",
+                                          "Both attract equally",
+                                          "Neither attracts electrons"
+                                      ],
+                          "correctAnswer":  "Fluorine (4.0)"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "Comparing sodium (electronegativity 0.9) and chlorine (electronegativity 3.0), which has the lower electronegativity?",
+                          "options":  [
+                                          "Sodium",
+                                          "Chlorine",
+                                          "Both are the same",
+                                          "Both are higher than 3.0"
+                                      ],
+                          "correctAnswer":  "Sodium"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "As you move down Group 1 from lithium (1.0) to cesium (0.7), electronegativity values:",
+                          "options":  [
+                                          "decrease overall",
+                                          "increase overall",
+                                          "stay at 1.0 always",
+                                          "rise then fall sharply"
+                                      ],
+                          "correctAnswer":  "decrease overall"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "As you move across Period 3 from sodium (0.9) to chlorine (3.0), electronegativity values:",
+                          "options":  [
+                                          "increase overall",
+                                          "decrease overall",
+                                          "stay at 0.9 always",
+                                          "drop then rise once"
+                                      ],
+                          "correctAnswer":  "increase overall"
+                      },
+                      {
+                          "id":  16,
+                          "anki":  true,
+                          "question":  "The Pauling scale is used to express which property of elements?",
+                          "options":  [
+                                          "Electronegativity values",
+                                          "Atomic mass numbers",
+                                          "Melting point temperatures",
+                                          "Neutron counts in nuclei"
+                                      ],
+                          "correctAnswer":  "Electronegativity values"
+                      },
+                      {
+                          "id":  17,
+                          "anki":  true,
+                          "question":  "Which element was assigned an electronegativity value of 4.0 on the Pauling scale?",
+                          "options":  [
+                                          "Fluorine",
+                                          "Oxygen",
+                                          "Chlorine",
+                                          "Nitrogen"
+                                      ],
+                          "correctAnswer":  "Fluorine"
+                      },
+                      {
+                          "id":  18,
+                          "anki":  true,
+                          "question":  "In Group 17 (F 4.0, Cl 3.0, Br 2.8, I 2.5, At 2.2), which element has the lowest electronegativity?",
+                          "options":  [
+                                          "Astatine (2.2)",
+                                          "Fluorine (4.0)",
+                                          "Chlorine (3.0)",
+                                          "Bromine (2.8)"
+                                      ],
+                          "correctAnswer":  "Astatine (2.2)"
+                      },
+                      {
+                          "id":  19,
+                          "anki":  true,
+                          "question":  "In Group 1 (Li 1.0, Na 0.9, K 0.8, Rb 0.8, Cs 0.7), which element has the highest electronegativity?",
+                          "options":  [
+                                          "Lithium (1.0)",
+                                          "Cesium (0.7)",
+                                          "Potassium (0.8)",
+                                          "Sodium (0.9)"
+                                      ],
+                          "correctAnswer":  "Lithium (1.0)"
+                      },
+                      {
+                          "id":  20,
+                          "anki":  true,
+                          "question":  "Between beryllium (1.5) and oxygen (3.5) in Period 2, which has the greater attraction for bonded electrons?",
+                          "options":  [
+                                          "Oxygen (3.5)",
+                                          "Beryllium (1.5)",
+                                          "Both have equal attraction",
+                                          "Neither attracts electrons"
+                                      ],
+                          "correctAnswer":  "Oxygen (3.5)"
+                      },
+                      {
+                          "id":  21,
+                          "anki":  true,
+                          "question":  "Between potassium (0.8) and lithium (1.0) in Group 1, which has the lower electronegativity?",
+                          "options":  [
+                                          "Potassium (0.8)",
+                                          "Lithium (1.0)",
+                                          "Both are equal at 1.0",
+                                          "Both are equal at 0.8"
+                                      ],
+                          "correctAnswer":  "Potassium (0.8)"
+                      },
+                      {
+                          "id":  22,
+                          "anki":  true,
+                          "question":  "Which Period 3 element has an electronegativity value of 3.0?",
+                          "options":  [
+                                          "Chlorine",
+                                          "Sulfur",
+                                          "Phosphorus",
+                                          "Silicon"
+                                      ],
+                          "correctAnswer":  "Chlorine"
+                      },
+                      {
+                          "id":  23,
+                          "anki":  true,
+                          "question":  "Which Period 2 element has an electronegativity value of 2.5?",
+                          "options":  [
+                                          "Carbon",
+                                          "Boron",
+                                          "Nitrogen",
+                                          "Beryllium"
+                                      ],
+                          "correctAnswer":  "Carbon"
+                      },
+                      {
+                          "id":  24,
+                          "anki":  true,
+                          "question":  "Which statement best describes the electronegativity trend across a period?",
+                          "options":  [
+                                          "It increases from left to right",
+                                          "It decreases from left to right",
+                                          "It stays constant across a period",
+                                          "It increases then drops to zero"
+                                      ],
+                          "correctAnswer":  "It increases from left to right"
+                      },
+                      {
+                          "id":  25,
+                          "anki":  true,
+                          "question":  "Which statement best describes the electronegativity trend down a group?",
+                          "options":  [
+                                          "It decreases from top to bottom",
+                                          "It increases from top to bottom",
+                                          "It remains unchanged down a group",
+                                          "It rises sharply at each step"
+                                      ],
+                          "correctAnswer":  "It decreases from top to bottom"
+                      },
+                      {
+                          "id":  26,
+                          "anki":  true,
+                          "question":  "Between sodium (0.9) and magnesium (1.2) in Period 3, which element has the higher electronegativity?",
+                          "options":  [
+                                          "Magnesium (1.2)",
+                                          "Sodium (0.9)",
+                                          "Both are equal at 0.9",
+                                          "Both are equal at 1.2"
+                                      ],
+                          "correctAnswer":  "Magnesium (1.2)"
+                      },
+                      {
+                          "id":  27,
+                          "anki":  true,
+                          "question":  "Between bromine (2.8) and iodine (2.5) in Group 17, which element has the higher electronegativity?",
+                          "options":  [
+                                          "Bromine (2.8)",
+                                          "Iodine (2.5)",
+                                          "Both are equal at 2.5",
+                                          "Both are equal at 2.8"
+                                      ],
+                          "correctAnswer":  "Bromine (2.8)"
+                      },
+                      {
+                          "id":  28,
+                          "anki":  true,
+                          "question":  "Fluorine has an electronegativity of 4.0 on the Pauling scale. What does this indicate?",
+                          "options":  [
+                                          "Top attraction for bonded electrons",
+                                          "Lowest attraction for bonded electrons",
+                                          "No attraction for bonded electron pairs",
+                                          "Same attraction as cesium in Group 1"
+                                      ],
+                          "correctAnswer":  "Top attraction for bonded electrons"
+                      },
+                      {
+                          "id":  29,
+                          "anki":  true,
+                          "question":  "Cesium has an electronegativity of 0.7 in Group 1. This means cesium is the:",
+                          "options":  [
+                                          "lowest electronegativity element shown in Group 1",
+                                          "highest electronegativity element shown in Group 1",
+                                          "element with the same value as fluorine",
+                                          "only Group 1 element with a value above 1.0"
+                                      ],
+                          "correctAnswer":  "lowest electronegativity element shown in Group 1"
+                      },
+                      {
+                          "id":  30,
+                          "anki":  true,
+                          "question":  "Electronegativity refers to an atom\u0027s attraction for electrons in which situation?",
+                          "options":  [
+                                          "When electrons are in a bonded pair",
+                                          "When electrons are removed from the nucleus",
+                                          "When neutrons are added to the nucleus",
+                                          "When the atom is split into smaller parts"
+                                      ],
+                          "correctAnswer":  "When electrons are in a bonded pair"
+                      }
+                  ]
+}

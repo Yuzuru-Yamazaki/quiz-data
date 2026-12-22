@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Electron Affinity (Easy)",
+  "description": "Definition of electron affinity, first and second electron affinities, sign conventions, units, and anion formation",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "electron-affinity",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Electron affinity is the energy change that takes place when:",
+      "options": [
+        "an electron is added to a neutral gaseous atom",
+        "an electron is removed from a neutral gaseous atom",
+        "a neutral atom gains a proton in its nucleus",
+        "two neutral atoms share a pair of electrons"
+      ],
+      "correctAnswer": "an electron is added to a neutral gaseous atom"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "In the equation Atom(g) + e- -> Ion-(g), the energy change shown is the:",
+      "options": [
+        "first electron affinity of the atom",
+        "first ionization energy of the atom",
+        "electronegativity of the free atom",
+        "bond energy of the new molecule"
+      ],
+      "correctAnswer": "first electron affinity of the atom"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "For most atoms, the first electron affinity (EA1) is:",
+      "options": [
+        "negative, so energy is released",
+        "positive, so energy is absorbed",
+        "negative, so energy is absorbed",
+        "zero, with no energy change"
+      ],
+      "correctAnswer": "negative, so energy is released"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A negative electron affinity value tells us that when the anion forms:",
+      "options": [
+        "energy is released to the surroundings",
+        "energy is absorbed from the surroundings",
+        "the atom loses a proton from its nucleus",
+        "the atom becomes a positive ion"
+      ],
+      "correctAnswer": "energy is released to the surroundings"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A positive electron affinity value indicates that forming the anion:",
+      "options": [
+        "requires energy to be absorbed",
+        "releases energy to the surroundings",
+        "happens without any energy change",
+        "changes the atom into a cation"
+      ],
+      "correctAnswer": "requires energy to be absorbed"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "The second electron affinity (EA2) of an atom is always:",
+      "options": [
+        "positive, because energy is absorbed",
+        "negative, because energy is released",
+        "zero, because no electron is added",
+        "equal to its first electron affinity"
+      ],
+      "correctAnswer": "positive, because energy is absorbed"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Energy must be absorbed in EA2 because the added electron:",
+      "options": [
+        "is repelled by the negative ion",
+        "is repelled by the positive nucleus",
+        "enters a lower energy sublevel",
+        "pairs with an electron of opposite spin"
+      ],
+      "correctAnswer": "is repelled by the negative ion"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Electron affinity values are usually reported in which units?",
+      "options": [
+        "kilojoules per mole (kJ/mol)",
+        "kilojoules per gram (kJ/g)",
+        "joules per individual atom (J/atom)",
+        "kilograms per mole (kg/mol)"
+      ],
+      "correctAnswer": "kilojoules per mole (kJ/mol)"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A neutral gaseous atom gains one electron. The particle formed is a:",
+      "options": [
+        "negative ion with a -1 charge",
+        "positive ion with a +1 charge",
+        "neutral atom with no charge",
+        "stable molecule with a covalent bond"
+      ],
+      "correctAnswer": "negative ion with a -1 charge"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Energy is evolved when an electron joins a neutral atom. The EA value is:",
+      "options": [
+        "negative",
+        "positive",
+        "zero",
+        "undefined"
+      ],
+      "correctAnswer": "negative"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "For an oxygen atom, the first electron affinity EA1 equals:",
+      "options": [
+        "-141 kJ/mol",
+        "+141 kJ/mol",
+        "-744 kJ/mol",
+        "+744 kJ/mol"
+      ],
+      "correctAnswer": "-141 kJ/mol"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "For an oxygen atom, the second electron affinity EA2 equals:",
+      "options": [
+        "+744 kJ/mol",
+        "-744 kJ/mol",
+        "+141 kJ/mol",
+        "-141 kJ/mol"
+      ],
+      "correctAnswer": "+744 kJ/mol"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "In the process O-(g) + e- -> O2-(g), the energy change is:",
+      "options": [
+        "+744 kJ/mol and endothermic",
+        "-744 kJ/mol and exothermic",
+        "+141 kJ/mol and endothermic",
+        "-141 kJ/mol and exothermic"
+      ],
+      "correctAnswer": "+744 kJ/mol and endothermic"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which electron affinity step for oxygen releases energy?",
+      "options": [
+        "O(g) + e- -> O-(g), with EA1 = -141 kJ/mol",
+        "O-(g) + e- -> O2-(g), with EA2 = +744 kJ/mol",
+        "O2-(g) -> O-(g) + e-, needing 744 kJ/mol",
+        "O(g) -> O+(g) + e-, needing 141 kJ/mol"
+      ],
+      "correctAnswer": "O(g) + e- -> O-(g), with EA1 = -141 kJ/mol"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "The step that always requires energy input is the:",
+      "options": [
+        "second electron affinity, EA2",
+        "first electron affinity, EA1",
+        "formation of a neutral atom",
+        "release of an electron from O-"
+      ],
+      "correctAnswer": "second electron affinity, EA2"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Adding an electron to a neutral atom is usually exothermic because:",
+      "options": [
+        "the nucleus attracts the incoming electron",
+        "the positive nucleus repels the incoming electron",
+        "existing electrons attract the newcomer",
+        "the atom releases a proton immediately"
+      ],
+      "correctAnswer": "the nucleus attracts the incoming electron"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Electron affinity is defined for atoms in the:",
+      "options": [
+        "gaseous state",
+        "liquid state",
+        "solid state",
+        "aqueous solution state"
+      ],
+      "correctAnswer": "gaseous state"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "After gaining one electron, a neutral atom has an overall charge of:",
+      "options": [
+        "-1",
+        "+1",
+        "0",
+        "-2"
+      ],
+      "correctAnswer": "-1"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "The ion O2- is formed from a neutral oxygen atom by adding:",
+      "options": [
+        "two electrons in two steps",
+        "one electron in a single step",
+        "two protons to the nucleus",
+        "one proton and one electron"
+      ],
+      "correctAnswer": "two electrons in two steps"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "The unit kJ/mol in an electron affinity value means:",
+      "options": [
+        "kilojoules of energy per mole of atoms",
+        "kilojoules of energy per mole of grams",
+        "joules of energy per mole of atoms",
+        "kilojoules per atom at room temperature"
+      ],
+      "correctAnswer": "kilojoules of energy per mole of atoms"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "The first electron affinity of a halogen atom is generally:",
+      "options": [
+        "negative and exothermic",
+        "positive and endothermic",
+        "zero and thermoneutral",
+        "large and positive"
+      ],
+      "correctAnswer": "negative and exothermic"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "A positive EA value means that energy must be:",
+      "options": [
+        "absorbed to form the anion",
+        "released when the anion forms",
+        "stored inside the nucleus",
+        "shared between two atoms"
+      ],
+      "correctAnswer": "absorbed to form the anion"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "For the oxygen atom, EA1 is -141 kJ/mol. This negative sign shows:",
+      "options": [
+        "energy leaves the atom as O- forms",
+        "energy enters the atom as O- forms",
+        "the atom loses an electron easily",
+        "the process absorbs 141 kJ/mol"
+      ],
+      "correctAnswer": "energy leaves the atom as O- forms"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Which quantity measures the energy change when a gaseous atom gains an electron?",
+      "options": [
+        "electron affinity",
+        "ionization energy",
+        "electronegativity",
+        "electronegativity scale value"
+      ],
+      "correctAnswer": "electron affinity"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "The first electron affinity of an atom refers to adding an electron to:",
+      "options": [
+        "the neutral gaseous atom",
+        "the singly charged anion",
+        "the doubly charged anion",
+        "the positively charged cation"
+      ],
+      "correctAnswer": "the neutral gaseous atom"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "When an electron is added to O-(g), the resulting ion is:",
+      "options": [
+        "O2-(g), requiring energy",
+        "O2+(g), releasing energy",
+        "O(g), releasing energy",
+        "O-(g) with two extra protons"
+      ],
+      "correctAnswer": "O2-(g), requiring energy"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "An exothermic electron affinity value is one that is:",
+      "options": [
+        "negative in sign",
+        "positive in sign",
+        "exactly zero",
+        "greater than +100"
+      ],
+      "correctAnswer": "negative in sign"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "The formation of an anion from a gaseous atom releases energy when EA is:",
+      "options": [
+        "negative",
+        "positive",
+        "large and positive",
+        "undefined"
+      ],
+      "correctAnswer": "negative"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Repulsion between the incoming electron and electrons already present tends to:",
+      "options": [
+        "offset the nuclear attraction",
+        "increase the nuclear attraction",
+        "remove electrons from the atom",
+        "form a covalent bond instead"
+      ],
+      "correctAnswer": "offset the nuclear attraction"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "For an atom whose EA1 is negative, the anion is energetically:",
+      "options": [
+        "favoured relative to atom plus electron",
+        "disfavoured relative to atom plus electron",
+        "identical in energy to the atom",
+        "higher in energy than the cation"
+      ],
+      "correctAnswer": "favoured relative to atom plus electron"
+    }
+  ]
+}

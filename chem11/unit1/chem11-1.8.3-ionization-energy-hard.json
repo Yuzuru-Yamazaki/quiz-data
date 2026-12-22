@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Ionization Energy (Hard)",
+  "description": "Trend exceptions with orbital causes, identifying elements from successive ionization energies, ranking pairs from Exercise 1.13, and multi-step exam problems",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "ionization-energy",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Boron has a lower first ionization energy than beryllium because boron's highest-energy electron occupies:",
+      "options": [
+        "a 2p orbital",
+        "a 2s orbital",
+        "the 1s orbital",
+        "the 3s orbital"
+      ],
+      "correctAnswer": "a 2p orbital"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Boron's 2p electron is easier to remove than beryllium's 2s electron mainly because:",
+      "options": [
+        "2p is higher in energy",
+        "2p is lower in energy",
+        "2s is closer to the nucleus",
+        "2p penetrates the core better"
+      ],
+      "correctAnswer": "2p is higher in energy"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Aluminum (3s2 3p1) has a lower first ionization energy than magnesium (3s2) because the electron removed is a:",
+      "options": [
+        "3p electron",
+        "3s electron",
+        "2p electron",
+        "3d electron"
+      ],
+      "correctAnswer": "3p electron"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The IE1 drop from Group IIA to Group IIIA (Be to B, Mg to Al) happens because:",
+      "options": [
+        "np electrons are easier to remove than ns",
+        "ns electrons are easier to remove than np",
+        "np electrons sit closer to the nucleus",
+        "ns electrons penetrate less than np"
+      ],
+      "correctAnswer": "np electrons are easier to remove than ns"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Nitrogen (2p3) has a higher first ionization energy than oxygen (2p4) because nitrogen's 2p orbitals are:",
+      "options": [
+        "singly occupied",
+        "doubly occupied",
+        "completely empty",
+        "fully paired"
+      ],
+      "correctAnswer": "singly occupied"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Oxygen's first ionization energy is lower than nitrogen's because removing one electron relieves:",
+      "options": [
+        "repulsion in a paired orbital",
+        "repulsion in an empty orbital",
+        "attraction in a paired orbital",
+        "shielding by inner shells"
+      ],
+      "correctAnswer": "repulsion in a paired orbital"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Phosphorus (3p3) has a higher first ionization energy than sulfur (3p4), just as:",
+      "options": [
+        "N is higher than O",
+        "Be is higher than B",
+        "Mg is higher than Al",
+        "Na is higher than K"
+      ],
+      "correctAnswer": "N is higher than O"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "The lower IE1 of Group VIA elements versus Group VA arises from repulsion in:",
+      "options": [
+        "a doubly occupied p orbital",
+        "a singly occupied p orbital",
+        "an empty p orbital",
+        "the inner s orbital"
+      ],
+      "correctAnswer": "a doubly occupied p orbital"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A period-3 element has successive ionization energies (kJ/mol) 1012, 1903, 2910, 4956, 6278, and 22330. The element is:",
+      "options": [
+        "Sulfur",
+        "Silicon",
+        "Phosphorus",
+        "Chlorine"
+      ],
+      "correctAnswer": "Sulfur"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "For successive ionization energies (kJ/mol) 1012, 1903, 2910, 4956, 6278, 22330, the largest jump is between:",
+      "options": [
+        "IE5 and IE6",
+        "IE1 and IE2",
+        "IE3 and IE4",
+        "IE4 and IE5"
+      ],
+      "correctAnswer": "IE5 and IE6"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "For IE values 1012, 1903, 2910, 4956, 6278, 22330 kJ/mol, the big jump after the fifth electron shows the sixth comes from:",
+      "options": [
+        "the inner core",
+        "the valence shell",
+        "a p orbital",
+        "a free state"
+      ],
+      "correctAnswer": "the inner core"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Potassium IE1 = 419 and IE2 = 3052 kJ/mol; calcium IE1 = 590 and IE2 = 1145 kJ/mol. Potassium's larger jump shows its second electron is removed from:",
+      "options": [
+        "a core shell",
+        "the valence shell",
+        "a shared orbital",
+        "a free orbital"
+      ],
+      "correctAnswer": "a core shell"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "With K (IE1 419, IE2 3052) and Ca (IE1 590, IE2 1145) kJ/mol, which atom forms a stable +1 ion more readily?",
+      "options": [
+        "Potassium",
+        "Calcium",
+        "Both equally",
+        "Neither atom"
+      ],
+      "correctAnswer": "Potassium"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Calcium's IE2 (1145) is far smaller than potassium's IE2 (3052) because calcium's second electron is a:",
+      "options": [
+        "valence electron",
+        "inner core electron",
+        "1s electron",
+        "neutron"
+      ],
+      "correctAnswer": "valence electron"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Boron's ionization energies (kJ/mol) are 801, 2427, 3660, 25025, 32822. The largest jump occurs between:",
+      "options": [
+        "IE3 and IE4",
+        "IE1 and IE2",
+        "IE2 and IE3",
+        "IE4 and IE5"
+      ],
+      "correctAnswer": "IE3 and IE4"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Boron's ionization energies (kJ/mol) are 801, 2427, 3660, 25025, 32822. The jump after the third shows boron has:",
+      "options": [
+        "three valence electrons",
+        "two outer-shell electrons",
+        "four valence electrons",
+        "five valence electrons"
+      ],
+      "correctAnswer": "three valence electrons"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Which species requires the most energy to remove one electron: Mg2+, Na+, Ne, or F-?",
+      "options": [
+        "Mg2+",
+        "Na+ ion",
+        "Ne atom",
+        "F- ion"
+      ],
+      "correctAnswer": "Mg2+"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Which period-2 element has the lowest first ionization energy?",
+      "options": [
+        "Lithium",
+        "Neon",
+        "Fluorine",
+        "Carbon"
+      ],
+      "correctAnswer": "Lithium"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Which element has the highest first ionization energy overall?",
+      "options": [
+        "Helium",
+        "Neon",
+        "Fluorine",
+        "Hydrogen"
+      ],
+      "correctAnswer": "Helium"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Which element has the higher first ionization energy: As or Bi?",
+      "options": [
+        "As",
+        "Bi",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "As"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Which element has the higher first ionization energy: As or Br?",
+      "options": [
+        "Br",
+        "As",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Br"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Which element has the higher first ionization energy: Al or In?",
+      "options": [
+        "Al",
+        "In",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Al"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Which element has the higher first ionization energy: K or Ge?",
+      "options": [
+        "Ge",
+        "K",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Ge"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Which element has the higher first ionization energy: Ga or Ge?",
+      "options": [
+        "Ge",
+        "Ga",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Ge"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Which element has the higher first ionization energy: Br or Sb?",
+      "options": [
+        "Br",
+        "Sb",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Br"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Which element has the higher first ionization energy: K or Cr?",
+      "options": [
+        "Cr",
+        "K",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Cr"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Which element has the higher first ionization energy: Mg or Sr?",
+      "options": [
+        "Mg",
+        "Sr",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Mg"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Which element has the higher first ionization energy: O or Ne?",
+      "options": [
+        "Ne",
+        "O",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Ne"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Using K (IE1 419, IE2 3052) and Ca (IE1 590, IE2 1145) kJ/mol, which describes the IE2/IE1 jump?",
+      "options": [
+        "K about sevenfold, Ca about twofold",
+        "K about twofold, Ca about sevenfold",
+        "K and Ca both about twofold",
+        "K and Ca both about sevenfold"
+      ],
+      "correctAnswer": "K about sevenfold, Ca about twofold"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "For IE values (kJ/mol) 1012, 1903, 2910, 4956, 6278, 22330, how many valence electrons does the element have and in which group?",
+      "options": [
+        "six valence electrons, Group VIA",
+        "five valence electrons, Group VA",
+        "six valence electrons, Group VA",
+        "five valence electrons, Group VIIA"
+      ],
+      "correctAnswer": "six valence electrons, Group VIA"
+    }
+  ]
+}

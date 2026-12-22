@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Atomic Radius (Medium)",
+  "description": "Reasoning about atomic radius trends using n, effective nuclear charge, shielding, and data.",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "atomic-radius",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Which two opposing influences cause atomic size to vary within groups and periods of main-group elements?",
+      "options": [
+        "Changes in n and changes in Zeff",
+        "Changes in mass and changes in density",
+        "Changes in color and changes in state",
+        "Changes in melting point and hardness"
+      ],
+      "correctAnswer": "Changes in n and changes in Zeff"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "What does the effective nuclear charge (Zeff) represent?",
+      "options": [
+        "Net nuclear pull on an electron",
+        "Total neutrons inside the nucleus",
+        "Energy needed to remove a nucleus",
+        "Number of shells around the atom"
+      ],
+      "correctAnswer": "Net nuclear pull on an electron"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "What does the symbol n represent in the discussion of atomic size trends?",
+      "options": [
+        "The principal quantum number",
+        "The total neutron count value",
+        "The nuclear mass number value",
+        "The atomic radius in picometers"
+      ],
+      "correctAnswer": "The principal quantum number"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Down a main group, which factor mainly dominates the change in atomic size?",
+      "options": [
+        "Increase in principal quantum number n",
+        "Decrease in electron mass per atom",
+        "Decrease in total atomic number value",
+        "Increase in proton radius size overall"
+      ],
+      "correctAnswer": "Increase in principal quantum number n"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Across a period for main-group elements, which factor mainly dominates the change in atomic size?",
+      "options": [
+        "Increasing effective nuclear charge Zeff",
+        "Increasing principal quantum number n up",
+        "Decreasing total number of protons here",
+        "Increasing number of inner shells total"
+      ],
+      "correctAnswer": "Increasing effective nuclear charge Zeff"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Why does atomic radius decrease across a period for main-group elements?",
+      "options": [
+        "Higher Zeff pulls electrons closer in",
+        "Lower Zeff pushes electrons far outward",
+        "More inner shells are added every step",
+        "The nucleus becomes smaller every step"
+      ],
+      "correctAnswer": "Higher Zeff pulls electrons closer in"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Why does atomic radius increase down a main group?",
+      "options": [
+        "Outer electrons occupy higher-n shells",
+        "Outer electrons lose all their charges",
+        "The nucleus loses protons going downward",
+        "Effective nuclear charge becomes zeroed"
+      ],
+      "correctAnswer": "Outer electrons occupy higher-n shells"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "How do inner electrons affect the nuclear charge felt by outer electrons?",
+      "options": [
+        "They shield some nuclear charge",
+        "They double the nuclear pull felt",
+        "They remove all nuclear charge",
+        "They do not affect nuclear pull"
+      ],
+      "correctAnswer": "They shield some nuclear charge"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The net effect on atomic size depends on shielding of increasing nuclear charge by:",
+      "options": [
+        "the inner electrons",
+        "the outermost protons",
+        "the neighboring nuclei only",
+        "the atomic mass number"
+      ],
+      "correctAnswer": "the inner electrons"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "As you move from Na (Z=11) to Mg (Z=12) across period 3, what happens to atomic radius?",
+      "options": [
+        "It decreases from 186 pm to 160 pm",
+        "It increases from 160 pm to 186 pm",
+        "It stays constant at 173 pm",
+        "It increases from 186 pm to 200 pm"
+      ],
+      "correctAnswer": "It decreases from 186 pm to 160 pm"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which explanation best fits why Mg (160 pm) is smaller than Na (186 pm)?",
+      "options": [
+        "Mg has greater Zeff pulling electrons in",
+        "Mg has a higher principal quantum number",
+        "Mg has more inner electron shells inside",
+        "Mg has weaker attraction for its electrons"
+      ],
+      "correctAnswer": "Mg has greater Zeff pulling electrons in"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Rank Ca, Mg, and Sr in order of decreasing atomic size (largest to smallest).",
+      "options": [
+        "Sr > Ca > Mg",
+        "Mg > Ca > Sr",
+        "Ca > Sr > Mg",
+        "Sr > Mg > Ca"
+      ],
+      "correctAnswer": "Sr > Ca > Mg"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Rank K, Ga, and Ca in order of decreasing atomic size (largest to smallest).",
+      "options": [
+        "K > Ca > Ga",
+        "Ga > Ca > K",
+        "Ca > K > Ga",
+        "K > Ga > Ca"
+      ],
+      "correctAnswer": "K > Ca > Ga"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Rank Br, Rb, and Kr in order of decreasing atomic size (largest to smallest).",
+      "options": [
+        "Rb > Br > Kr",
+        "Kr > Br > Rb",
+        "Br > Rb > Kr",
+        "Rb > Kr > Br"
+      ],
+      "correctAnswer": "Rb > Br > Kr"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Rank Sr, Ca, and Rb in order of decreasing atomic size (largest to smallest).",
+      "options": [
+        "Rb > Sr > Ca",
+        "Ca > Sr > Rb",
+        "Sr > Rb > Ca",
+        "Rb > Ca > Sr"
+      ],
+      "correctAnswer": "Rb > Sr > Ca"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Which element has the larger atomic radius: K or Ga, and why?",
+      "options": [
+        "K, since it is farther left with lower Zeff",
+        "Ga, because it has many more protons overall",
+        "Ga, because it lies lower in the same group",
+        "K, because it has a smaller value of shell n"
+      ],
+      "correctAnswer": "K, since it is farther left with lower Zeff"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Which is larger: Rb or Kr, both in period 4/5 region? Choose the best reason.",
+      "options": [
+        "Rb, since it is left in period and lower down",
+        "Kr, because noble gases are the largest atoms",
+        "Kr, because it has a much larger atomic number",
+        "Rb, because it has fewer electron shells total"
+      ],
+      "correctAnswer": "Rb, since it is left in period and lower down"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Within a group, added inner shells increase shielding. What is the result for atomic radius?",
+      "options": [
+        "Atomic radius increases down the group",
+        "Atomic radius decreases down the group",
+        "Atomic radius stays exactly the same",
+        "Atomic radius becomes impossible to compare"
+      ],
+      "correctAnswer": "Atomic radius increases down the group"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Why do the main-group trends not hold as well for transition elements?",
+      "options": [
+        "Electrons enter an inner electron shell",
+        "Electrons stop entering any atom shells",
+        "Protons enter the outer electron cloud",
+        "Neutrons determine the atomic radius"
+      ],
+      "correctAnswer": "Electrons enter an inner electron shell"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "For transition elements, added electrons enter which type of shell compared with main-group elements?",
+      "options": [
+        "An inner shell, not the valence shell",
+        "The outermost valence shell only here",
+        "A shell outside the valence shell area",
+        "No shell, they remain free electrons"
+      ],
+      "correctAnswer": "An inner shell, not the valence shell"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Across the first two or three transition elements, what happens to atomic size as nuclear charge increases?",
+      "options": [
+        "Size shrinks in the first two or three",
+        "Size grows rapidly through the first three",
+        "Size stays exactly constant from the start",
+        "Size alternates up and down very randomly"
+      ],
+      "correctAnswer": "Size shrinks in the first two or three"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "After the first two or three transition elements in a period, atomic size remains relatively constant because:",
+      "options": [
+        "Inner d electrons shield rising Zeff",
+        "The number of protons stops increasing",
+        "The valence shell becomes fully empty",
+        "Outer electrons stop repelling others"
+      ],
+      "correctAnswer": "Inner d electrons shield rising Zeff"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Vanadium (V, Z=23) and zinc (Zn, Z=30) are both Period 4 transition metals. How do their atomic radii compare?",
+      "options": [
+        "They have the same atomic radius",
+        "Zinc is much larger than vanadium",
+        "Vanadium is much larger than zinc",
+        "Their radii cannot be compared at all"
+      ],
+      "correctAnswer": "They have the same atomic radius"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Which comparison is correct for Mg and Ca (same group, Mg above Ca)?",
+      "options": [
+        "Ca is larger because it has higher n",
+        "Mg is larger because it has higher n",
+        "Ca is smaller because it has more protons",
+        "They are equal because both are in Group 2"
+      ],
+      "correctAnswer": "Ca is larger because it has higher n"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Which comparison is correct for Ca and Ga (same period region, Ca left of Ga)?",
+      "options": [
+        "Ca is larger because Zeff is lower on left",
+        "Ga is larger because Zeff is lower on left",
+        "Ga is larger because it has fewer protons",
+        "They are equal because both are metals"
+      ],
+      "correctAnswer": "Ca is larger because Zeff is lower on left"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "An atom has a larger n for its outer electrons than another atom in the same group. What does this imply about its size?",
+      "options": [
+        "It is larger because electrons are farther out",
+        "It is smaller because electrons are farther out",
+        "It is the same size regardless of n",
+        "It is smaller because shielding disappears"
+      ],
+      "correctAnswer": "It is larger because electrons are farther out"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Two main-group elements are in the same period. Element X is to the right of element Y. Which is generally smaller?",
+      "options": [
+        "Element X, due to higher effective nuclear charge",
+        "Element Y, due to higher effective nuclear charge",
+        "Element Y, due to a higher principal quantum number",
+        "Element X, due to more inner electron shells"
+      ],
+      "correctAnswer": "Element X, due to higher effective nuclear charge"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Which statement correctly distinguishes the period and group trends for main-group atomic radius?",
+      "options": [
+        "Decreases across a period, increases down a group",
+        "Increases across a period, decreases down a group",
+        "Decreases in both directions across the table",
+        "Increases in both directions across the table"
+      ],
+      "correctAnswer": "Decreases across a period, increases down a group"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "If shielding by inner electrons increases down a group, what happens to the pull felt by outer electrons?",
+      "options": [
+        "Outer electrons feel less pull from the nucleus",
+        "Outer electrons feel more pull from the nucleus",
+        "Outer electrons feel the full nuclear charge",
+        "Outer electrons feel no shielding at all"
+      ],
+      "correctAnswer": "Outer electrons feel less pull from the nucleus"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Which factor explains why atoms do not keep getting larger across a period despite more electrons being added?",
+      "options": [
+        "Rising Zeff pulls electrons closer to nucleus",
+        "Falling Zeff pulls electrons closer to nucleus",
+        "Rising n pulls electrons closer to nucleus",
+        "Added electrons enter a higher outer shell"
+      ],
+      "correctAnswer": "Rising Zeff pulls electrons closer to nucleus"
+    }
+  ]
+}
