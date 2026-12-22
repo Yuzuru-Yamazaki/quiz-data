@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Ionization Energy (Medium)",
+  "description": "Why ionization energy rises across a period, drops at a new period, cation formation and reactivity, simple comparisons, and IE2 greater than IE1",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "ionization-energy",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Across a period, effective nuclear charge (Zeff) generally:",
+      "options": [
+        "increases",
+        "decreases",
+        "stays constant",
+        "becomes zero"
+      ],
+      "correctAnswer": "increases"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Across a period, atomic radius generally:",
+      "options": [
+        "decreases",
+        "increases",
+        "stays constant",
+        "doubles"
+      ],
+      "correctAnswer": "decreases"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "First ionization energy generally rises across a period because:",
+      "options": [
+        "Zeff rises and radius shrinks",
+        "Zeff falls and radius grows",
+        "Zeff stays and radius shrinks",
+        "Zeff rises and radius grows"
+      ],
+      "correctAnswer": "Zeff rises and radius shrinks"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Across a period, the attraction between the nucleus and outer electrons:",
+      "options": [
+        "becomes stronger",
+        "decreases steadily",
+        "stays the same",
+        "is unchanged"
+      ],
+      "correctAnswer": "becomes stronger"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A large drop in first ionization energy occurs when:",
+      "options": [
+        "a new period begins",
+        "the period reaches its end",
+        "Zeff increases",
+        "radius decreases"
+      ],
+      "correctAnswer": "a new period begins"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "The IE drop at a new period occurs because the outer electron enters:",
+      "options": [
+        "a new, larger shell",
+        "the previous shell again",
+        "a smaller shell",
+        "the nucleus"
+      ],
+      "correctAnswer": "a new, larger shell"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Compared with the noble gas ending a period, the alkali metal starting the next has:",
+      "options": [
+        "much lower IE",
+        "much higher IE",
+        "the same IE",
+        "zero IE"
+      ],
+      "correctAnswer": "much lower IE"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Potassium has IE1 = 419 kJ/mol. This low value helps explain why potassium:",
+      "options": [
+        "forms cations readily",
+        "forms anions quite readily",
+        "is a noble gas",
+        "has a full shell"
+      ],
+      "correctAnswer": "forms cations readily"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The second ionization energy exceeds the first because the second electron is pulled from:",
+      "options": [
+        "a positive ion",
+        "a neutral atom",
+        "a negative ion",
+        "an excited atom"
+      ],
+      "correctAnswer": "a positive ion"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "After one electron is removed, the remaining electrons experience:",
+      "options": [
+        "a stronger net attraction",
+        "an equally strong attraction",
+        "a much weaker attraction",
+        "no attraction at all"
+      ],
+      "correctAnswer": "a stronger net attraction"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which has the higher first ionization energy: Na or Mg?",
+      "options": [
+        "Mg",
+        "Na",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Mg"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which has the higher first ionization energy: Na or K?",
+      "options": [
+        "Na",
+        "K",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Na"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which has the higher first ionization energy: Cl or Br?",
+      "options": [
+        "Cl",
+        "Br",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Cl"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which has the higher first ionization energy: Li or Na?",
+      "options": [
+        "Li",
+        "Na",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Li"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which has the higher first ionization energy: K or Ca?",
+      "options": [
+        "Ca",
+        "K",
+        "Both equal",
+        "Cannot tell"
+      ],
+      "correctAnswer": "Ca"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "An element with a high first ionization energy is more likely to:",
+      "options": [
+        "gain electrons in reactions",
+        "lose electrons in reactions",
+        "form positive ions easily",
+        "be a reactive metal"
+      ],
+      "correctAnswer": "gain electrons in reactions"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "An element with a low first ionization energy typically:",
+      "options": [
+        "forms positive ions easily",
+        "forms negative ions easily",
+        "resists all reactions",
+        "has a noble-gas configuration"
+      ],
+      "correctAnswer": "forms positive ions easily"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Atoms with low IE1 are generally:",
+      "options": [
+        "very reactive metals",
+        "completely inert gases",
+        "stable noble gases",
+        "unreactive nonmetals"
+      ],
+      "correctAnswer": "very reactive metals"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Atoms with very high IE1, other than noble gases, tend to:",
+      "options": [
+        "form anions",
+        "form cations",
+        "form isotopes",
+        "form alloys"
+      ],
+      "correctAnswer": "form anions"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Ionization energy helps predict an element's:",
+      "options": [
+        "chemical reactivity",
+        "relative atomic mass",
+        "number of isotopes",
+        "density"
+      ],
+      "correctAnswer": "chemical reactivity"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Sodium's low IE1 means sodium is:",
+      "options": [
+        "easily oxidized",
+        "difficult to oxidize",
+        "chemically inert",
+        "a noble gas"
+      ],
+      "correctAnswer": "easily oxidized"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "As Zeff increases across a period, outer electrons are held:",
+      "options": [
+        "more tightly",
+        "less tightly",
+        "the same way",
+        "not at all"
+      ],
+      "correctAnswer": "more tightly"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "A smaller atomic radius makes an outer electron:",
+      "options": [
+        "harder to remove",
+        "easier to remove",
+        "completely free",
+        "unaffected"
+      ],
+      "correctAnswer": "harder to remove"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Among Na, Mg, and Cl in period 3, which has the highest first ionization energy?",
+      "options": [
+        "Chlorine",
+        "Magnesium",
+        "Sodium",
+        "Cannot decide"
+      ],
+      "correctAnswer": "Chlorine"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Among Na, Mg, and Ar in period 3, which has the lowest first ionization energy?",
+      "options": [
+        "Sodium",
+        "Magnesium",
+        "Argon",
+        "Cannot decide"
+      ],
+      "correctAnswer": "Sodium"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "IE2 is the energy to remove an electron from which species?",
+      "options": [
+        "X+ (g)",
+        "X (g)",
+        "X2+ (g)",
+        "X- (g)"
+      ],
+      "correctAnswer": "X+ (g)"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Which requires more energy: removing the first or second electron from magnesium?",
+      "options": [
+        "Second electron",
+        "First electron",
+        "Both the same",
+        "Neither electron"
+      ],
+      "correctAnswer": "Second electron"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "A cation forms when an atom:",
+      "options": [
+        "loses an electron",
+        "gains an electron",
+        "shares an electron",
+        "splits an electron"
+      ],
+      "correctAnswer": "loses an electron"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Which forms cations most readily: potassium, calcium, or argon?",
+      "options": [
+        "Potassium",
+        "Calcium",
+        "Argon",
+        "Cannot decide"
+      ],
+      "correctAnswer": "Potassium"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Which forms anions most readily: fluorine, sodium, or neon?",
+      "options": [
+        "Fluorine",
+        "Sodium",
+        "Neon",
+        "Cannot decide"
+      ],
+      "correctAnswer": "Fluorine"
+    }
+  ]
+}

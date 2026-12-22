@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Electron Affinity (Medium)",
+  "description": "Periodic trends in electron affinity, the second electron affinity, Group IIA and VIIIA anions, and group comparisons",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "electron-affinity",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "The second electron affinity is always positive because energy is absorbed to:",
+      "options": [
+        "overcome electrostatic repulsions in the ion",
+        "overcome the attraction of the positive nucleus",
+        "remove one electron from the negative anion",
+        "add one electron to a neutral gaseous atom"
+      ],
+      "correctAnswer": "overcome electrostatic repulsions in the ion"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "In O-(g) + e- -> O2-(g), energy is absorbed mainly because:",
+      "options": [
+        "the added electron is repelled by O-",
+        "the added electron is attracted by O-",
+        "the O- ion releases an electron",
+        "the oxygen nucleus loses a proton"
+      ],
+      "correctAnswer": "the added electron is repelled by O-"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Across a period from left to right, electron affinities generally become:",
+      "options": [
+        "more negative",
+        "more positive",
+        "exactly zero",
+        "less negative"
+      ],
+      "correctAnswer": "more negative"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The general left-to-right trend in EA is mainly due to increasing:",
+      "options": [
+        "nuclear charge attracting the added electron",
+        "nuclear charge repelling the added electron",
+        "atomic radius attracting the added electron",
+        "electron shells shielding the added electron"
+      ],
+      "correctAnswer": "nuclear charge attracting the added electron"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Among main-group elements, the largest negative electron affinities belong to Groups:",
+      "options": [
+        "VIA and VIIA",
+        "IA and IIA",
+        "IIIA and IVA",
+        "VA and VIIIA"
+      ],
+      "correctAnswer": "VIA and VIIA"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Unlike the trend across a period, the trend in EA down a group shows:",
+      "options": [
+        "no simple trend",
+        "a steady increase",
+        "a steady decrease",
+        "a constant value"
+      ],
+      "correctAnswer": "no simple trend"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Group IIA atoms do not form stable anions because the added electron must enter:",
+      "options": [
+        "the higher-energy np sublevel",
+        "the filled ns sublevel",
+        "the inner 1s sublevel",
+        "the next principal level s sublevel"
+      ],
+      "correctAnswer": "the higher-energy np sublevel"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "For Group VIIIA atoms, the added electron would enter:",
+      "options": [
+        "the s level of the next principal shell",
+        "the p level of the same principal shell",
+        "the d level of the next principal shell",
+        "the filled s level of the valence shell"
+      ],
+      "correctAnswer": "the s level of the next principal shell"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "For most atoms, the added electron goes into a sublevel that is:",
+      "options": [
+        "already partly filled",
+        "already empty and unused",
+        "a completely full inner shell",
+        "deep inside the nucleus region"
+      ],
+      "correctAnswer": "already partly filled"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Alkaline earth metals have small or slightly positive electron affinities because:",
+      "options": [
+        "their ns subshell is full",
+        "their np subshell is full",
+        "their ns subshell is empty",
+        "their np subshell is empty"
+      ],
+      "correctAnswer": "their ns subshell is full"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "The electron affinity values of noble gases are estimated because their anions:",
+      "options": [
+        "are unstable and rarely form",
+        "are stable and long-lived",
+        "form only in solid crystals",
+        "carry a double positive charge easily"
+      ],
+      "correctAnswer": "are unstable and rarely form"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "In period 3, the element with a more negative EA than sodium is:",
+      "options": [
+        "chlorine",
+        "magnesium",
+        "argon",
+        "aluminium"
+      ],
+      "correctAnswer": "chlorine"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which group has the most negative first electron affinities among main-group elements?",
+      "options": [
+        "the halogens, Group VIIA",
+        "the alkaline earths, Group IIA",
+        "the noble gases, Group VIIIA",
+        "the alkali metals, Group IA"
+      ],
+      "correctAnswer": "the halogens, Group VIIA"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Elements of Groups VIA and VIIA tend to have large negative EA because they:",
+      "options": [
+        "need one or two electrons to fill p",
+        "have full s and p valence subshells already",
+        "lose electrons very readily",
+        "have only one valence electron"
+      ],
+      "correctAnswer": "need one or two electrons to fill p"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Going from Group IA to Group IIA in a period, EA becomes less negative because:",
+      "options": [
+        "the ns subshell is already filled",
+        "the np subshell is already filled",
+        "the atom gains an extra proton",
+        "the atom loses a valence proton"
+      ],
+      "correctAnswer": "the ns subshell is already filled"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Across period 2 from lithium to fluorine, electron affinity generally gets:",
+      "options": [
+        "more negative",
+        "more positive",
+        "less negative",
+        "constant"
+      ],
+      "correctAnswer": "more negative"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "For the halogens, electron affinity down the group follows:",
+      "options": [
+        "no simple trend",
+        "a regular increase",
+        "a regular decrease",
+        "an exact repeat"
+      ],
+      "correctAnswer": "no simple trend"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "An extra electron added to a Group IIA atom occupies:",
+      "options": [
+        "the np sublevel",
+        "the ns sublevel",
+        "the (n-1)d sublevel",
+        "the (n-1)p sublevel"
+      ],
+      "correctAnswer": "the np sublevel"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "An extra electron added to a Group VIIIA atom occupies:",
+      "options": [
+        "the s level of the next principal level",
+        "the p level of the same principal level",
+        "the d level of the next principal level",
+        "the s level of the same principal level"
+      ],
+      "correctAnswer": "the s level of the next principal level"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "A stable anion fails to form for IIA and VIIIA atoms because the new electron enters:",
+      "options": [
+        "a much higher energy level",
+        "a lower and more stable energy level",
+        "the same energy level",
+        "the nucleus directly"
+      ],
+      "correctAnswer": "a much higher energy level"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Between magnesium and chlorine in period 3, the more negative EA belongs to:",
+      "options": [
+        "chlorine",
+        "magnesium",
+        "both equally",
+        "neither atom"
+      ],
+      "correctAnswer": "chlorine"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Oxygen has EA1 = -141 kJ/mol and EA2 = +744 kJ/mol. EA2 is positive because:",
+      "options": [
+        "O- repels the added electron",
+        "O- attracts the added electron",
+        "O loses a proton in EA2",
+        "O gains a proton in EA2"
+      ],
+      "correctAnswer": "O- repels the added electron"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "The electron affinity of a Group VIIIA atom typically carries a sign that is:",
+      "options": [
+        "positive",
+        "negative",
+        "zero",
+        "undefined"
+      ],
+      "correctAnswer": "positive"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Noble-gas anions are unstable, so published EA values for them are:",
+      "options": [
+        "estimated",
+        "measured exactly",
+        "always negative",
+        "exactly zero"
+      ],
+      "correctAnswer": "estimated"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "The broad periodic trend states that EA becomes more negative:",
+      "options": [
+        "from left to right across a period",
+        "from right to left across a period",
+        "from top to bottom down a group",
+        "from bottom to top down a group"
+      ],
+      "correctAnswer": "from left to right across a period"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "The largest negative electron affinities of main-group elements occur in:",
+      "options": [
+        "Groups VIA and VIIA",
+        "Groups IA and IIA",
+        "Groups IIIA and IVA",
+        "Groups VA and VIIIA"
+      ],
+      "correctAnswer": "Groups VIA and VIIA"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "As nuclear charge rises across a period, an added electron is:",
+      "options": [
+        "attracted more strongly",
+        "repelled more strongly by the atom",
+        "ignored completely by the nucleus",
+        "released from the outer shell"
+      ],
+      "correctAnswer": "attracted more strongly"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "For Group IIA, the added electron enters np, a significantly higher level, so EA is:",
+      "options": [
+        "small or slightly positive",
+        "large and very negative",
+        "exactly zero always",
+        "large and highly exothermic"
+      ],
+      "correctAnswer": "small or slightly positive"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "For Group VIIIA, the added electron enters the next principal s level, so its anion is:",
+      "options": [
+        "unstable",
+        "very stable",
+        "permanently bound",
+        "strongly attractive"
+      ],
+      "correctAnswer": "unstable"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Which description of electron-affinity periodic behaviour matches the text?",
+      "options": [
+        "clear trend across periods, none down groups",
+        "clear trend down groups, none across periods",
+        "clear trends both across periods and down groups",
+        "no trend across periods or down groups"
+      ],
+      "correctAnswer": "clear trend across periods, none down groups"
+    }
+  ]
+}

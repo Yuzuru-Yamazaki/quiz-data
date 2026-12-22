@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Ionization Energy (Easy)",
+  "description": "Definition of ionization energy, IE1 and successive ionization energies, units, gaseous atoms, and the direction of periodic trends",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "ionization-energy",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "What does the abbreviation IE stand for in chemistry?",
+      "options": [
+        "Ionization energy",
+        "Electron affinity",
+        "Atomic radius",
+        "Electronegativity"
+      ],
+      "correctAnswer": "Ionization energy"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Ionization energy is defined using one mole of gaseous atoms. How many moles of electrons are removed in that definition?",
+      "options": [
+        "1 mol of electrons",
+        "1 mol of protons",
+        "2 mol of electrons",
+        "1 mol of neutrons"
+      ],
+      "correctAnswer": "1 mol of electrons"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "In which physical state must an atom be for its ionization energy to be defined?",
+      "options": [
+        "Gaseous state",
+        "Solid state",
+        "Liquid solution",
+        "Aqueous state"
+      ],
+      "correctAnswer": "Gaseous state"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The ionization energies in this section are reported in which unit?",
+      "options": [
+        "kJ/mol",
+        "g/mol",
+        "mol/kJ",
+        "L/mol"
+      ],
+      "correctAnswer": "kJ/mol"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "The first ionization energy removes the first electron from the outermost shell of a:",
+      "options": [
+        "gaseous atom",
+        "solid atom",
+        "liquid solution",
+        "gaseous ion"
+      ],
+      "correctAnswer": "gaseous atom"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "The symbol IE1 denotes which quantity?",
+      "options": [
+        "First ionization energy",
+        "Second ionization energy",
+        "First electron affinity",
+        "First excitation energy"
+      ],
+      "correctAnswer": "First ionization energy"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "The energy required to remove the second electron is labeled:",
+      "options": [
+        "IE2",
+        "IE1",
+        "IE3",
+        "IE4"
+      ],
+      "correctAnswer": "IE2"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which statement about successive ionization energies is correct?",
+      "options": [
+        "IE2 exceeds IE1",
+        "IE1 exceeds IE2",
+        "IE2 equals IE1",
+        "IE3 is smaller than IE1"
+      ],
+      "correctAnswer": "IE2 exceeds IE1"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Across a period, first ionization energy generally:",
+      "options": [
+        "increases",
+        "decreases",
+        "stays constant",
+        "increases then drops"
+      ],
+      "correctAnswer": "increases"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Down a group, first ionization energy generally:",
+      "options": [
+        "decreases",
+        "increases",
+        "stays the same",
+        "doubles each step"
+      ],
+      "correctAnswer": "decreases"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "In any period, the lowest first ionization energies occur for which group?",
+      "options": [
+        "Group IA (alkali metals)",
+        "Group IIA (alkaline earth)",
+        "Group VIIA (halogens)",
+        "Group VIIIA (noble gases)"
+      ],
+      "correctAnswer": "Group IA (alkali metals)"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which elements have the largest ionization energies in any period?",
+      "options": [
+        "Noble gases",
+        "Alkali metals",
+        "Halogens",
+        "Alkaline earth metals"
+      ],
+      "correctAnswer": "Noble gases"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which element is an alkali metal with a low first ionization energy?",
+      "options": [
+        "Sodium",
+        "Chlorine",
+        "Neon",
+        "Calcium"
+      ],
+      "correctAnswer": "Sodium"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which element is a noble gas with a high first ionization energy?",
+      "options": [
+        "Argon",
+        "Potassium",
+        "Sulfur",
+        "Magnesium"
+      ],
+      "correctAnswer": "Argon"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Removing an electron always requires energy, so IE values are:",
+      "options": [
+        "positive",
+        "negative",
+        "zero",
+        "variable"
+      ],
+      "correctAnswer": "positive"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "When a gaseous atom loses an electron, the product is a:",
+      "options": [
+        "cation",
+        "anion",
+        "neutral atom",
+        "molecule"
+      ],
+      "correctAnswer": "cation"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Atoms with a low IE1 tend to form:",
+      "options": [
+        "cations",
+        "anions",
+        "molecules",
+        "isotopes"
+      ],
+      "correctAnswer": "cations"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Atoms with a high IE1, except noble gases, often form:",
+      "options": [
+        "anions",
+        "cations",
+        "isotopes",
+        "radicals"
+      ],
+      "correctAnswer": "anions"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Which alkali metal loses its outer electron most easily?",
+      "options": [
+        "Cesium",
+        "Lithium",
+        "Sodium",
+        "Potassium"
+      ],
+      "correctAnswer": "Cesium"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Among F, Cl, Br, and I, which has the highest first ionization energy?",
+      "options": [
+        "Fluorine",
+        "Chlorine",
+        "Bromine",
+        "Iodine"
+      ],
+      "correctAnswer": "Fluorine"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "In period 3, which element has the lowest first ionization energy?",
+      "options": [
+        "Sodium",
+        "Magnesium",
+        "Silicon",
+        "Chlorine"
+      ],
+      "correctAnswer": "Sodium"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "In period 3, which element has the highest first ionization energy?",
+      "options": [
+        "Argon",
+        "Chlorine",
+        "Sulfur",
+        "Phosphorus"
+      ],
+      "correctAnswer": "Argon"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Boron's first ionization energy is 801 kJ/mol. Removing the first electron from one mole of gaseous boron atoms requires:",
+      "options": [
+        "801 kJ",
+        "801 J",
+        "1602 kJ",
+        "80.1 kJ"
+      ],
+      "correctAnswer": "801 kJ"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Boron's second ionization energy, 2427 kJ/mol, removes an electron from which species?",
+      "options": [
+        "B+ (g)",
+        "B (g)",
+        "B2+ (g)",
+        "B3+ (g)"
+      ],
+      "correctAnswer": "B+ (g)"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Which pair lists an alkali metal first and a noble gas second?",
+      "options": [
+        "Na and Ne",
+        "Ne and Na",
+        "Mg and Ar",
+        "K and Cl"
+      ],
+      "correctAnswer": "Na and Ne"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Alkali metals are very reactive because they:",
+      "options": [
+        "lose electrons easily",
+        "gain electrons easily",
+        "have full shells",
+        "are noble gases"
+      ],
+      "correctAnswer": "lose electrons easily"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "In any period, the lowest ionization energies occur at the:",
+      "options": [
+        "start of the period",
+        "middle of the period",
+        "end of the period",
+        "noble gas position"
+      ],
+      "correctAnswer": "start of the period"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Which element ends period 2 and has the highest IE in that period?",
+      "options": [
+        "Neon",
+        "Fluorine",
+        "Oxygen",
+        "Lithium"
+      ],
+      "correctAnswer": "Neon"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Which statement describes the general trend across period 3 from Na to Ar?",
+      "options": [
+        "IE rises from Na to Ar",
+        "IE falls from Na to Ar",
+        "IE stays constant",
+        "IE peaks at Na"
+      ],
+      "correctAnswer": "IE rises from Na to Ar"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Ionization energy measures how:",
+      "options": [
+        "easily an atom loses an electron",
+        "easily an atom gains an electron",
+        "strongly an atom attracts electrons",
+        "closely an atom packs in a solid"
+      ],
+      "correctAnswer": "easily an atom loses an electron"
+    }
+  ]
+}

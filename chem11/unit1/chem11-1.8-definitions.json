@@ -1,0 +1,195 @@
+{
+  "title": "1.8 Modern Periodic Table: Definitions (1.8.1-1.8.3)",
+  "description": "Modern periodic law, periods and groups, metalloids, element classification and blocks, group numbering, and advantages of periodic classification",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "modern-periodic-table"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "According to the modern periodic law, physical and chemical properties repeat periodically when elements are arranged in order of what?",
+      "options": [
+        "increasing atomic number",
+        "increasing atomic mass",
+        "decreasing atomic radius",
+        "increasing electron count"
+      ],
+      "correctAnswer": "increasing atomic number"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "In the modern periodic table, the period number of an element gives which quantity for its outermost or valence shell?",
+      "options": [
+        "the value of n for that shell",
+        "the count of valence electrons",
+        "the value of the nuclear charge",
+        "the number of filled shells"
+      ],
+      "correctAnswer": "the value of n for that shell"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Elements placed in the same group of the modern periodic table share similar what?",
+      "options": [
+        "outer-shell electron configurations",
+        "inner-shell electron configurations",
+        "the number of electron shells",
+        "identical nuclear charges"
+      ],
+      "correctAnswer": "outer-shell electron configurations"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "How many groups and periods are there in the modern periodic table?",
+      "options": [
+        "18 groups and 7 periods",
+        "7 groups and 18 periods",
+        "8 groups and 7 periods",
+        "18 groups and 8 periods"
+      ],
+      "correctAnswer": "18 groups and 7 periods"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A metalloid is defined as an element whose properties fall between which two categories?",
+      "options": [
+        "metals and non-metals",
+        "alkali metals and non-metals",
+        "solids and noble gases",
+        "liquids and gases"
+      ],
+      "correctAnswer": "metals and non-metals"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which three elements are given in the text as examples of metalloids?",
+      "options": [
+        "boron, silicon, and germanium",
+        "carbon, silicon, and germanium",
+        "boron, carbon, and germanium",
+        "boron, silicon, and arsenic"
+      ],
+      "correctAnswer": "boron, silicon, and germanium"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Elements are divided into representative, transition, and inner-transition elements based on what?",
+      "options": [
+        "the type of subshell being filled",
+        "the count of valence electrons",
+        "the magnitude of the nuclear charge",
+        "the total number of shells"
+      ],
+      "correctAnswer": "the type of subshell being filled"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which four blocks of the periodic table are named after the subshell being filled?",
+      "options": [
+        "s, p, d, and f blocks",
+        "s, p, d, and g blocks",
+        "s, p, f, and g blocks",
+        "p, d, f, and g blocks"
+      ],
+      "correctAnswer": "s, p, d, and f blocks"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "In the text, groups appear both as 1-18 and as IA, IIA, VIIA, and VIIIA. How many group-numbering systems does this show?",
+      "options": [
+        "two numbering systems",
+        "one numbering system",
+        "three numbering systems",
+        "four numbering systems"
+      ],
+      "correctAnswer": "two numbering systems"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "As inner-transition elements, where are the lanthanides and actinides placed in the periodic table?",
+      "options": [
+        "separately at the bottom",
+        "inside the main table body",
+        "at the top of the table",
+        "among the transition elements"
+      ],
+      "correctAnswer": "separately at the bottom"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which advantage of periodic classification follows from using atomic number as the basis?",
+      "options": [
+        "atomic number is a fundamental property",
+        "atomic mass is a fundamental property",
+        "electron count is a fundamental property",
+        "neutron count is a fundamental property"
+      ],
+      "correctAnswer": "atomic number is a fundamental property"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "The text says isotopes are averaged in one place because classification uses atomic number. Which example is given?",
+      "options": [
+        "chlorine, atomic number 17, mass 35.5",
+        "chlorine, atomic number 17, mass 35.0",
+        "chlorine, atomic number 18, mass 35.5",
+        "carbon, atomic number 6, mass 12.0"
+      ],
+      "correctAnswer": "chlorine, atomic number 17, mass 35.5"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "According to the text, the periodicity of element properties is related to which feature of atoms?",
+      "options": [
+        "their electronic configurations",
+        "their atomic masses and sizes",
+        "their nuclear charges and masses",
+        "their atomic masses and neutron counts"
+      ],
+      "correctAnswer": "their electronic configurations"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Argon and potassium were misfits when ordered by mass number. On what basis does the periodic table justify their positions?",
+      "options": [
+        "atomic number",
+        "atomic mass",
+        "neutron number",
+        "electron affinity"
+      ],
+      "correctAnswer": "atomic number"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which advantage of periodic classification concerns how easily the properties of elements can be recalled?",
+      "options": [
+        "it is a simple systematic memory aid",
+        "it is a complex detailed reference chart",
+        "it is a random arrangement of symbols",
+        "it is a short list of common elements"
+      ],
+      "correctAnswer": "it is a simple systematic memory aid"
+    }
+  ]
+}

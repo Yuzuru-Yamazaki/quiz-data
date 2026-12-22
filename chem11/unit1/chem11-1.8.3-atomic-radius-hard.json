@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Atomic Radius (Hard)",
+  "description": "Multi-step reasoning about atomic radius trends, transition-metal exceptions, and data interpretation.",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "atomic-radius",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "An element is lower in a main group and also farther left in a period than another. Which prediction about atomic radius is most justified?",
+      "options": [
+        "It will be larger due to higher n and lower Zeff",
+        "It will be smaller due to higher n and lower Zeff",
+        "It will be smaller due to lower n and higher Zeff",
+        "It will be the same size due to cancelling effects"
+      ],
+      "correctAnswer": "It will be larger due to higher n and lower Zeff"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why does atomic radius decrease from left to right across a main-group period even though nuclear charge increases?",
+      "options": [
+        "Rising Zeff pulls electrons closer inward",
+        "Rising n pushes electrons to farther shells",
+        "Inner d electrons cancel all nuclear charge",
+        "The electron cloud gains a sharp fixed edge"
+      ],
+      "correctAnswer": "Rising Zeff pulls electrons closer inward"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Why does atomic radius increase from top to bottom in a main group even though nuclear charge increases?",
+      "options": [
+        "Higher n adds shells and more shielding",
+        "Lower n removes shells and adds attraction",
+        "Zeff rises enough to shrink the outer shell",
+        "Electrons enter inner d shell instead there"
+      ],
+      "correctAnswer": "Higher n adds shells and more shielding"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which statement best explains the net effect that determines atomic size variations?",
+      "options": [
+        "Balance of rising n and rising Zeff",
+        "Balance of atomic mass and density values",
+        "Balance of melting and boiling point data",
+        "Balance of proton count and neutron count"
+      ],
+      "correctAnswer": "Balance of rising n and rising Zeff"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Across the first two or three transition elements in a period, atomic size shrinks mainly because:",
+      "options": [
+        "Nuclear charge rises as inner shell fills",
+        "Nuclear charge falls as new valence shells added",
+        "Nuclear charge stays constant and shielding ends",
+        "Nuclear charge rises as outer shells are removed"
+      ],
+      "correctAnswer": "Nuclear charge rises as inner shell fills"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "After the first two or three transition elements in Period 4, size stays relatively constant because:",
+      "options": [
+        "shielding by inner d electrons cancels the rise in Zeff",
+        "shielding by valence s electrons cancels the rise in Zeff",
+        "the principal quantum number n increases at each step",
+        "the nuclear charge stops increasing across the period"
+      ],
+      "correctAnswer": "shielding by inner d electrons cancels the rise in Zeff"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Vanadium (V, Z=23, Period 4 transition metal) and zinc (Zn, Z=30, Period 4 transition metal) have the same atomic radius. What explains this?",
+      "options": [
+        "Inner d-electron shielding offsets increased nuclear charge",
+        "Zinc has fewer protons so its radius matches vanadium",
+        "Both elements have the same principal quantum number change",
+        "Both elements lose their valence shells completely"
+      ],
+      "correctAnswer": "Inner d-electron shielding offsets increased nuclear charge"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which observation supports the transition-metal exception to the period trend?",
+      "options": [
+        "V (Z=23) and Zn (Z=30) have the same atomic radius",
+        "Na (Z=11) and Mg (Z=12) have the same atomic radius",
+        "Cr (Z=24) and Mn (Z=25) differ by 62 pm in radius",
+        "Mg (Z=12) is larger than Na (Z=11) in period 3"
+      ],
+      "correctAnswer": "V (Z=23) and Zn (Z=30) have the same atomic radius"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Sodium (Na, Z=11) is 186 pm and magnesium (Mg, Z=12) is 160 pm. What is the radius difference?",
+      "options": [
+        "26 pm",
+        "16 pm",
+        "6 pm",
+        "36 pm"
+      ],
+      "correctAnswer": "26 pm"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Chromium (Cr, Z=24) is 125 pm and manganese (Mn, Z=25) is 124 pm. What is the radius difference?",
+      "options": [
+        "1 pm",
+        "11 pm",
+        "21 pm",
+        "26 pm"
+      ],
+      "correctAnswer": "1 pm"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Why is the Na (186 pm) to Mg (160 pm) drop much larger than the Cr (125 pm) to Mn (124 pm) drop?",
+      "options": [
+        "Cr to Mn is in transition series where d shielding offsets Zeff",
+        "Na to Mg is in transition series where d shielding offsets Zeff",
+        "Cr to Mn adds a new outer shell but Na to Mg does not",
+        "Na to Mg has constant Zeff but Cr to Mn has rising Zeff"
+      ],
+      "correctAnswer": "Cr to Mn is in transition series where d shielding offsets Zeff"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which pair best illustrates a strong main-group period decrease in atomic radius?",
+      "options": [
+        "Na (186 pm) to Mg (160 pm)",
+        "Cr (125 pm) to Mn (124 pm)",
+        "V (Z=23) to Zn (Z=30) same radius",
+        "Two transition metals with constant size"
+      ],
+      "correctAnswer": "Na (186 pm) to Mg (160 pm)"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which pair best illustrates the relatively constant size seen among later transition elements?",
+      "options": [
+        "Cr (125 pm) to Mn (124 pm)",
+        "Na (186 pm) to Mg (160 pm)",
+        "Na (186 pm) to Cl (smaller)",
+        "Li (larger) to F (smaller)"
+      ],
+      "correctAnswer": "Cr (125 pm) to Mn (124 pm)"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Using atomic radius trends, give the sequence Ca, Mg, and Sr from largest radius to smallest radius.",
+      "options": [
+        "Sr > Ca > Mg",
+        "Mg > Ca > Sr",
+        "Ca > Mg > Sr",
+        "Sr > Mg > Ca"
+      ],
+      "correctAnswer": "Sr > Ca > Mg"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Using atomic radius trends, give the sequence K, Ga, and Ca from largest radius to smallest radius.",
+      "options": [
+        "K > Ca > Ga",
+        "Ga > Ca > K",
+        "K > Ga > Ca",
+        "Ca > K > Ga"
+      ],
+      "correctAnswer": "K > Ca > Ga"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Using atomic radius trends, give the sequence Br, Rb, and Kr from largest radius to smallest radius.",
+      "options": [
+        "Rb > Br > Kr",
+        "Kr > Br > Rb",
+        "Br > Kr > Rb",
+        "Rb > Kr > Br"
+      ],
+      "correctAnswer": "Rb > Br > Kr"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Using atomic radius trends, give the sequence Sr, Ca, and Rb from largest radius to smallest radius.",
+      "options": [
+        "Rb > Sr > Ca",
+        "Ca > Sr > Rb",
+        "Sr > Ca > Rb",
+        "Rb > Ca > Sr"
+      ],
+      "correctAnswer": "Rb > Sr > Ca"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "A student claims atomic radius always decreases across any period, including transition elements. Which evidence contradicts this claim?",
+      "options": [
+        "V (Z=23) has the same radius as Zn (Z=30)",
+        "Na (Z=11) is larger than Mg (Z=12) in period 3",
+        "Atomic radius increases down main groups generally",
+        "Mg (160 pm) is smaller than Na (186 pm)"
+      ],
+      "correctAnswer": "V (Z=23) has the same radius as Zn (Z=30)"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "For main-group elements, which combination gives the largest expected atomic radius?",
+      "options": [
+        "Low period position (bottom) and left side of table",
+        "High period position (top) and right side of table",
+        "High period position (top) and left side of table",
+        "Low period position (bottom) and right side of table"
+      ],
+      "correctAnswer": "Low period position (bottom) and left side of table"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "For main-group elements, which combination gives the smallest expected atomic radius?",
+      "options": [
+        "High period position (top) and right side of table",
+        "Low period position (bottom) and left side of table",
+        "Low period position (bottom) and right side of table",
+        "High period position (top) and left side of table"
+      ],
+      "correctAnswer": "High period position (top) and right side of table"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Compare K and Ca in period 4. Which is larger and why?",
+      "options": [
+        "K is larger because lower Zeff on the left",
+        "Ca is larger because lower Zeff on the left",
+        "Ca is larger because it has one more shell",
+        "K is larger because it has a higher value of n"
+      ],
+      "correctAnswer": "K is larger because lower Zeff on the left"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Compare Ca and Sr in Group 2. Which is larger and why?",
+      "options": [
+        "Sr is larger because it has a higher principal quantum number",
+        "Ca is larger because it has a higher principal quantum number",
+        "Sr is smaller because it has more inner-shell shielding",
+        "Ca is smaller because it has fewer electron shells"
+      ],
+      "correctAnswer": "Sr is larger because it has a higher principal quantum number"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Compare Br and Kr in period 4. Which is larger and why?",
+      "options": [
+        "Br is larger because it is farther left with lower Zeff",
+        "Kr is larger because it is farther right with higher Zeff",
+        "Kr is larger because noble gases always have biggest radii",
+        "Br is larger because it has a higher principal quantum number"
+      ],
+      "correctAnswer": "Br is larger because it is farther left with lower Zeff"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Compare Rb and Sr in period 5. Which is larger and why?",
+      "options": [
+        "Rb is larger because it is farther left with lower Zeff",
+        "Sr is larger because it is farther left with lower Zeff",
+        "Sr is larger because it has more electron shells than Rb",
+        "Rb is larger because it has a higher principal quantum number"
+      ],
+      "correctAnswer": "Rb is larger because it is farther left with lower Zeff"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "An element in period 4 is a transition metal after the first three transition elements. What trend in size is most likely?",
+      "options": [
+        "Relatively constant size across nearby metals",
+        "Steady large decrease like main-group elements",
+        "Steady large increase like going down a group",
+        "Sudden jump to the largest size in the period"
+      ],
+      "correctAnswer": "Relatively constant size across nearby metals"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Which statement correctly contrasts main-group and transition-element size trends across a period?",
+      "options": [
+        "Main-group sizes decrease steadily; transition sizes level off",
+        "Main-group sizes level off; transition sizes decrease steadily",
+        "Both decrease steadily by the same amount each step",
+        "Both increase steadily by the same amount each step"
+      ],
+      "correctAnswer": "Main-group sizes decrease steadily; transition sizes level off"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "A data table shows Na = 186 pm, Mg = 160 pm, Cr = 125 pm, Mn = 124 pm. Which conclusion is best supported?",
+      "options": [
+        "Period decrease is larger for Na-Mg than for Cr-Mn",
+        "Period decrease is larger for Cr-Mn than for Na-Mg",
+        "Both pairs show identical decreases across the period",
+        "Both pairs show increases across the period"
+      ],
+      "correctAnswer": "Period decrease is larger for Na-Mg than for Cr-Mn"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "If inner d electrons shield outer electrons from nuclear charge, what happens to the expected size decrease across transition metals?",
+      "options": [
+        "The decrease is reduced and size becomes nearly constant",
+        "The decrease becomes much larger than in main groups",
+        "The size increases sharply at every transition metal",
+        "The shielding makes atomic radius impossible to estimate"
+      ],
+      "correctAnswer": "The decrease is reduced and size becomes nearly constant"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Which reasoning correctly ranks Rb, Sr, and Ca from largest to smallest radius?",
+      "options": [
+        "Rb largest, then Sr, then Ca highest up",
+        "Ca largest, then Sr, then Rb lower down",
+        "Sr largest, then Rb, then Ca top right",
+        "Ca largest because fewest protons total"
+      ],
+      "correctAnswer": "Rb largest, then Sr, then Ca highest up"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Which reasoning correctly ranks K, Ca, and Ga from largest to smallest radius?",
+      "options": [
+        "K largest, Ca middle, Ga smallest rightmost",
+        "Ga largest, Ca middle, K smallest far left",
+        "Ca largest, K middle, Ga smallest rightmost",
+        "K largest, Ga middle, Ca smallest in middle"
+      ],
+      "correctAnswer": "K largest, Ca middle, Ga smallest rightmost"
+    }
+  ]
+}

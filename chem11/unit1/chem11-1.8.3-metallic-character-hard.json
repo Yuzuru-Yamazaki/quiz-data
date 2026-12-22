@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Metallic Character (Hard)",
+  "description": "Multi-step reasoning about metallic character trends, causes, periodic position, ion formation, and comparisons with atomic size and ionization energy.",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "metallic-character",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Which statement best explains why metallic character decreases across a period from left to right?",
+      "options": [
+        "Atoms more readily accept electrons to fill valence shells",
+        "Atoms more readily lose electrons to empty valence shells",
+        "Atomic radius increases and weakens nuclear attraction greatly",
+        "Valence electrons move farther from the nucleus each step"
+      ],
+      "correctAnswer": "Atoms more readily accept electrons to fill valence shells"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Which statement best explains why metallic character increases down a group?",
+      "options": [
+        "Greater distance reduces nucleus attraction to valence electrons",
+        "Smaller distance increases nucleus attraction to valence electrons",
+        "Atoms more readily accept electrons to complete valence shells",
+        "Valence shells fill completely and prevent electron loss"
+      ],
+      "correctAnswer": "Greater distance reduces nucleus attraction to valence electrons"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Across a period, metallic character decreases while atomic size generally changes in which way?",
+      "options": [
+        "Atomic size generally decreases",
+        "Atomic size generally increases",
+        "Atomic size stays exactly constant",
+        "Atomic size changes unpredictably"
+      ],
+      "correctAnswer": "Atomic size generally decreases"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Down a group, metallic character increases while atomic size generally changes in which way?",
+      "options": [
+        "Atomic size generally increases",
+        "Atomic size generally decreases",
+        "Atomic size stays exactly constant",
+        "Atomic size becomes zero"
+      ],
+      "correctAnswer": "Atomic size generally increases"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Across a period, metallic character decreases while ionization energy generally changes in which way?",
+      "options": [
+        "Ionization energy generally increases",
+        "Ionization energy generally decreases",
+        "Ionization energy stays exactly constant",
+        "Ionization energy becomes negative"
+      ],
+      "correctAnswer": "Ionization energy generally increases"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Down a group, metallic character increases while ionization energy generally changes in which way?",
+      "options": [
+        "Ionization energy generally decreases",
+        "Ionization energy generally increases",
+        "Ionization energy stays exactly constant",
+        "Ionization energy becomes infinite"
+      ],
+      "correctAnswer": "Ionization energy generally decreases"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which element is the most metallic in this set: Na, Al, S, Cl?",
+      "options": [
+        "Na",
+        "Al",
+        "S",
+        "Cl"
+      ],
+      "correctAnswer": "Na"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which element is the least metallic in this set: Mg, Si, P, Ar?",
+      "options": [
+        "P",
+        "Si",
+        "Mg",
+        "Ar"
+      ],
+      "correctAnswer": "P"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Which element is the most metallic in this set: Li, Na, K, Rb?",
+      "options": [
+        "Rb",
+        "K",
+        "Na",
+        "Li"
+      ],
+      "correctAnswer": "Rb"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which element is the least metallic in this set: C, Si, Ge, Sn?",
+      "options": [
+        "C",
+        "Si",
+        "Ge",
+        "Sn"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "An element has atomic number 26. Based on periodic position, what is its period and group?",
+      "options": [
+        "Period 4, Group 8",
+        "Period 3, Group 6",
+        "Period 4, Group 6",
+        "Period 5, Group 8"
+      ],
+      "correctAnswer": "Period 4, Group 8"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Iron has atomic number 26 (Z = 26). Based on its position, how is it classified?",
+      "options": [
+        "A transition metal",
+        "A noble gas element",
+        "A metalloid element",
+        "A halogen element"
+      ],
+      "correctAnswer": "A transition metal"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "An element has electron configuration 1s2 2s2 2p6 3s1. Which classification fits this element?",
+      "options": [
+        "A metal that forms a cation readily",
+        "A nonmetal that forms an anion readily",
+        "A metalloid that forms no ions readily",
+        "A noble gas that forms no ions readily"
+      ],
+      "correctAnswer": "A metal that forms a cation readily"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "The element with configuration 1s2 2s2 2p6 3s1 is sodium (Na). What explains its behavior?",
+      "options": [
+        "It loses one valence electron easily",
+        "It gains one valence electron easily",
+        "It holds its valence electron very tightly",
+        "It has a filled outer shell already"
+      ],
+      "correctAnswer": "It loses one valence electron easily"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Lanthanides and actinides are placed separately because they belong to which class of elements?",
+      "options": [
+        "Inner transition elements",
+        "Representative elements set",
+        "Noble gas elements group",
+        "Metalloid elements class"
+      ],
+      "correctAnswer": "Inner transition elements"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Where are the lanthanide and actinide series usually shown in the periodic table?",
+      "options": [
+        "In two rows below the main body",
+        "In Group 1 at the far left side",
+        "In Group 18 at the far right side",
+        "Along the metalloid staircase line"
+      ],
+      "correctAnswer": "In two rows below the main body"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Which property best distinguishes a metal from a nonmetal in terms of metallic character?",
+      "options": [
+        "Metals lose electrons more readily",
+        "Metals gain electrons more readily",
+        "Metals avoid forming positive ions",
+        "Metals have filled valence shells"
+      ],
+      "correctAnswer": "Metals lose electrons more readily"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Which element is a metalloid: boron (B), oxygen (O), sodium (Na), or argon (Ar)?",
+      "options": [
+        "Boron (B)",
+        "Oxygen (O)",
+        "Sodium (Na)",
+        "Argon (Ar)"
+      ],
+      "correctAnswer": "Boron (B)"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "An element is in Period 3, Group 17. Which combination of properties is most consistent with this position?",
+      "options": [
+        "Small radius, high IE, accepts e-",
+        "Large radius, low IE, loses electrons",
+        "Large radius, low IE, forms cations",
+        "Small radius, low IE, loses electrons"
+      ],
+      "correctAnswer": "Small radius, high IE, accepts e-"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "An element is in Period 4, Group 1. Which combination of properties is most consistent with this position?",
+      "options": [
+        "Large radius, low ionization energy, forms cations",
+        "Small radius, high ionization energy, gains electrons",
+        "Small radius, high ionization energy, forms anions",
+        "Large radius, high ionization energy, forms anions"
+      ],
+      "correctAnswer": "Large radius, low ionization energy, forms cations"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Why are Group 18 (VIIIA) elements the least reactive?",
+      "options": [
+        "Their valence shells are completely filled",
+        "Their valence shells are completely empty",
+        "Their atomic radii are the largest in a period",
+        "Their nuclei attract valence electrons very weakly"
+      ],
+      "correctAnswer": "Their valence shells are completely filled"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Why do Group 17 (VIIA) elements readily accept electrons?",
+      "options": [
+        "Need one electron to fill valence shell",
+        "Need one proton to fill valence shell",
+        "They need to lose seven electrons to react",
+        "They already have a complete valence shell"
+      ],
+      "correctAnswer": "Need one electron to fill valence shell"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Which element is more metallic: beryllium (Be) or barium (Ba), and why?",
+      "options": [
+        "Ba, because larger radius eases electron loss",
+        "Be, because larger radius eases electron loss",
+        "Ba, because smaller radius eases electron loss",
+        "Be, because smaller radius eases electron loss"
+      ],
+      "correctAnswer": "Ba, because larger radius eases electron loss"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Which element is less metallic: phosphorus (P) or chlorine (Cl) in Period 3, and why?",
+      "options": [
+        "Cl, as it more readily accepts electrons",
+        "P, because it more readily accepts electrons",
+        "Cl, because it more readily loses electrons",
+        "P, because it more readily loses electrons"
+      ],
+      "correctAnswer": "Cl, as it more readily accepts electrons"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "An unknown element is shiny, loses electrons easily, and is in Group 2. How should it be classified?",
+      "options": [
+        "A metal",
+        "A nonmetal",
+        "A metalloid",
+        "A noble gas"
+      ],
+      "correctAnswer": "A metal"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "An unknown element is in Group 17 and tends to gain one electron. Which classification is most appropriate?",
+      "options": [
+        "A nonmetal",
+        "A metal",
+        "A metalloid",
+        "An inner transition metal"
+      ],
+      "correctAnswer": "A nonmetal"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Which comparison correctly links metallic character with cation formation?",
+      "options": [
+        "Higher metallic character eases cation formation",
+        "Higher metallic character means easier anion formation",
+        "Lower metallic character means easier cation formation",
+        "Lower metallic character means no ion formation"
+      ],
+      "correctAnswer": "Higher metallic character eases cation formation"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "A student compares K, Ca, and Ga in Period 4. Which order shows decreasing metallic character?",
+      "options": [
+        "K > Ca > Ga",
+        "Ga > Ca > K",
+        "Ca > K > Ga",
+        "Ga > K > Ca"
+      ],
+      "correctAnswer": "K > Ca > Ga"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "A student compares F, Cl, and Br in Group 17. Which element is most metallic and why?",
+      "options": [
+        "Br, because its larger radius eases electron loss",
+        "F, because its larger radius eases electron loss",
+        "Br, because its smaller radius eases electron loss",
+        "Cl, because its filled shell eases electron loss"
+      ],
+      "correctAnswer": "Br, because its larger radius eases electron loss"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "An element has a large atomic radius, low ionization energy, and is located in the lower left of the periodic table. What is the most likely outcome?",
+      "options": [
+        "It loses electrons and shows strong metallic character",
+        "It gains electrons and shows weaker metallic character",
+        "It keeps electrons and shows noble gas behavior",
+        "It gains electrons and shows metalloid behavior"
+      ],
+      "correctAnswer": "It loses electrons and shows strong metallic character"
+    }
+  ]
+}

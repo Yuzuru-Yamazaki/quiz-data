@@ -1,0 +1,377 @@
+{
+    "title":  "1.8.3 Electronegativity (Medium)",
+    "description":  "Comparisons and reasoning about electronegativity trends, atomic radius, and ionization energy.",
+    "folder":  "School/Grade 11/Chemistry/Unit 1",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "medium",
+    "tags":  [
+                 "chemistry",
+                 "grade11",
+                 "unit1",
+                 "electronegativity",
+                 "medium"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "What is the general relationship between electronegativity and atomic size in a given family?",
+                          "options":  [
+                                          "Larger atomic size means lower electronegativity",
+                                          "Larger atomic size means higher electronegativity",
+                                          "Atomic size and electronegativity are always equal",
+                                          "Atomic size has no link to electronegativity value"
+                                      ],
+                          "correctAnswer":  "Larger atomic size means lower electronegativity"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "Across a period, atomic radius decreases. How does this affect electronegativity?",
+                          "options":  [
+                                          "Electronegativity increases",
+                                          "Electronegativity decreases",
+                                          "Electronegativity stays unchanged",
+                                          "Electronegativity becomes zero"
+                                      ],
+                          "correctAnswer":  "Electronegativity increases"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Down a group, atomic radii increase. What happens to electronegativity values?",
+                          "options":  [
+                                          "They decrease",
+                                          "They increase",
+                                          "They stay constant",
+                                          "They match fluorine"
+                                      ],
+                          "correctAnswer":  "They decrease"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "The trend in electronegativity across periods and down groups is most similar to the trend in:",
+                          "options":  [
+                                          "ionization energy",
+                                          "atomic mass number",
+                                          "number of neutrons",
+                                          "radioactive decay rate"
+                                      ],
+                          "correctAnswer":  "ionization energy"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Which statement best distinguishes electronegativity from electron affinity?",
+                          "options":  [
+                                          "EN is bonded-pair attraction; EA is energy change on electron gain",
+                                          "EN is energy change on electron gain; EA is bonded-pair attraction",
+                                          "EN measures nuclear mass; EA measures proton count in the nucleus",
+                                          "EN and EA are identical terms for the same measured property"
+                                      ],
+                          "correctAnswer":  "EN is bonded-pair attraction; EA is energy change on electron gain"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Using Period 2 values (Li 1.0, F 4.0), which element attracts bonded electrons more strongly?",
+                          "options":  [
+                                          "Fluorine, because 4.0 is higher",
+                                          "Lithium, because 1.0 is higher",
+                                          "Lithium, because it is farther left",
+                                          "Both attract with equal strength"
+                                      ],
+                          "correctAnswer":  "Fluorine, because 4.0 is higher"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Using Period 3 values (Na 0.9, Cl 3.0), which element has the greater attraction for a bonded electron pair?",
+                          "options":  [
+                                          "Chlorine (3.0)",
+                                          "Sodium (0.9)",
+                                          "Both are equal (1.95)",
+                                          "Neither attracts electrons"
+                                      ],
+                          "correctAnswer":  "Chlorine (3.0)"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "Using Period 2 values (C 2.5, O 3.5), which element more strongly attracts bonded electrons?",
+                          "options":  [
+                                          "Oxygen (3.5)",
+                                          "Carbon (2.5)",
+                                          "Both have value 3.0",
+                                          "Both have value 2.5"
+                                      ],
+                          "correctAnswer":  "Oxygen (3.5)"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Using Period 3 values (Mg 1.2, S 2.5), which element has the higher electronegativity?",
+                          "options":  [
+                                          "Sulfur (2.5)",
+                                          "Magnesium (1.2)",
+                                          "Both are 1.85",
+                                          "Both are 1.2"
+                                      ],
+                          "correctAnswer":  "Sulfur (2.5)"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "Using the table values (K 0.8, Br 2.8), which element attracts bonded electrons more strongly?",
+                          "options":  [
+                                          "Bromine (2.8)",
+                                          "Potassium (0.8)",
+                                          "Both are equal (1.8)",
+                                          "Potassium (2.8)"
+                                      ],
+                          "correctAnswer":  "Bromine (2.8)"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "In Period 2 (Li 1.0, Be 1.5, B 2.0, C 2.5, N 3.0, O 3.5, F 4.0), which element is more electronegative than carbon (2.5)?",
+                          "options":  [
+                                          "Nitrogen (3.0)",
+                                          "Boron (2.0)",
+                                          "Beryllium (1.5)",
+                                          "Lithium (1.0)"
+                                      ],
+                          "correctAnswer":  "Nitrogen (3.0)"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "In Period 3 (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0), which element is less electronegative than phosphorus (2.1)?",
+                          "options":  [
+                                          "Silicon (1.8)",
+                                          "Sulfur (2.5)",
+                                          "Chlorine (3.0)",
+                                          "Phosphorus (2.1)"
+                                      ],
+                          "correctAnswer":  "Silicon (1.8)"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "In Group 17 (F 4.0, Cl 3.0, Br 2.8, I 2.5, At 2.2), which attracts bonded electrons more strongly: chlorine (3.0) or iodine (2.5)?",
+                          "options":  [
+                                          "Chlorine (3.0)",
+                                          "Iodine (2.5)",
+                                          "Both attract equally",
+                                          "Neither attracts electrons"
+                                      ],
+                          "correctAnswer":  "Chlorine (3.0)"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "In Group 1 (Li 1.0, Na 0.9, K 0.8, Rb 0.8, Cs 0.7), which attracts bonded electrons more strongly: lithium (1.0) or cesium (0.7)?",
+                          "options":  [
+                                          "Lithium (1.0)",
+                                          "Cesium (0.7)",
+                                          "Both attract equally",
+                                          "Both have value 0.8"
+                                      ],
+                          "correctAnswer":  "Lithium (1.0)"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Which pair shows the expected increase in electronegativity across Period 3?",
+                          "options":  [
+                                          "Sodium (0.9) to chlorine (3.0)",
+                                          "Chlorine (3.0) to sodium (0.9)",
+                                          "Sulfur (2.5) to aluminum (1.5)",
+                                          "Phosphorus (2.1) to magnesium (1.2)"
+                                      ],
+                          "correctAnswer":  "Sodium (0.9) to chlorine (3.0)"
+                      },
+                      {
+                          "id":  16,
+                          "anki":  true,
+                          "question":  "Why does electronegativity generally increase across a period from left to right?",
+                          "options":  [
+                                          "Smaller atomic radius increases nucleus attraction",
+                                          "Larger atomic radius increases nucleus attraction",
+                                          "Fewer neutrons increase bonded-electron attraction",
+                                          "Fewer protons increase bonded-electron attraction"
+                                      ],
+                          "correctAnswer":  "Smaller atomic radius increases nucleus attraction"
+                      },
+                      {
+                          "id":  17,
+                          "anki":  true,
+                          "question":  "Why do electronegativity values decrease down a group?",
+                          "options":  [
+                                          "Larger atomic radii reduce attraction",
+                                          "Smaller atomic radii reduce attraction",
+                                          "Lower atomic mass reduces attraction",
+                                          "Fewer electron shells reduce attraction"
+                                      ],
+                          "correctAnswer":  "Larger atomic radii reduce attraction"
+                      },
+                      {
+                          "id":  18,
+                          "anki":  true,
+                          "question":  "Comparing aluminum (1.5) and silicon (1.8) in Period 3, which has the higher electronegativity?",
+                          "options":  [
+                                          "Silicon (1.8)",
+                                          "Aluminum (1.5)",
+                                          "Both are 1.5",
+                                          "Both are 1.8"
+                                      ],
+                          "correctAnswer":  "Silicon (1.8)"
+                      },
+                      {
+                          "id":  19,
+                          "anki":  true,
+                          "question":  "Comparing nitrogen (3.0) and oxygen (3.5) in Period 2, which attracts bonded electrons more strongly?",
+                          "options":  [
+                                          "Oxygen (3.5)",
+                                          "Nitrogen (3.0)",
+                                          "Both are equal",
+                                          "Nitrogen (3.5)"
+                                      ],
+                          "correctAnswer":  "Oxygen (3.5)"
+                      },
+                      {
+                          "id":  20,
+                          "anki":  true,
+                          "question":  "Comparing beryllium (1.5) and boron (2.0) in Period 2, which has the greater electronegativity?",
+                          "options":  [
+                                          "Boron (2.0)",
+                                          "Beryllium (1.5)",
+                                          "Both are 1.5",
+                                          "Both are 2.0"
+                                      ],
+                          "correctAnswer":  "Boron (2.0)"
+                      },
+                      {
+                          "id":  21,
+                          "anki":  true,
+                          "question":  "Which comparison correctly matches the Group 17 trend (F 4.0, Cl 3.0, Br 2.8, I 2.5, At 2.2)?",
+                          "options":  [
+                                          "Fluorine attracts bonded electrons more than bromine",
+                                          "Bromine attracts bonded electrons more than fluorine",
+                                          "Iodine attracts bonded electrons more than chlorine",
+                                          "Astatine attracts bonded electrons more than chlorine"
+                                      ],
+                          "correctAnswer":  "Fluorine attracts bonded electrons more than bromine"
+                      },
+                      {
+                          "id":  22,
+                          "anki":  true,
+                          "question":  "Which element has the stronger attraction for bonded electrons: phosphorus (2.1) or sulfur (2.5)?",
+                          "options":  [
+                                          "Sulfur (2.5)",
+                                          "Phosphorus (2.1)",
+                                          "Both are equal",
+                                          "Both are 2.1"
+                                      ],
+                          "correctAnswer":  "Sulfur (2.5)"
+                      },
+                      {
+                          "id":  23,
+                          "anki":  true,
+                          "question":  "Comparing sodium (0.9) and potassium (0.8), which has the lower electronegativity and why is this expected down Group 1?",
+                          "options":  [
+                                          "Potassium (0.8), because values decrease down Group 1",
+                                          "Sodium (0.9), because values decrease down Group 1",
+                                          "Potassium (0.8), because values increase down Group 1",
+                                          "Sodium (0.9), because values increase down Group 1"
+                                      ],
+                          "correctAnswer":  "Potassium (0.8), because values decrease down Group 1"
+                      },
+                      {
+                          "id":  24,
+                          "anki":  true,
+                          "question":  "Which statement about electron affinity is most accurate in this context?",
+                          "options":  [
+                                          "Energy change when a gaseous atom gains an electron",
+                                          "Attraction an atom has for a bonded electron pair",
+                                          "Distance from nucleus to the outermost electron shell",
+                                          "Number of valence electrons in the outermost shell"
+                                      ],
+                          "correctAnswer":  "Energy change when a gaseous atom gains an electron"
+                      },
+                      {
+                          "id":  25,
+                          "anki":  true,
+                          "question":  "Which element in Period 3 (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0) is most electronegative?",
+                          "options":  [
+                                          "Chlorine (3.0)",
+                                          "Sodium (0.9)",
+                                          "Silicon (1.8)",
+                                          "Phosphorus (2.1)"
+                                      ],
+                          "correctAnswer":  "Chlorine (3.0)"
+                      },
+                      {
+                          "id":  26,
+                          "anki":  true,
+                          "question":  "Which element in Group 1 (Li 1.0, Na 0.9, K 0.8, Rb 0.8, Cs 0.7) is least electronegative?",
+                          "options":  [
+                                          "Cesium (0.7)",
+                                          "Lithium (1.0)",
+                                          "Sodium (0.9)",
+                                          "Potassium (0.8)"
+                                      ],
+                          "correctAnswer":  "Cesium (0.7)"
+                      },
+                      {
+                          "id":  27,
+                          "anki":  true,
+                          "question":  "A student compares carbon (2.5) and nitrogen (3.0). Which conclusion is correct?",
+                          "options":  [
+                                          "Nitrogen attracts bonded electrons more strongly",
+                                          "Carbon attracts bonded electrons more strongly",
+                                          "Both attract bonded electrons with equal strength",
+                                          "Neither atom attracts bonded electrons in bonds"
+                                      ],
+                          "correctAnswer":  "Nitrogen attracts bonded electrons more strongly"
+                      },
+                      {
+                          "id":  28,
+                          "anki":  true,
+                          "question":  "Which pair of elements is ordered from lower to higher electronegativity?",
+                          "options":  [
+                                          "Mg (1.2) to S (2.5)",
+                                          "Cl (3.0) to Na (0.9)",
+                                          "F (4.0) to Li (1.0)",
+                                          "O (3.5) to Be (1.5)"
+                                      ],
+                          "correctAnswer":  "Mg (1.2) to S (2.5)"
+                      },
+                      {
+                          "id":  29,
+                          "anki":  true,
+                          "question":  "How does fluorine (4.0) compare with chlorine (3.0), and what trend does this show?",
+                          "options":  [
+                                          "Fluorine is higher, showing decrease down Group 17",
+                                          "Chlorine is higher, showing increase down Group 17",
+                                          "They are equal, showing no change down Group 17",
+                                          "Fluorine is lower, showing increase down Group 17"
+                                      ],
+                          "correctAnswer":  "Fluorine is higher, showing decrease down Group 17"
+                      },
+                      {
+                          "id":  30,
+                          "anki":  true,
+                          "question":  "Which statement uses the table values correctly?",
+                          "options":  [
+                                          "Across Period 2, values rise from Li (1.0) to F (4.0)",
+                                          "Across Period 2, values fall from Li (1.0) to F (4.0)",
+                                          "Across Period 3, values fall from Na (0.9) to Cl (3.0)",
+                                          "Down Group 1, values rise from Li (1.0) to Cs (0.7)"
+                                      ],
+                          "correctAnswer":  "Across Period 2, values rise from Li (1.0) to F (4.0)"
+                      }
+                  ]
+}

@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Metallic Character (Easy)",
+  "description": "Basic ideas of metallic character, including its definition, periodic trends, and locations of metals, nonmetals, and metalloids.",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "metallic-character",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Metallic character refers to which kind of chemical properties?",
+      "options": [
+        "Properties linked to losing electrons",
+        "Properties linked to gaining protons",
+        "Properties linked to sharing nuclei",
+        "Properties linked to forming neutrons"
+      ],
+      "correctAnswer": "Properties linked to losing electrons"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "What happens to metallic character as you move from left to right across a period?",
+      "options": [
+        "It decreases",
+        "It increases",
+        "It stays the same",
+        "It becomes random"
+      ],
+      "correctAnswer": "It decreases"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "What happens to metallic character as you move down a group in the periodic table?",
+      "options": [
+        "It increases",
+        "It decreases",
+        "It stays constant",
+        "It disappears"
+      ],
+      "correctAnswer": "It increases"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "In which region of the periodic table are metals mainly located?",
+      "options": [
+        "On the left and center",
+        "Only on the far right",
+        "Only along the zigzag line",
+        "Only in the top row"
+      ],
+      "correctAnswer": "On the left and center"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "In which region of the periodic table are most nonmetals located?",
+      "options": [
+        "On the upper right side",
+        "In the lower left corner",
+        "In the middle block only",
+        "Along the bottom two rows"
+      ],
+      "correctAnswer": "On the upper right side"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which element is an example of a metalloid?",
+      "options": [
+        "Silicon",
+        "Sodium",
+        "Chlorine",
+        "Argon"
+      ],
+      "correctAnswer": "Silicon"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which element is classified as a metalloid in the periodic table?",
+      "options": [
+        "Boron",
+        "Calcium",
+        "Oxygen",
+        "Neon"
+      ],
+      "correctAnswer": "Boron"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which element is a metalloid example given in chemistry?",
+      "options": [
+        "Germanium",
+        "Potassium",
+        "Fluorine",
+        "Helium"
+      ],
+      "correctAnswer": "Germanium"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Elements in Group 1 (IA) of the periodic table are generally classified as what?",
+      "options": [
+        "Metals",
+        "Nonmetals",
+        "Metalloids",
+        "Noble gases"
+      ],
+      "correctAnswer": "Metals"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Elements in Group 2 (IIA) of the periodic table are generally classified as what?",
+      "options": [
+        "Metals",
+        "Nonmetals",
+        "Metalloids",
+        "Halogens"
+      ],
+      "correctAnswer": "Metals"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Elements in Group 17 (VIIA) are generally classified as which type?",
+      "options": [
+        "Nonmetals",
+        "Metals",
+        "Metalloids",
+        "Alkali metals"
+      ],
+      "correctAnswer": "Nonmetals"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which group contains the least reactive elements?",
+      "options": [
+        "Group 18 (VIIIA)",
+        "Group 17 (VIIA)",
+        "Group 10 (VIIIB)",
+        "Group 1 (IA) only"
+      ],
+      "correctAnswer": "Group 18 (VIIIA)"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A metalloid is best described as an element with properties that are what?",
+      "options": [
+        "Between metals and nonmetals",
+        "Exactly like the noble gases",
+        "Only metallic in character",
+        "Only nonmetallic in character"
+      ],
+      "correctAnswer": "Between metals and nonmetals"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Across a period from left to right, atoms more readily do what instead of losing electrons?",
+      "options": [
+        "Accept electrons to fill shell",
+        "Lose protons to fill the shell",
+        "Gain neutrons to fill the shell",
+        "Split nuclei to fill the shell"
+      ],
+      "correctAnswer": "Accept electrons to fill shell"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Metallic character is associated with an element's tendency to do what?",
+      "options": [
+        "Lose electrons",
+        "Gain electrons",
+        "Keep all electrons",
+        "Share protons"
+      ],
+      "correctAnswer": "Lose electrons"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Which statement compares metallic character across a period correctly?",
+      "options": [
+        "Left-side elements are more metallic",
+        "Right-side elements are more metallic",
+        "Middle elements are least metallic",
+        "All elements are equally metallic"
+      ],
+      "correctAnswer": "Left-side elements are more metallic"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Which statement compares metallic character down a group correctly?",
+      "options": [
+        "Lower elements are more metallic",
+        "Upper elements are more metallic",
+        "All elements are equally metallic",
+        "Metallic character vanishes downward"
+      ],
+      "correctAnswer": "Lower elements are more metallic"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Which of these elements is a metal found in Group 1 (IA)?",
+      "options": [
+        "Sodium",
+        "Chlorine",
+        "Neon",
+        "Silicon"
+      ],
+      "correctAnswer": "Sodium"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Which of these elements is a metal found in Group 2 (IIA)?",
+      "options": [
+        "Magnesium",
+        "Fluorine",
+        "Argon gas",
+        "Boron atom"
+      ],
+      "correctAnswer": "Magnesium"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Which of these elements is a nonmetal found in Group 17 (VIIA)?",
+      "options": [
+        "Chlorine",
+        "Calcium",
+        "Sodium",
+        "Aluminum"
+      ],
+      "correctAnswer": "Chlorine"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Which group is known for containing noble gases with very low reactivity?",
+      "options": [
+        "Group 18 (VIIIA)",
+        "Group 17 (VII-A)",
+        "Group 12 (IIB)",
+        "Group 11 (IB)"
+      ],
+      "correctAnswer": "Group 18 (VIIIA)"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "As atomic radius increases down a group, what happens to the ease of losing electrons?",
+      "options": [
+        "Electrons become easier to lose",
+        "Electrons become harder to lose",
+        "Electrons cannot be lost",
+        "Electrons turn into protons"
+      ],
+      "correctAnswer": "Electrons become easier to lose"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Why do atoms on the right side of a period show lower metallic character?",
+      "options": [
+        "They readily accept electrons",
+        "They readily lose electrons",
+        "They lack valence electrons",
+        "They have much larger atomic radii"
+      ],
+      "correctAnswer": "They readily accept electrons"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Which category includes elements like boron, silicon, and germanium?",
+      "options": [
+        "Metalloids",
+        "Alkali metals",
+        "Halogens",
+        "Noble gases"
+      ],
+      "correctAnswer": "Metalloids"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Which trend describes metallic character in the periodic table?",
+      "options": [
+        "Decreases across, increases down",
+        "Increases across, decreases down",
+        "Decreases across, decreases down",
+        "Increases across, increases down"
+      ],
+      "correctAnswer": "Decreases across, increases down"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Which element would be expected to show stronger metallic character, sodium or chlorine?",
+      "options": [
+        "Sodium",
+        "Chlorine",
+        "Both are equal",
+        "Neither is metallic"
+      ],
+      "correctAnswer": "Sodium"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Which element would be expected to show weaker metallic character, magnesium or sulfur?",
+      "options": [
+        "Sulfur",
+        "Magnesium",
+        "Both are equal",
+        "Neither is metallic"
+      ],
+      "correctAnswer": "Sulfur"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Which statement about Group 18 elements is correct?",
+      "options": [
+        "They are least reactive elements",
+        "They are most metallic elements",
+        "They are all metalloid elements",
+        "They are all halogen family gases"
+      ],
+      "correctAnswer": "They are least reactive elements"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Which property is most directly used to define metallic character?",
+      "options": [
+        "Ability to lose electrons",
+        "Ability to emit light",
+        "Ability to melt quickly",
+        "Ability to dissolve in water"
+      ],
+      "correctAnswer": "Ability to lose electrons"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Where would you expect to find elements with the strongest metallic character in a period?",
+      "options": [
+        "Near the left side",
+        "Near the right side",
+        "Only at the staircase",
+        "Only in Group 18"
+      ],
+      "correctAnswer": "Near the left side"
+    }
+  ]
+}

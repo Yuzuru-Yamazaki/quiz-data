@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Metallic Character (Medium)",
+  "description": "Explanation of metallic character trends using atomic radius, nuclear attraction, ionization energy, and periodic position.",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "metallic-character",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Why does metallic character decrease from left to right across a period?",
+      "options": [
+        "Atoms accept electrons more readily",
+        "Atoms lose electrons much more readily",
+        "Atomic radius becomes much larger now",
+        "Valence shells become less occupied"
+      ],
+      "correctAnswer": "Atoms accept electrons more readily"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why does metallic character increase down a group?",
+      "options": [
+        "Valence electrons are farther away",
+        "Valence electrons are closer inside",
+        "Atoms gain protons in valence shell",
+        "Atoms have fewer occupied levels"
+      ],
+      "correctAnswer": "Valence electrons are farther away"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "How does increasing atomic radius down a group affect metallic character?",
+      "options": [
+        "It makes electron loss easier",
+        "It makes electron loss harder",
+        "It prevents cation formation",
+        "It reduces metallic behavior"
+      ],
+      "correctAnswer": "It makes electron loss easier"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "An element with low ionization energy is most likely to show what behavior?",
+      "options": [
+        "Lose electrons and form cations",
+        "Gain electrons and form anions",
+        "Keep electrons and form no ions",
+        "Share neutrons and form molecules"
+      ],
+      "correctAnswer": "Lose electrons and form cations"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which pair correctly relates metallic character and ionization energy?",
+      "options": [
+        "High metallic character, low ionization energy",
+        "High metallic character, high ionization energy",
+        "Low metallic character, low ionization energy",
+        "Low metallic character, zero ionization energy"
+      ],
+      "correctAnswer": "High metallic character, low ionization energy"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which element is more metallic: potassium (K) or calcium (Ca) in the same period?",
+      "options": [
+        "Potassium (K)",
+        "Calcium (Ca)",
+        "They are equal",
+        "Neither is metallic"
+      ],
+      "correctAnswer": "Potassium (K)"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which element is more metallic: lithium (Li) or sodium (Na) in Group 1?",
+      "options": [
+        "Sodium (Na)",
+        "Lithium (Li)",
+        "They are equal",
+        "Neither is metallic"
+      ],
+      "correctAnswer": "Sodium (Na)"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which element is less metallic: carbon (C) or nitrogen (N) in Period 2?",
+      "options": [
+        "Nitrogen (N)",
+        "Carbon (C)",
+        "They are equal",
+        "Both are metals"
+      ],
+      "correctAnswer": "Nitrogen (N)"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "An element in Period 3, Group 2 is most likely classified as what?",
+      "options": [
+        "A metal",
+        "A nonmetal",
+        "A metalloid",
+        "A noble gas"
+      ],
+      "correctAnswer": "A metal"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "An element in Period 2, Group 17 is most likely classified as what?",
+      "options": [
+        "A nonmetal",
+        "A metal",
+        "A metalloid",
+        "An alkali metal"
+      ],
+      "correctAnswer": "A nonmetal"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "An element with valence configuration ns2 is most likely found in which group?",
+      "options": [
+        "Group 2 (IIA)",
+        "Group 17 (VIIA)",
+        "Group 18 (VIIIA)",
+        "Group 13 (IIIA)"
+      ],
+      "correctAnswer": "Group 2 (IIA)"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "An element with valence configuration ns2p5 belongs to which group?",
+      "options": [
+        "Group 17 (VIIA)",
+        "Group 2 (IIA)",
+        "Group 15 (VA)",
+        "Group 18 (VIIIA)"
+      ],
+      "correctAnswer": "Group 17 (VIIA)"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which element is more likely to form a cation readily: magnesium (Mg) or sulfur (S)?",
+      "options": [
+        "Magnesium (Mg)",
+        "Sulfur (S)",
+        "Both equally",
+        "Neither element"
+      ],
+      "correctAnswer": "Magnesium (Mg)"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Which element is more likely to accept an electron: chlorine (Cl) or sodium (Na)?",
+      "options": [
+        "Chlorine (Cl)",
+        "Sodium (Na)",
+        "Both equally",
+        "Neither element"
+      ],
+      "correctAnswer": "Chlorine (Cl)"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "How does weaker attraction between nucleus and valence electrons affect metallic character?",
+      "options": [
+        "It increases metallic character",
+        "It decreases metallic character",
+        "It eliminates metallic character",
+        "It has no effect on it"
+      ],
+      "correctAnswer": "It increases metallic character"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Which comparison is correct for metallic character in Period 3?",
+      "options": [
+        "Aluminum is more metallic than sulfur",
+        "Sulfur is more metallic than aluminum",
+        "Both have equal metallic character",
+        "Neither shows metallic character"
+      ],
+      "correctAnswer": "Aluminum is more metallic than sulfur"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Which comparison is correct for metallic character in Group 2?",
+      "options": [
+        "Barium is more metallic than beryllium",
+        "Beryllium is more metallic than barium",
+        "Both have equal metallic character",
+        "Neither shows metallic character"
+      ],
+      "correctAnswer": "Barium is more metallic than beryllium"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "An atom with valence electrons strongly attracted to the nucleus will likely have what metallic character?",
+      "options": [
+        "Lower metallic character",
+        "Higher metallic character",
+        "No relation to attraction",
+        "Maximum metallic character"
+      ],
+      "correctAnswer": "Lower metallic character"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Which statement best explains why metals form cations?",
+      "options": [
+        "They lose valence electrons easily",
+        "They gain valence electrons strongly",
+        "They hold valence electrons tightly",
+        "They convert electrons to neutrons"
+      ],
+      "correctAnswer": "They lose valence electrons easily"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Which element is more metallic: silicon (Si) or phosphorus (P) in Period 3?",
+      "options": [
+        "Silicon (Si)",
+        "Phosphorus (P)",
+        "They are equal",
+        "Neither is metallic"
+      ],
+      "correctAnswer": "Silicon (Si)"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "An element located on the far left of a period is expected to have what ionization energy?",
+      "options": [
+        "Relatively low ionization energy",
+        "Relatively high ionization energy",
+        "No measurable ionization energy",
+        "Ionization energy equal to zero always"
+      ],
+      "correctAnswer": "Relatively low ionization energy"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Which element is more metallic: fluorine (F) or iodine (I) in Group 17?",
+      "options": [
+        "Iodine (I)",
+        "Fluorine (F)",
+        "They are equal",
+        "Neither is nonmetallic"
+      ],
+      "correctAnswer": "Iodine (I)"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "A Period 3 element with configuration [Ne]3s2 3p5 is best classified as what?",
+      "options": [
+        "A nonmetal in Group 17",
+        "A metal in Group 2",
+        "A metalloid in Group 14",
+        "A noble gas in Group 18"
+      ],
+      "correctAnswer": "A nonmetal in Group 17"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Which change across a period helps explain decreasing metallic character?",
+      "options": [
+        "Greater tendency to accept electrons",
+        "Greater tendency to lose electrons",
+        "Larger distance to valence electrons",
+        "Lower attraction for valence electrons"
+      ],
+      "correctAnswer": "Greater tendency to accept electrons"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Which element would more readily lose its valence electron: cesium (Cs) or lithium (Li)?",
+      "options": [
+        "Cesium (Cs)",
+        "Lithium (Li)",
+        "Both equally",
+        "Neither element"
+      ],
+      "correctAnswer": "Cesium (Cs)"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "An element with electron configuration [Ne]3s2 3p1 is most likely to do what?",
+      "options": [
+        "Lose electrons and act metallic",
+        "Gain electrons and act nonmetallic",
+        "Remain inert like noble gases",
+        "Form anions more readily"
+      ],
+      "correctAnswer": "Lose electrons and act metallic"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Which factor most directly opposes easy loss of valence electrons?",
+      "options": [
+        "Strong nuclear attraction",
+        "Large distance from nucleus",
+        "Low ionization energy value",
+        "Large atomic radius in atom"
+      ],
+      "correctAnswer": "Strong nuclear attraction"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Which element is less metallic: oxygen (O) or selenium (Se) in Group 16?",
+      "options": [
+        "Oxygen (O)",
+        "Selenium (Se)",
+        "They are equal",
+        "Both are metals"
+      ],
+      "correctAnswer": "Oxygen (O)"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "If an atom has high ionization energy, what does that suggest about its metallic character?",
+      "options": [
+        "Metallic character is relatively low",
+        "Metallic character is relatively high",
+        "Metallic character must be maximum",
+        "Metallic character is unaffected"
+      ],
+      "correctAnswer": "Metallic character is relatively low"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Which position describes an element most likely to be a metal with strong metallic character?",
+      "options": [
+        "Lower left of the periodic table",
+        "Upper right of the periodic table",
+        "Along the metalloid staircase only",
+        "In Group 18 near the top"
+      ],
+      "correctAnswer": "Lower left of the periodic table"
+    }
+  ]
+}

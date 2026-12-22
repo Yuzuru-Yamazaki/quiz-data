@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Electron Affinity (Hard)",
+  "description": "Exceptions to electron-affinity trends, half-filled subshell effects, chlorine as the most negative case, noble-gas anions, and multi-step value problems",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "electron-affinity",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Silicon has EA = -134 kJ/mol while phosphorus has EA = -72 kJ/mol. The main reason is that phosphorus:",
+      "options": [
+        "has a stable half-filled 3p3 subshell",
+        "has a stable fully filled 3p6 subshell",
+        "has a smaller nuclear charge than silicon",
+        "has an empty 3p subshell after adding"
+      ],
+      "correctAnswer": "has a stable half-filled 3p3 subshell"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Given Si EA = -134 kJ/mol and P EA = -72 kJ/mol, which atom releases more energy when gaining an electron?",
+      "options": [
+        "silicon",
+        "phosphorus",
+        "both equally",
+        "neither atom"
+      ],
+      "correctAnswer": "silicon"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Group IIA elements have less negative EA than the preceding Group IA element because:",
+      "options": [
+        "their ns subshell is full",
+        "their ns subshell is empty",
+        "their np subshell is full",
+        "their d subshell is full"
+      ],
+      "correctAnswer": "their ns subshell is full"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Group VA elements show less negative EA than the preceding Group IVA element because:",
+      "options": [
+        "the p3 half-filled subshell is stable",
+        "the p6 completely filled subshell is stable",
+        "the s2 subshell is unstable",
+        "the d5 subshell is stable"
+      ],
+      "correctAnswer": "the p3 half-filled subshell is stable"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Oxygen has EA1 = -141 kJ/mol and EA2 = +744 kJ/mol. The net energy to form O2- from O(g) is:",
+      "options": [
+        "+603 kJ/mol",
+        "-603 kJ/mol",
+        "+885 kJ/mol",
+        "-885 kJ/mol"
+      ],
+      "correctAnswer": "+603 kJ/mol"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Among the main-group elements, the most negative first electron affinity belongs to:",
+      "options": [
+        "chlorine",
+        "fluorine",
+        "oxygen",
+        "nitrogen"
+      ],
+      "correctAnswer": "chlorine"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Chlorine has EA = -349 kJ/mol and fluorine has EA = -328 kJ/mol. Chlorine's more negative value is explained by:",
+      "options": [
+        "less electron-electron repulsion in its 3p",
+        "more electron-electron repulsion in its 3p",
+        "a smaller atomic radius than fluorine",
+        "a lower nuclear charge than fluorine"
+      ],
+      "correctAnswer": "less electron-electron repulsion in its 3p"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Noble-gas atoms have positive estimated electron affinities because their added electron:",
+      "options": [
+        "enters the s level of the next principal shell",
+        "enters the p level of the current principal shell",
+        "pairs within a half-filled p subshell",
+        "fills a partly filled valence p"
+      ],
+      "correctAnswer": "enters the s level of the next principal shell"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Here EN means electronegativity. Which statement distinguishes electron affinity from electronegativity?",
+      "options": [
+        "EA is an energy change; EN attracts bond electrons",
+        "EA attracts bond electrons; EN is an energy change",
+        "EA and EN describe the same exact property",
+        "EA applies only to bonded atoms in molecules"
+      ],
+      "correctAnswer": "EA is an energy change; EN attracts bond electrons"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Oxygen has EA1 = -141 kJ/mol and EA2 = +744 kJ/mol. Which ion forms more readily from gaseous O?",
+      "options": [
+        "O-, because its formation releases energy",
+        "O2-, because its formation releases energy",
+        "O2-, because both steps are exothermic",
+        "O-, because both steps are endothermic"
+      ],
+      "correctAnswer": "O-, because its formation releases energy"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Chlorine EA = -349 kJ/mol; oxygen EA = -141 kJ/mol. Which anion forms more readily from the gaseous atom?",
+      "options": [
+        "Cl-, since more energy is released",
+        "O-, since more energy is released",
+        "O-, since its EA is less negative",
+        "Cl-, since its EA is less negative"
+      ],
+      "correctAnswer": "Cl-, since more energy is released"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Given EA(Si) = -134 kJ/mol and EA(P) = -72 kJ/mol, adding an electron is more favourable for:",
+      "options": [
+        "silicon, by about 62 kJ/mol",
+        "phosphorus, by about 62 kJ/mol",
+        "silicon, by about 206 kJ/mol",
+        "phosphorus, by about 206 kJ/mol"
+      ],
+      "correctAnswer": "silicon, by about 62 kJ/mol"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Which pair correctly gives the sublevel entered by an added electron?",
+      "options": [
+        "IIA: np; VIIIA: s of next principal level",
+        "IIA: ns; VIIIA: p of next principal level",
+        "IIA: np; VIIIA: p of same principal level",
+        "IIA: ns; VIIIA: s of same principal level"
+      ],
+      "correctAnswer": "IIA: np; VIIIA: s of next principal level"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Nitrogen has a less negative EA than carbon because nitrogen:",
+      "options": [
+        "has a half-filled 2p3 subshell",
+        "has a fully filled 2p6 subshell",
+        "has an empty 2p subshell",
+        "has a half-filled 2s2 subshell"
+      ],
+      "correctAnswer": "has a half-filled 2p3 subshell"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Oxygen's EA1 is -141 kJ/mol but EA2 is +744 kJ/mol. The positive EA2 arises because:",
+      "options": [
+        "an electron is added to O- against repulsion",
+        "an electron is added to neutral O with attraction",
+        "an electron is removed from O- easily",
+        "an electron is added to O+ with ease"
+      ],
+      "correctAnswer": "an electron is added to O- against repulsion"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Which main-group element attains the most negative EA value, about -349 kJ/mol?",
+      "options": [
+        "chlorine",
+        "fluorine",
+        "bromine",
+        "iodine"
+      ],
+      "correctAnswer": "chlorine"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Fluorine is assigned 4.0 on the Pauling scale, yet chlorine has the more negative EA. This shows that:",
+      "options": [
+        "electronegativity and EA are different properties",
+        "electronegativity and EA are exactly identical values",
+        "EA applies only to bonded atoms in compounds",
+        "electronegativity applies to isolated gaseous atoms"
+      ],
+      "correctAnswer": "electronegativity and EA are different properties"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "The positive electron affinities reported for noble gases are estimates because their anions:",
+      "options": [
+        "are unstable and do not persist",
+        "are stable and easily isolated",
+        "form readily in the gas phase",
+        "are strongly bound negative ions"
+      ],
+      "correctAnswer": "are unstable and do not persist"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "For an alkaline earth metal, the added electron must enter the higher np level, so EA is:",
+      "options": [
+        "small or slightly positive",
+        "large and strongly negative",
+        "exactly zero for all cases",
+        "always the most negative"
+      ],
+      "correctAnswer": "small or slightly positive"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Comparing carbon and nitrogen, which element shows the smaller (less negative) electron affinity?",
+      "options": [
+        "nitrogen, owing to its p3 stability",
+        "carbon, owing to its p3 stability",
+        "nitrogen, owing to its p2 stability",
+        "carbon, owing to its p2 stability"
+      ],
+      "correctAnswer": "nitrogen, owing to its p3 stability"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Comparing lithium and beryllium, the element with the less negative EA is:",
+      "options": [
+        "beryllium, with a filled 2s subshell",
+        "lithium, with a filled 2s subshell",
+        "beryllium, with an empty 2p subshell",
+        "lithium, with an empty 2p subshell"
+      ],
+      "correctAnswer": "beryllium, with a filled 2s subshell"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "If EA1 = -141 and EA2 = +744 kJ/mol, the overall formation of O2- from O(g) is:",
+      "options": [
+        "endothermic by 603 kJ/mol",
+        "exothermic by 603 kJ/mol",
+        "endothermic by 885 kJ/mol",
+        "exothermic by 885 kJ/mol"
+      ],
+      "correctAnswer": "endothermic by 603 kJ/mol"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Given O has EA1 = -141 and EA2 = +744 kJ/mol, which statement about anion stability is supported?",
+      "options": [
+        "O- forms more readily than O2-",
+        "O2- forms more readily than O-",
+        "both ions form equally readily",
+        "neither ion can ever form"
+      ],
+      "correctAnswer": "O- forms more readily than O2-"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "When a question asks for the most negative EA, it is asking for the element that:",
+      "options": [
+        "releases the most energy on adding e-",
+        "absorbs the most energy on adding e-",
+        "releases the least energy on adding e-",
+        "absorbs the least energy on adding e-"
+      ],
+      "correctAnswer": "releases the most energy on adding e-"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Between Groups VIA and VIIA, which generally shows the more negative electron affinity?",
+      "options": [
+        "Group VIIA, the halogens",
+        "Group VIA, the chalcogens",
+        "both groups are identical",
+        "neither group is negative"
+      ],
+      "correctAnswer": "Group VIIA, the halogens"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "The halogens have very negative EA, but Group VA elements are less negative than Group IVA because:",
+      "options": [
+        "half-filled p3 resists pairing",
+        "half-filled p3 favours pairing",
+        "filled p6 resists pairing",
+        "empty p3 favours pairing"
+      ],
+      "correctAnswer": "half-filled p3 resists pairing"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "A noble-gas anion is unstable mainly because the extra electron occupies:",
+      "options": [
+        "a far s orbital of the next level",
+        "a close p orbital of the same level",
+        "the filled p orbital of its level",
+        "the s orbital of its own level"
+      ],
+      "correctAnswer": "a far s orbital of the next level"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Electronegativity differs from electron affinity in that electronegativity:",
+      "options": [
+        "describes attraction for electrons in a bond",
+        "describes energy released adding an electron",
+        "is measured only for gaseous atoms",
+        "is reported in kilojoules per mole"
+      ],
+      "correctAnswer": "describes attraction for electrons in a bond"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Given EA(S) = -200 kJ/mol and EA(Cl) = -349 kJ/mol, which anion forms more readily from the gaseous atom?",
+      "options": [
+        "Cl-, releasing 349 kJ/mol",
+        "S-, releasing 200 kJ/mol",
+        "S-, releasing 349 kJ/mol",
+        "Cl-, releasing 200 kJ/mol"
+      ],
+      "correctAnswer": "Cl-, releasing 349 kJ/mol"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Given EA(F) = -328, EA(Cl) = -349, EA(O) = -141 and EA(S) = -200 kJ/mol, which anion forms most readily?",
+      "options": [
+        "Cl-, with the most negative EA",
+        "F-, which has the most negative EA",
+        "S-, with the most negative EA",
+        "O-, with the most negative EA"
+      ],
+      "correctAnswer": "Cl-, with the most negative EA"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+    "title":  "1.8.3 Electronegativity (Hard)",
+    "description":  "Numerical and exam-style electronegativity questions using all provided Period 2, Period 3, Group 1, and Group 17 values.",
+    "folder":  "School/Grade 11/Chemistry/Unit 1",
+    "field":  "natural",
+    "anki":  true,
+    "difficulty":  "hard",
+    "tags":  [
+                 "chemistry",
+                 "grade11",
+                 "unit1",
+                 "electronegativity",
+                 "hard"
+             ],
+    "questions":  [
+                      {
+                          "id":  1,
+                          "anki":  true,
+                          "question":  "Using Period 2 values (Li 1.0, Be 1.5, B 2.0, C 2.5, N 3.0, O 3.5, F 4.0), what is the electronegativity difference between F and Li?",
+                          "options":  [
+                                          "3.0",
+                                          "2.5",
+                                          "2.0",
+                                          "1.0"
+                                      ],
+                          "correctAnswer":  "3.0"
+                      },
+                      {
+                          "id":  2,
+                          "anki":  true,
+                          "question":  "Using Period 2 values (Li 1.0, Be 1.5, B 2.0, C 2.5, N 3.0, O 3.5, F 4.0), which element has electronegativity 2.0?",
+                          "options":  [
+                                          "Boron",
+                                          "Beryllium",
+                                          "Carbon",
+                                          "Nitrogen"
+                                      ],
+                          "correctAnswer":  "Boron"
+                      },
+                      {
+                          "id":  3,
+                          "anki":  true,
+                          "question":  "Using Period 2 values (Li 1.0, Be 1.5, B 2.0, C 2.5, N 3.0, O 3.5, F 4.0), which element is the least electronegative in this period?",
+                          "options":  [
+                                          "Lithium (1.0)",
+                                          "Beryllium (1.5)",
+                                          "Carbon (2.5)",
+                                          "Fluorine (4.0)"
+                                      ],
+                          "correctAnswer":  "Lithium (1.0)"
+                      },
+                      {
+                          "id":  4,
+                          "anki":  true,
+                          "question":  "Using Period 3 values (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0), what is the electronegativity difference between Cl and Na?",
+                          "options":  [
+                                          "2.1",
+                                          "1.8",
+                                          "2.5",
+                                          "1.1"
+                                      ],
+                          "correctAnswer":  "2.1"
+                      },
+                      {
+                          "id":  5,
+                          "anki":  true,
+                          "question":  "Using Period 3 values (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0), which element has electronegativity 1.8?",
+                          "options":  [
+                                          "Silicon",
+                                          "Aluminum",
+                                          "Phosphorus",
+                                          "Magnesium"
+                                      ],
+                          "correctAnswer":  "Silicon"
+                      },
+                      {
+                          "id":  6,
+                          "anki":  true,
+                          "question":  "Using Period 3 values (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0), which element is the most electronegative in this period?",
+                          "options":  [
+                                          "Chlorine (3.0)",
+                                          "Sulfur (2.5)",
+                                          "Phosphorus (2.1)",
+                                          "Sodium (0.9)"
+                                      ],
+                          "correctAnswer":  "Chlorine (3.0)"
+                      },
+                      {
+                          "id":  7,
+                          "anki":  true,
+                          "question":  "Using Group 1 values (Li 1.0, Na 0.9, K 0.8, Rb 0.8, Cs 0.7), which element has the lowest electronegativity?",
+                          "options":  [
+                                          "Cesium (0.7)",
+                                          "Rubidium (0.8)",
+                                          "Sodium (0.9)",
+                                          "Lithium (1.0)"
+                                      ],
+                          "correctAnswer":  "Cesium (0.7)"
+                      },
+                      {
+                          "id":  8,
+                          "anki":  true,
+                          "question":  "Using Group 1 values (Li 1.0, Na 0.9, K 0.8, Rb 0.8, Cs 0.7), what is the electronegativity difference between Li and Cs?",
+                          "options":  [
+                                          "0.3",
+                                          "0.1",
+                                          "0.2",
+                                          "0.4"
+                                      ],
+                          "correctAnswer":  "0.3"
+                      },
+                      {
+                          "id":  9,
+                          "anki":  true,
+                          "question":  "Using Group 17 values (F 4.0, Cl 3.0, Br 2.8, I 2.5, At 2.2), which element has the highest electronegativity?",
+                          "options":  [
+                                          "Fluorine (4.0)",
+                                          "Chlorine (3.0)",
+                                          "Bromine (2.8)",
+                                          "Astatine (2.2)"
+                                      ],
+                          "correctAnswer":  "Fluorine (4.0)"
+                      },
+                      {
+                          "id":  10,
+                          "anki":  true,
+                          "question":  "Using Group 17 values (F 4.0, Cl 3.0, Br 2.8, I 2.5, At 2.2), what is the electronegativity difference between F and At?",
+                          "options":  [
+                                          "1.8",
+                                          "1.2",
+                                          "1.5",
+                                          "2.0"
+                                      ],
+                          "correctAnswer":  "1.8"
+                      },
+                      {
+                          "id":  11,
+                          "anki":  true,
+                          "question":  "Using Group 17 values (F 4.0, Cl 3.0, Br 2.8, I 2.5, At 2.2), which element has electronegativity 2.5?",
+                          "options":  [
+                                          "Iodine",
+                                          "Bromine",
+                                          "Chlorine",
+                                          "Astatine"
+                                      ],
+                          "correctAnswer":  "Iodine"
+                      },
+                      {
+                          "id":  12,
+                          "anki":  true,
+                          "question":  "Using Period 2 values (Li 1.0, Be 1.5, B 2.0, C 2.5, N 3.0, O 3.5, F 4.0), which ranking is from lowest to highest electronegativity?",
+                          "options":  [
+                                          "Li, B, N, F",
+                                          "F, N, B, Li",
+                                          "B, Li, F, N",
+                                          "N, F, Li, B"
+                                      ],
+                          "correctAnswer":  "Li, B, N, F"
+                      },
+                      {
+                          "id":  13,
+                          "anki":  true,
+                          "question":  "Using Period 3 values (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0), which ranking is from highest to lowest electronegativity?",
+                          "options":  [
+                                          "Cl, S, P, Si",
+                                          "Si, P, S, Cl",
+                                          "S, Cl, Si, P",
+                                          "P, Si, Cl, S"
+                                      ],
+                          "correctAnswer":  "Cl, S, P, Si"
+                      },
+                      {
+                          "id":  14,
+                          "anki":  true,
+                          "question":  "Using Group 1 values (Li 1.0, Na 0.9, K 0.8, Rb 0.8, Cs 0.7), which pair has the same electronegativity value?",
+                          "options":  [
+                                          "K and Rb (both 0.8)",
+                                          "Li and Na (both 1.0)",
+                                          "Na and K (both 0.9)",
+                                          "Rb and Cs (both 0.8)"
+                                      ],
+                          "correctAnswer":  "K and Rb (both 0.8)"
+                      },
+                      {
+                          "id":  15,
+                          "anki":  true,
+                          "question":  "Potassium and rubidium both have electronegativity 0.8 in the table. Which explanation best fits the data trend?",
+                          "options":  [
+                                          "Values level off slightly at K and Rb",
+                                          "Values rise sharply at K and Rb level",
+                                          "Values drop to zero at K and Rb level",
+                                          "Values alternate widely at K and Rb"
+                                      ],
+                          "correctAnswer":  "Values level off slightly at K and Rb"
+                      },
+                      {
+                          "id":  16,
+                          "anki":  true,
+                          "question":  "Using Group 17 values (F 4.0, Cl 3.0, Br 2.8, I 2.5, At 2.2), which element is less electronegative than bromine (2.8) but more than astatine (2.2)?",
+                          "options":  [
+                                          "Iodine (2.5)",
+                                          "Chlorine (3.0)",
+                                          "Fluorine (4.0)",
+                                          "Bromine (2.8)"
+                                      ],
+                          "correctAnswer":  "Iodine (2.5)"
+                      },
+                      {
+                          "id":  17,
+                          "anki":  true,
+                          "question":  "Using Period 2 values (Li 1.0, Be 1.5, B 2.0, C 2.5, N 3.0, O 3.5, F 4.0), which element has an electronegativity exactly 1.0 greater than boron?",
+                          "options":  [
+                                          "Nitrogen (3.0)",
+                                          "Carbon (2.5)",
+                                          "Oxygen (3.5)",
+                                          "Fluorine (4.0)"
+                                      ],
+                          "correctAnswer":  "Nitrogen (3.0)"
+                      },
+                      {
+                          "id":  18,
+                          "anki":  true,
+                          "question":  "Using Period 3 values (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0), which element is 0.9 higher than magnesium in electronegativity?",
+                          "options":  [
+                                          "Phosphorus (2.1)",
+                                          "Silicon (1.80)",
+                                          "Sulfur (2.50)",
+                                          "Magnesium (1.20)"
+                                      ],
+                          "correctAnswer":  "Phosphorus (2.1)"
+                      },
+                      {
+                          "id":  19,
+                          "anki":  true,
+                          "question":  "Which element has the higher electronegativity: sodium (0.9, Period 3) or lithium (1.0, Period 2/Group 1)?",
+                          "options":  [
+                                          "Lithium (1.0)",
+                                          "Sodium (0.9)",
+                                          "Both are equal",
+                                          "Neither has a value"
+                                      ],
+                          "correctAnswer":  "Lithium (1.0)"
+                      },
+                      {
+                          "id":  20,
+                          "anki":  true,
+                          "question":  "Which element has the lower electronegativity: chlorine (3.0, Period 3/Group 17) or fluorine (4.0, Period 2/Group 17)?",
+                          "options":  [
+                                          "Chlorine (3.0)",
+                                          "Fluorine (4.0)",
+                                          "Both are equal",
+                                          "Both are 2.2"
+                                      ],
+                          "correctAnswer":  "Chlorine (3.0)"
+                      },
+                      {
+                          "id":  21,
+                          "anki":  true,
+                          "question":  "Using the given values (C 2.5, Mg 1.2, Be 1.5, B 2.0), which element has the lowest electronegativity?",
+                          "options":  [
+                                          "Magnesium",
+                                          "Carbon",
+                                          "Beryllium",
+                                          "Boron"
+                                      ],
+                          "correctAnswer":  "Magnesium"
+                      },
+                      {
+                          "id":  22,
+                          "anki":  true,
+                          "question":  "Using Period 2 values (Li 1.0 to F 4.0) and the atomic radius trend, which statement best explains why fluorine is most electronegative in Period 2?",
+                          "options":  [
+                                          "Small radius gives stronger nucleus attraction to bonded electrons",
+                                          "Large radius gives stronger nucleus attraction to bonded electrons",
+                                          "Low proton count gives strongest attraction to bonded electrons",
+                                          "High neutron count gives strongest attraction to bonded electrons"
+                                      ],
+                          "correctAnswer":  "Small radius gives stronger nucleus attraction to bonded electrons"
+                      },
+                      {
+                          "id":  23,
+                          "anki":  true,
+                          "question":  "Which comparison is consistent with both the electronegativity and ionization-energy trends?",
+                          "options":  [
+                                          "Oxygen (3.5) is higher than beryllium (1.5)",
+                                          "Beryllium (1.5) is higher than oxygen (3.5)",
+                                          "Sodium (0.9) is higher than chlorine (3.0)",
+                                          "Cesium (0.7) is higher than lithium (1.0)"
+                                      ],
+                          "correctAnswer":  "Oxygen (3.5) is higher than beryllium (1.5)"
+                      },
+                      {
+                          "id":  24,
+                          "anki":  true,
+                          "question":  "Using Group 1 (Li 1.0, Na 0.9, K 0.8, Rb 0.8, Cs 0.7), which element shows the weakest attraction for bonded electrons?",
+                          "options":  [
+                                          "Cesium (0.7)",
+                                          "Lithium (1.0)",
+                                          "Sodium (0.9)",
+                                          "Rubidium (0.8)"
+                                      ],
+                          "correctAnswer":  "Cesium (0.7)"
+                      },
+                      {
+                          "id":  25,
+                          "anki":  true,
+                          "question":  "Using Period 3 values (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0), which element has electronegativity 2.1?",
+                          "options":  [
+                                          "Phosphorus (2.1)",
+                                          "Sulfur (2.50)",
+                                          "Silicon (1.80)",
+                                          "Magnesium (1.20)"
+                                      ],
+                          "correctAnswer":  "Phosphorus (2.1)"
+                      },
+                      {
+                          "id":  26,
+                          "anki":  true,
+                          "question":  "Using Group 17 values (F 4.0, Cl 3.0, Br 2.8, I 2.5, At 2.2), what is the decrease in electronegativity from Cl to Br?",
+                          "options":  [
+                                          "0.2",
+                                          "0.3",
+                                          "0.5",
+                                          "1.0"
+                                      ],
+                          "correctAnswer":  "0.2"
+                      },
+                      {
+                          "id":  27,
+                          "anki":  true,
+                          "question":  "Which element has electronegativity 1.5 in both periods shown (Be in Period 2, Al in Period 3)?",
+                          "options":  [
+                                          "Be and Al (both 1.5)",
+                                          "B and Si (both 2.0)",
+                                          "Li and Na (both 1.0)",
+                                          "Mg and C (both 1.2)"
+                                      ],
+                          "correctAnswer":  "Be and Al (both 1.5)"
+                      },
+                      {
+                          "id":  28,
+                          "anki":  true,
+                          "question":  "Using Period 2 values (Li 1.0, Be 1.5, B 2.0, C 2.5, N 3.0, O 3.5, F 4.0), which element is exactly midway between Be (1.5) and O (3.5) in value?",
+                          "options":  [
+                                          "Carbon (2.5)",
+                                          "Boron (2.0)",
+                                          "Nitrogen (3.0)",
+                                          "Lithium (1.0)"
+                                      ],
+                          "correctAnswer":  "Carbon (2.5)"
+                      },
+                      {
+                          "id":  29,
+                          "anki":  true,
+                          "question":  "Using Period 3 values (Na 0.9, Mg 1.2, Al 1.5, Si 1.8, P 2.1, S 2.5, Cl 3.0), which pair differs by 0.6?",
+                          "options":  [
+                                          "Mg (1.2) and Si (1.8)",
+                                          "Na (0.9) and Mg (1.2)",
+                                          "Si (1.8) and P (2.1)",
+                                          "P (2.1) and S (2.5)"
+                                      ],
+                          "correctAnswer":  "Mg (1.2) and Si (1.8)"
+                      },
+                      {
+                          "id":  30,
+                          "anki":  true,
+                          "question":  "A student claims atomic radius and electronegativity follow the same trend. Using the source, which correction is best?",
+                          "options":  [
+                                          "They are inverse: smaller radius means higher electronegativity",
+                                          "They are identical: larger radius means higher electronegativity",
+                                          "They are unrelated: radius never affects electronegativity",
+                                          "They are identical: both always decrease across a period"
+                                      ],
+                          "correctAnswer":  "They are inverse: smaller radius means higher electronegativity"
+                      }
+                  ]
+}

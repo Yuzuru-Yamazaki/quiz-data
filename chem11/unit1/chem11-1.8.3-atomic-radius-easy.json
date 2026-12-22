@@ -1,0 +1,377 @@
+{
+  "title": "1.8.3 Atomic Radius (Easy)",
+  "description": "Basic facts about atomic radius definition, measurement, and periodic trends.",
+  "folder": "School/Grade 11/Chemistry/Unit 1",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "chemistry",
+    "grade11",
+    "unit1",
+    "atomic-radius",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "What is the term for the estimate of atomic size based on the distance between nuclei of two adjacent bonded atoms?",
+      "options": [
+        "Atomic radius",
+        "Ionization energy",
+        "Electron affinity",
+        "Electronegativity"
+      ],
+      "correctAnswer": "Atomic radius"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Why can the exact size of an isolated atom not be measured directly?",
+      "options": [
+        "TEST A",
+        "TEST B",
+        "TEST C",
+        "TEST D"
+      ],
+      "correctAnswer": "TEST A"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "How is atomic radius commonly estimated for two bonded atoms?",
+      "options": [
+        "Half the distance between their nuclei",
+        "Twice the distance between their nuclei",
+        "The distance from nucleus to nucleus",
+        "The sum of both atomic masses"
+      ],
+      "correctAnswer": "Half the distance between their nuclei"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "If the distance between nuclei of two adjacent bonded identical atoms is d, what is the atomic radius r?",
+      "options": [
+        "r = d/2",
+        "r = 2d",
+        "r = d + 2",
+        "r = d^2"
+      ],
+      "correctAnswer": "r = d/2"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "In the common method for finding atomic radius, atoms are assumed to be:",
+      "options": [
+        "spheres touching when bonded together",
+        "cubes packed tightly in a crystal lattice",
+        "flat circles with fixed outer boundaries",
+        "separate rings with wide empty gaps"
+      ],
+      "correctAnswer": "spheres touching when bonded together"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "How does atomic radius generally change down a group for main-group elements?",
+      "options": [
+        "It generally increases",
+        "It generally decreases",
+        "It stays exactly constant",
+        "It changes in no pattern"
+      ],
+      "correctAnswer": "It generally increases"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "How does atomic radius generally change from left to right across a period for main-group elements?",
+      "options": [
+        "It generally decreases",
+        "It generally increases",
+        "It stays exactly constant",
+        "It doubles at each step"
+      ],
+      "correctAnswer": "It generally decreases"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Where in the periodic table are atoms generally largest for main-group elements?",
+      "options": [
+        "Toward the bottom left",
+        "Toward the top right",
+        "Toward the top left",
+        "Toward the middle block"
+      ],
+      "correctAnswer": "Toward the bottom left"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Where in the periodic table are atoms generally smallest for main-group elements?",
+      "options": [
+        "Toward the top right",
+        "Toward the bottom left",
+        "Toward the bottom right",
+        "Toward the middle left"
+      ],
+      "correctAnswer": "Toward the top right"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which statement best describes atomic size across a period for main-group elements?",
+      "options": [
+        "Atomic size decreases from left to right",
+        "Atomic size increases from left to right",
+        "Atomic size remains the same always",
+        "Atomic size varies with no clear trend"
+      ],
+      "correctAnswer": "Atomic size decreases from left to right"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Which statement best describes atomic size down a group for main-group elements?",
+      "options": [
+        "Atomic size increases from top to bottom",
+        "Atomic size decreases from top to bottom",
+        "Atomic size remains the same always",
+        "Atomic size peaks in the middle only"
+      ],
+      "correctAnswer": "Atomic size increases from top to bottom"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Two identical atoms are bonded and the distance between their nuclei is 200 pm. What is the atomic radius of each atom?",
+      "options": [
+        "100 pm",
+        "200 pm",
+        "400 pm",
+        "50 pm"
+      ],
+      "correctAnswer": "100 pm"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Two identical bonded atoms have nuclei 320 pm apart. What is the atomic radius of one atom?",
+      "options": [
+        "160 pm",
+        "320 pm",
+        "640 pm",
+        "80 pm"
+      ],
+      "correctAnswer": "160 pm"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Sodium (Na, Z=11) has an atomic radius of 186 pm and magnesium (Mg, Z=12) has 160 pm. Which atom is larger?",
+      "options": [
+        "Sodium (Na)",
+        "Magnesium (Mg)",
+        "Both are the same size",
+        "Neither has a measurable size"
+      ],
+      "correctAnswer": "Sodium (Na)"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Chromium (Cr, Z=24) has an atomic radius of 125 pm and manganese (Mn, Z=25) has 124 pm. Which atom is smaller?",
+      "options": [
+        "Manganese (Mn)",
+        "Chromium (Cr)",
+        "Both are the same size",
+        "Neither has a measurable size"
+      ],
+      "correctAnswer": "Manganese (Mn)"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Which measurement is used to estimate atomic radius?",
+      "options": [
+        "Distance between nuclei of adjacent atoms",
+        "Distance between electrons in the one atom",
+        "Mass difference between two isotope forms",
+        "Energy released when two atoms form bond"
+      ],
+      "correctAnswer": "Distance between nuclei of adjacent atoms"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Atomic radius trends described in this section hold well for which elements?",
+      "options": [
+        "Main-group elements",
+        "Only noble gases",
+        "Only transition metals",
+        "Only radioactive elements"
+      ],
+      "correctAnswer": "Main-group elements"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "When comparing two main-group elements in the same period, the element farther to the right is generally:",
+      "options": [
+        "smaller in atomic radius",
+        "larger in atomic radius",
+        "identical in atomic radius",
+        "unrelated in atomic radius"
+      ],
+      "correctAnswer": "smaller in atomic radius"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "When comparing two main-group elements in the same group, the element lower in the group is generally:",
+      "options": [
+        "larger in atomic radius",
+        "smaller in atomic radius",
+        "identical in atomic radius",
+        "unrelated in atomic radius"
+      ],
+      "correctAnswer": "larger in atomic radius"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Which pair shows the correct left-to-right trend across a period for main-group elements?",
+      "options": [
+        "Larger on the left, smaller on the right",
+        "Smaller on the left, larger on the right",
+        "Same size on both ends",
+        "Random sizes across the period"
+      ],
+      "correctAnswer": "Larger on the left, smaller on the right"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Which pair shows the correct top-to-bottom trend down a group for main-group elements?",
+      "options": [
+        "Smaller at top, larger at bottom",
+        "Larger at top, smaller at bottom",
+        "Same size at top and bottom",
+        "Random sizes down the group"
+      ],
+      "correctAnswer": "Smaller at top, larger at bottom"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "What does the symbol d represent in the formula r = d/2 for atomic radius?",
+      "options": [
+        "Distance between the two nuclei",
+        "Diameter of one single electron",
+        "Density value of bonded atoms",
+        "Difference in atomic numbers"
+      ],
+      "correctAnswer": "Distance between the two nuclei"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "What does the symbol r represent in the formula r = d/2?",
+      "options": [
+        "Atomic radius",
+        "Reaction rate",
+        "Ring number",
+        "Relative mass"
+      ],
+      "correctAnswer": "Atomic radius"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "If an atomic radius is 75 pm, what is the distance between the nuclei of two identical bonded atoms?",
+      "options": [
+        "150 pm",
+        "75 pm",
+        "37.5 pm",
+        "300 pm"
+      ],
+      "correctAnswer": "150 pm"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Which property is called atomic radius?",
+      "options": [
+        "An estimate of atomic size from bonded nuclei",
+        "The exact measured volume of an isolated atom",
+        "The total number of shells in the given atom",
+        "The net electric charge on the atomic nucleus"
+      ],
+      "correctAnswer": "An estimate of atomic size from bonded nuclei"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "For main-group elements, moving down a group makes atoms:",
+      "options": [
+        "larger because shells are added",
+        "smaller because shells are lost",
+        "unchanged because charge is fixed",
+        "smaller because mass decreases"
+      ],
+      "correctAnswer": "larger because shells are added"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "For main-group elements, moving left to right across a period makes atoms:",
+      "options": [
+        "smaller in atomic radius",
+        "larger in atomic radius",
+        "constant in atomic radius",
+        "unstable in atomic radius"
+      ],
+      "correctAnswer": "smaller in atomic radius"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Which statement about an isolated atom's boundary is correct?",
+      "options": [
+        "Its electron cloud has no sharp boundary",
+        "Its electron cloud ends at a fixed hard edge",
+        "Its nucleus marks the atom outer boundary",
+        "Its outer shell is a solid rigid surface"
+      ],
+      "correctAnswer": "Its electron cloud has no sharp boundary"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Between sodium (Na, 186 pm) and magnesium (Mg, 160 pm) in the same period, which trend is shown?",
+      "options": [
+        "Atomic radius decreases to the right",
+        "Atomic radius increases to the right",
+        "Atomic radius stays the same",
+        "Atomic radius becomes unmeasurable"
+      ],
+      "correctAnswer": "Atomic radius decreases to the right"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "A student compares two main-group elements in the same group: one is higher up, the other is lower down. Which is larger?",
+      "options": [
+        "The lower element is larger",
+        "The higher element is larger",
+        "Both elements are the same size",
+        "The lighter element is always larger"
+      ],
+      "correctAnswer": "The lower element is larger"
+    }
+  ]
+}
