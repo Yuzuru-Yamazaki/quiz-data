@@ -1,0 +1,377 @@
+{
+  "title": "3.1 The Concepts of a Matrix (Medium)",
+  "description": "Computing entries from given formulas a_ij and solving for unknown entries or parameters.",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "concepts-of-matrix",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times3}$ be defined by $a_{ij}=i^2+j$. Find $a_{23}$.",
+      "options": [
+        "$7$",
+        "$6$",
+        "$10$",
+        "$8$"
+      ],
+      "correctAnswer": "$7$"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times4}$ be defined by $a_{ij}=2i-j+3$. Find $a_{34}$.",
+      "options": [
+        "$6$",
+        "$7$",
+        "$5$",
+        "$8$"
+      ],
+      "correctAnswer": "$5$"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times3}$ be defined by $a_{ij}=ij-2$. Find $a_{32}$.",
+      "options": [
+        "$1$",
+        "$4$",
+        "$5$",
+        "$6$"
+      ],
+      "correctAnswer": "$4$"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{4\\times4}$ be defined by $a_{ij}=|i-j|$. Find $a_{14}$.",
+      "options": [
+        "$0$",
+        "$3$",
+        "$2$",
+        "$5$"
+      ],
+      "correctAnswer": "$3$"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times3}$ be defined by $a_{ij}=i^2-j^2$. Find $a_{13}$.",
+      "options": [
+        "$8$",
+        "$-4$",
+        "$-8$",
+        "$10$"
+      ],
+      "correctAnswer": "$-8$"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{4\\times3}$ be defined by $a_{ij}=(-1)^{i+j}ij$. Find $a_{23}$.",
+      "options": [
+        "$-6$",
+        "$5$",
+        "$-5$",
+        "$-7$"
+      ],
+      "correctAnswer": "$-6$"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{2\\times3}$ be a matrix whose entries satisfy $a_{ij}=i+2j$. Find $A$.",
+      "options": [
+        "$\\begin{bmatrix}4&6&8\\\\3&5&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}5&3&7\\\\6&4&8\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&5&7\\\\4&6&8\\end{bmatrix}$",
+        "$\\begin{bmatrix}-3&5&7\\\\4&6&8\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}3&5&7\\\\4&6&8\\end{bmatrix}$"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times2}$ be a matrix whose entries satisfy $a_{ij}=3i-j$. Find $A$.",
+      "options": [
+        "$\\begin{bmatrix}2&1\\\\5&4\\\\8&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}-2&1\\\\5&4\\\\8&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&2\\\\4&5\\\\7&8\\end{bmatrix}$",
+        "$\\begin{bmatrix}5&4\\\\2&1\\\\8&7\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}2&1\\\\5&4\\\\8&7\\end{bmatrix}$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{2\\times3}$ be a matrix whose entries satisfy $a_{ij}=ij+1$. Find $A$.",
+      "options": [
+        "$\\begin{bmatrix}2&3&4\\\\3&5&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}-2&3&4\\\\3&5&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&2&4\\\\5&3&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&5&7\\\\2&3&4\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}2&3&4\\\\3&5&7\\end{bmatrix}$"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times2}$ be a matrix whose entries satisfy $a_{ij}=|i-j|$. Find $A$.",
+      "options": [
+        "$\\begin{bmatrix}0&-1\\\\1&0\\\\2&1\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&0\\\\0&1\\\\2&1\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&0\\\\0&1\\\\1&2\\end{bmatrix}$",
+        "$\\begin{bmatrix}0&1\\\\1&0\\\\2&1\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}0&1\\\\1&0\\\\2&1\\end{bmatrix}$"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{2\\times3}$ be a matrix whose entries satisfy $a_{ij}=i^2+j$. Find $A$.",
+      "options": [
+        "$\\begin{bmatrix}3&2&4\\\\6&5&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}5&6&7\\\\2&3&4\\end{bmatrix}$",
+        "$\\begin{bmatrix}2&3&4\\\\5&6&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}-2&3&4\\\\5&6&7\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}2&3&4\\\\5&6&7\\end{bmatrix}$"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "In the matrix $A=\\begin{bmatrix}x+2&5\\\\3&2y-1\\end{bmatrix}$, suppose $a_{11}=9$ and $a_{22}=7$. Find $x$ and $y$.",
+      "options": [
+        "$x=5,\\ y=3$",
+        "$x=7,\\ y=5$",
+        "$x=11,\\ y=4$",
+        "$x=7,\\ y=4$"
+      ],
+      "correctAnswer": "$x=7,\\ y=4$"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "In the matrix $A=\\begin{bmatrix}2x-1&x+y\\\\4&y+3\\end{bmatrix}$, the entries satisfy $a_{11}=5$ and $a_{12}=8$. Find $x$ and $y$.",
+      "options": [
+        "$x=3,\\ y=5$",
+        "$x=5,\\ y=3$",
+        "$x=2,\\ y=6$",
+        "$x=3,\\ y=2$"
+      ],
+      "correctAnswer": "$x=3,\\ y=5$"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{2\\times3}$ be given by $a_{ij}=ki+j$. If $a_{13}=5$, find $k$.",
+      "options": [
+        "$2$",
+        "$8$",
+        "$1$",
+        "$3$"
+      ],
+      "correctAnswer": "$2$"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{4\\times4}$ be given by $a_{ij}=i+kj$. If $a_{32}=11$, find $k$.",
+      "options": [
+        "$5$",
+        "$3$",
+        "$7$",
+        "$4$"
+      ],
+      "correctAnswer": "$4$"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{4\\times4}$ be given by $a_{ij}=4i+j$. Which entry of $A$ has value $13$?",
+      "options": [
+        "$a_{32}$",
+        "$a_{13}$",
+        "$a_{41}$",
+        "$a_{31}$"
+      ],
+      "correctAnswer": "$a_{31}$"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{4\\times4}$ be given by $a_{ij}=i+5j$. Which entry of $A$ has value $16$?",
+      "options": [
+        "$a_{14}$",
+        "$a_{13}$",
+        "$a_{23}$",
+        "$a_{31}$"
+      ],
+      "correctAnswer": "$a_{13}$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times3}$ be given by $a_{ij}=i+2j$. Compute $a_{23}+a_{32}$.",
+      "options": [
+        "$15$",
+        "$17$",
+        "$14$",
+        "$16$"
+      ],
+      "correctAnswer": "$15$"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times4}$ be given by $a_{ij}=2i-j$. What is the sum of all entries in the first row of $A$?",
+      "options": [
+        "$-2$",
+        "$-4$",
+        "$14$",
+        "$6$"
+      ],
+      "correctAnswer": "$-2$"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times4}$ be defined by $a_{ij}=3i-j$. Find $a_{24}$.",
+      "options": [
+        "$5$",
+        "$2$",
+        "$1$",
+        "$3$"
+      ],
+      "correctAnswer": "$2$"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "A shop records its stock of shoes in the matrix $S=\\begin{bmatrix}65&42\\\\111&154\\end{bmatrix}$, where row $1$ is Male and row $2$ is Female, and column $1$ is Child shoes and column $2$ is Adult shoes. Which quantity is represented by $s_{21}$?",
+      "options": [
+        "male adult shoes in the stock",
+        "female child shoes in the stock",
+        "male child shoes in the stock",
+        "female adult shoes in the stock"
+      ],
+      "correctAnswer": "female child shoes in the stock"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "A shop records its stock of shoes in the matrix $S=\\begin{bmatrix}65&42\\\\111&154\\end{bmatrix}$, where row $1$ is Male and row $2$ is Female, and column $1$ is Child shoes and column $2$ is Adult shoes. How many adult shoes does the shop have in total (male and female combined)?",
+      "options": [
+        "$219$",
+        "$176$",
+        "$196$",
+        "$42$"
+      ],
+      "correctAnswer": "$196$"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Consider the matrix $M=\\begin{bmatrix}25&28&30&15\\\\26&24&20&35\\end{bmatrix}$ whose rows give Male and Female students (in that order) and whose columns give Sections 1, 2, 3 and 4 of Grade 11. How many Grade 11 students are there altogether in Section 1?",
+      "options": [
+        "$51$",
+        "$25$",
+        "$50$",
+        "$52$"
+      ],
+      "correctAnswer": "$51$"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "A marks matrix $M=\\begin{bmatrix}36&40&38\\\\34&42&39\\end{bmatrix}$ has rows for Nigisti and Tadesse and columns for English, Mathematics and Biology. Which entry gives Tadesse's Mathematics mark?",
+      "options": [
+        "$m_{12}$",
+        "$m_{22}$",
+        "$m_{32}$",
+        "$m_{23}$"
+      ],
+      "correctAnswer": "$m_{22}$"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "For the marks matrix $M=\\begin{bmatrix}36&40&38\\\\34&42&39\\end{bmatrix}$ (rows Nigisti, Tadesse; columns English, Mathematics, Biology), what is $m_{13}+m_{23}$?",
+      "options": [
+        "$80$",
+        "$38$",
+        "$77$",
+        "$82$"
+      ],
+      "correctAnswer": "$77$"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "A matrix $P$ has $3$ rows and twice as many columns as rows. What is the size of $P$?",
+      "options": [
+        "$3\\times5$",
+        "$6\\times6$",
+        "$3\\times6$",
+        "$6\\times3$"
+      ],
+      "correctAnswer": "$3\\times6$"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "A matrix $Q$ has $4$ columns and the number of its rows is one less than the number of its columns. What is the size of $Q$?",
+      "options": [
+        "$3\\times3$",
+        "$3\\times4$",
+        "$5\\times4$",
+        "$4\\times3$"
+      ],
+      "correctAnswer": "$3\\times4$"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "In a $4\\times5$ matrix $A$, which of the following index pairs $(i,j)$ does NOT correspond to an existing entry $a_{ij}$?",
+      "options": [
+        "$(1,5)$",
+        "$(5,2)$",
+        "$(4,1)$",
+        "$(4,5)$"
+      ],
+      "correctAnswer": "$(5,2)$"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times3}$ be defined by $a_{ij}=i^2+j-4$. Find $a_{23}$.",
+      "options": [
+        "$3$",
+        "$5$",
+        "$4$",
+        "$1$"
+      ],
+      "correctAnswer": "$3$"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times3}$ be defined by $a_{ij}=i^2+2j-3$. Find $a_{31}$.",
+      "options": [
+        "$8$",
+        "$7$",
+        "$9$",
+        "$6$"
+      ],
+      "correctAnswer": "$8$"
+    }
+  ]
+}

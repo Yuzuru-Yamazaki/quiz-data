@@ -1,0 +1,377 @@
+{
+  "title": "3.6 Solutions of Systems of Linear Equations (Easy)",
+  "description": "Definitions of equivalent and consistent systems, Gauss-Jordan elimination, reading solutions from RREF, pivots, free variables, rank criteria and geometry",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "solutions-of-linear-systems",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Two systems of linear equations over $\\mathbb{R}$ with the same unknowns and the same solution set are called __________.",
+      "options": [
+        "equivalent systems",
+        "singular systems",
+        "parallel systems",
+        "homogeneous systems"
+      ],
+      "correctAnswer": "equivalent systems"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Reducing the augmented matrix $[A|b]$ to row echelon form (REF) to solve $AX=b$ is called __________.",
+      "options": [
+        "Gaussian elimination",
+        "Gauss-Jordan reduction",
+        "back substitution",
+        "matrix inversion"
+      ],
+      "correctAnswer": "Gaussian elimination"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Reducing $[A|b]$ to reduced row echelon form (RREF) to solve $AX=b$ is called __________.",
+      "options": [
+        "Gauss-Jordan reduction",
+        "Gaussian elimination",
+        "forward elimination method",
+        "row scaling procedure"
+      ],
+      "correctAnswer": "Gauss-Jordan reduction"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A system of linear equations that has at least one solution is __________.",
+      "options": [
+        "consistent",
+        "inconsistent",
+        "singular",
+        "homogeneous"
+      ],
+      "correctAnswer": "consistent"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A system of linear equations that has no solution is __________.",
+      "options": [
+        "inconsistent",
+        "overdetermined",
+        "consistent",
+        "independent"
+      ],
+      "correctAnswer": "inconsistent"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which row of a reduced augmented matrix shows that the system is inconsistent?",
+      "options": [
+        "$\\left[\\begin{array}{ccc|c}0&0&0&5\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}1&0&0&5\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}0&1&0&5\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}0&0&1&5\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{ccc|c}0&0&0&5\\end{array}\\right]$"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "The augmented matrix of a system in unknowns $x,y$ is in RREF as $\\left[\\begin{array}{cc|c}1&0&3\\\\0&1&-2\\end{array}\\right]$. What is its solution?",
+      "options": [
+        "$(3,-2)$",
+        "$(-2,3)$",
+        "$(3,2)$",
+        "$(-3,-2)$"
+      ],
+      "correctAnswer": "$(3,-2)$"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "The augmented matrix of a system in unknowns $x,y,z$ is in RREF as $\\left[\\begin{array}{ccc|c}1&0&0&4\\\\0&1&0&-1\\\\0&0&1&2\\end{array}\\right]$. What is its solution?",
+      "options": [
+        "$(4,-1,2)$",
+        "$(-1,4,2)$",
+        "$(4,1,2)$",
+        "$(4,-1,-2)$"
+      ],
+      "correctAnswer": "$(4,-1,2)$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A system in $x,y,z$ has RREF $\\left[\\begin{array}{ccc|c}1&0&2&3\\\\0&1&-1&4\\\\0&0&0&0\\end{array}\\right]$. Which variable is free?",
+      "options": [
+        "$z$",
+        "$x$",
+        "$y$",
+        "all three"
+      ],
+      "correctAnswer": "$z$"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A system in $x,y,z$ has RREF $\\left[\\begin{array}{ccc|c}1&0&2&3\\\\0&1&-1&4\\\\0&0&0&0\\end{array}\\right]$. Taking $z=t$, what is its general solution?",
+      "options": [
+        "$(3-2t,\\;4+t,\\;t)$",
+        "$(3+2t,\\;4-t,\\;t)$",
+        "$(3-2t,\\;4-t,\\;t)$",
+        "$(3+2t,\\;4+t,\\;t)$"
+      ],
+      "correctAnswer": "$(3-2t,\\;4+t,\\;t)$"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "For the RREF $\\left[\\begin{array}{ccc|c}1&2&0&5\\\\0&0&1&-3\\\\0&0&0&0\\end{array}\\right]$ in $x,y,z$, which columns contain pivots?",
+      "options": [
+        "columns 1 and 2",
+        "columns 1 and 3",
+        "columns 2 and 3",
+        "columns 1, 2, 3"
+      ],
+      "correctAnswer": "columns 1 and 3"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "For the RREF $\\left[\\begin{array}{ccc|c}1&2&0&5\\\\0&0&1&-3\\\\0&0&0&0\\end{array}\\right]$ in $x,y,z$, which variable is free?",
+      "options": [
+        "$x$",
+        "$y$",
+        "$z$",
+        "none"
+      ],
+      "correctAnswer": "$y$"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "How many solutions does the system with RREF $\\left[\\begin{array}{ccc|c}1&0&2&3\\\\0&1&-1&4\\\\0&0&0&0\\end{array}\\right]$ have?",
+      "options": [
+        "infinitely many",
+        "exactly one",
+        "no solution",
+        "exactly two solutions"
+      ],
+      "correctAnswer": "infinitely many"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "A system in $x,y$ has RREF $\\left[\\begin{array}{cc|c}1&0&2\\\\0&0&3\\end{array}\\right]$. How many solutions does it have?",
+      "options": [
+        "no solution",
+        "one solution",
+        "infinitely many solutions",
+        "two solutions"
+      ],
+      "correctAnswer": "no solution"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Which of these is an elementary row operation on an augmented matrix?",
+      "options": [
+        "interchanging two rows",
+        "interchanging two columns",
+        "multiplying a column by 3",
+        "deleting the first row"
+      ],
+      "correctAnswer": "interchanging two rows"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Applying elementary row operations to $[A|b]$ gives a row-equivalent augmented matrix with __________.",
+      "options": [
+        "the same solution set",
+        "a different solution set",
+        "fewer unknowns",
+        "more pivot columns"
+      ],
+      "correctAnswer": "the same solution set"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Write $r(M)$ for the rank of a matrix $M$. A system $AX=b$ is consistent exactly when __________.",
+      "options": [
+        "$r(A)=r([A|b])$",
+        "$r(A)<r([A|b])$",
+        "$r(A)=0$",
+        "$r(A)=r([A|b])+1$"
+      ],
+      "correctAnswer": "$r(A)=r([A|b])$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Write $r(M)$ for the rank of a matrix $M$. A system $AX=b$ in $n$ unknowns has a unique solution when __________.",
+      "options": [
+        "$r(A)=r([A|b])=n$",
+        "$r(A)=r([A|b])<n$",
+        "$r(A)<r([A|b])$",
+        "$r(A)=n+1$"
+      ],
+      "correctAnswer": "$r(A)=r([A|b])=n$"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Write $r(M)$ for the rank of a matrix $M$. A system $AX=b$ in $n$ unknowns has infinitely many solutions when __________.",
+      "options": [
+        "$r(A)=r([A|b])<n$",
+        "$r(A)=r([A|b])=n$",
+        "$r(A)<r([A|b])$",
+        "$r(A)=r([A|b])=n+1$"
+      ],
+      "correctAnswer": "$r(A)=r([A|b])<n$"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "If the square coefficient matrix $A$ is invertible, then $AX=b$ has __________.",
+      "options": [
+        "one solution $X=A^{-1}b$",
+        "infinitely many solutions",
+        "no solution for any $b$",
+        "exactly two solutions"
+      ],
+      "correctAnswer": "one solution $X=A^{-1}b$"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "When the square coefficient matrix $A$ is singular, $AX=b$ has __________.",
+      "options": [
+        "no solution or infinitely many",
+        "a unique solution for every $b$",
+        "always no solution",
+        "one solution $X=A^{-1}b$"
+      ],
+      "correctAnswer": "no solution or infinitely many"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Every homogeneous system $AX=0$ has at least __________.",
+      "options": [
+        "the zero solution $X=0$",
+        "infinitely many solutions",
+        "a unique nonzero solution",
+        "no solution"
+      ],
+      "correctAnswer": "the zero solution $X=0$"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "In the augmented matrix of a two-variable system, a row $\\left[\\begin{array}{cc|c}0&0&0\\end{array}\\right]$ represents __________.",
+      "options": [
+        "a redundant equation",
+        "an inconsistent constraint",
+        "a new unknown",
+        "a pivot column"
+      ],
+      "correctAnswer": "a redundant equation"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "In a row echelon form, the first nonzero entry of a nonzero row is called a __________.",
+      "options": [
+        "pivot",
+        "free variable",
+        "determinant",
+        "nullity"
+      ],
+      "correctAnswer": "pivot"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "The coefficient matrix of the system $2x+3y-z=0$ and $x-y+2z=5$ is __________.",
+      "options": [
+        "$\\begin{bmatrix}2&3&-1\\\\1&-1&2\\end{bmatrix}$",
+        "$\\begin{bmatrix}2&3&1\\\\1&-1&2\\end{bmatrix}$",
+        "$\\begin{bmatrix}2&3&-1\\\\1&1&2\\end{bmatrix}$",
+        "$\\begin{bmatrix}2&-3&-1\\\\1&-1&2\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}2&3&-1\\\\1&-1&2\\end{bmatrix}$"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "The augmented matrix $[A|b]$ of the system $2x+3y-z=0$ and $x-y+2z=5$ is __________.",
+      "options": [
+        "$\\left[\\begin{array}{ccc|c}2&3&-1&0\\\\1&-1&2&5\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}2&3&-1&5\\\\1&-1&2&0\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}2&3&1&0\\\\1&-1&2&5\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}2&3&-1&0\\\\1&1&2&5\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{ccc|c}2&3&-1&0\\\\1&-1&2&5\\end{array}\\right]$"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "How many pivot columns are in the RREF $\\left[\\begin{array}{ccc|c}1&0&3&2\\\\0&1&-1&4\\\\0&0&0&0\\end{array}\\right]$?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "correctAnswer": "2"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Compared with row echelon form, reduced row echelon form also requires __________.",
+      "options": [
+        "zeros above each pivot",
+        "zeros below each pivot",
+        "a zero bottom row",
+        "integer entries only"
+      ],
+      "correctAnswer": "zeros above each pivot"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "A consistent $2\\times2$ system with a unique solution represents two lines that __________.",
+      "options": [
+        "intersect at one point",
+        "are parallel and distinct",
+        "coincide completely",
+        "are perpendicular planes"
+      ],
+      "correctAnswer": "intersect at one point"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "An inconsistent system of two equations in $x,y$ represents two lines that __________.",
+      "options": [
+        "are parallel and distinct",
+        "intersect at one point",
+        "coincide completely",
+        "share infinitely many points"
+      ],
+      "correctAnswer": "are parallel and distinct"
+    }
+  ]
+}

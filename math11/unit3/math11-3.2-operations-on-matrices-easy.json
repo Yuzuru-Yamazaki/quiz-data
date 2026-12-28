@@ -1,0 +1,377 @@
+{
+  "title": "3.2 Operations on Matrices (Easy)",
+  "description": "Equality of matrices, matrix addition, subtraction, scalar multiplication, basic multiplication, identity matrix and transpose.",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "operations-on-matrices",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Two matrices $A$ and $B$ are said to be equal ($A=B$) when they have the same size and",
+      "options": [
+        "their corresponding entries are equal",
+        "their column sums are all equal to zero",
+        "their main diagonal entries are all $1$",
+        "their rows are all identical to each other"
+      ],
+      "correctAnswer": "their corresponding entries are equal"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Matrix addition $A+B$ is defined if and only if",
+      "options": [
+        "$A$ and $B$ have the same row sums",
+        "$A$ and $B$ have the same size",
+        "columns of $A$ equal rows of $B$",
+        "$A$ and $B$ are both square matrices"
+      ],
+      "correctAnswer": "$A$ and $B$ have the same size"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "If $A$ is a $3\\times2$ matrix and $B$ is a $3\\times2$ matrix, what is the size of $A+B$?",
+      "options": [
+        "$2\\times3$",
+        "$2\\times2$",
+        "$3\\times2$",
+        "$3\\times3$"
+      ],
+      "correctAnswer": "$3\\times2$"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "For an $m\\times n$ matrix $A$ and the $m\\times n$ zero matrix $O$, what is $A+O$?",
+      "options": [
+        "$A$",
+        "$2A$",
+        "$O$",
+        "$-A$"
+      ],
+      "correctAnswer": "$A$"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "For any $m\\times n$ matrix $A$, $A+(-A)$ is equal to",
+      "options": [
+        "$O$",
+        "$A$",
+        "$-A$",
+        "$2A$"
+      ],
+      "correctAnswer": "$O$"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Which matrix is the additive identity for matrices of size $2\\times3$?",
+      "options": [
+        "$\\begin{bmatrix}1&1&1\\\\0&0&1\\end{bmatrix}$",
+        "$\\begin{bmatrix}0&0&0\\\\0&0&0\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&1&1\\\\1&1&1\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&0&0\\\\0&1&0\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}0&0&0\\\\0&0&0\\end{bmatrix}$"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Given $A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}$ and $B=\\begin{bmatrix}5&-1\\\\0&2\\end{bmatrix}$, compute $A+B$.",
+      "options": [
+        "$\\begin{bmatrix}3&6\\\\6&1\\end{bmatrix}$",
+        "$\\begin{bmatrix}6&1\\\\3&6\\end{bmatrix}$",
+        "$\\begin{bmatrix}6&3\\\\1&6\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&6\\\\6&3\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}6&1\\\\3&6\\end{bmatrix}$"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Given $A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}$ and $B=\\begin{bmatrix}5&-1\\\\0&2\\end{bmatrix}$, compute $A-B$.",
+      "options": [
+        "$\\begin{bmatrix}3&2\\\\-4&3\\end{bmatrix}$",
+        "$\\begin{bmatrix}4&3\\\\3&2\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&-4\\\\2&3\\end{bmatrix}$",
+        "$\\begin{bmatrix}-4&3\\\\3&2\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}-4&3\\\\3&2\\end{bmatrix}$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "For $A=\\begin{bmatrix}1&-2&3\\\\0&4&-1\\end{bmatrix}$, compute $2A$.",
+      "options": [
+        "$\\begin{bmatrix}-2&-4&6\\\\0&8&-2\\end{bmatrix}$",
+        "$\\begin{bmatrix}2&-4&6\\\\0&8&-2\\end{bmatrix}$",
+        "$\\begin{bmatrix}0&8&-2\\\\2&-4&6\\end{bmatrix}$",
+        "$\\begin{bmatrix}-4&2&6\\\\8&0&-2\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}2&-4&6\\\\0&8&-2\\end{bmatrix}$"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "For $B=\\begin{bmatrix}2&-1\\\\4&0\\end{bmatrix}$, compute $-3B$.",
+      "options": [
+        "$\\begin{bmatrix}-6&-12\\\\3&0\\end{bmatrix}$",
+        "$\\begin{bmatrix}-6&3\\\\-12&0\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&-6\\\\0&-12\\end{bmatrix}$",
+        "$\\begin{bmatrix}-12&0\\\\-6&3\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}-6&3\\\\-12&0\\end{bmatrix}$"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "For $A=\\begin{bmatrix}2&-4\\\\6&10\\end{bmatrix}$, compute $\\frac{1}{2}A$.",
+      "options": [
+        "$\\begin{bmatrix}1&-2\\\\3&5\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&3\\\\-2&5\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&5\\\\1&-2\\end{bmatrix}$",
+        "$\\begin{bmatrix}-2&1\\\\5&3\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}1&-2\\\\3&5\\end{bmatrix}$"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "The equality $A+B=B+A$ for $m\\times n$ matrices expresses which property?",
+      "options": [
+        "distributive property of addition",
+        "identity property for addition",
+        "associative property of addition",
+        "commutative property of addition"
+      ],
+      "correctAnswer": "commutative property of addition"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "The equality $A+(B+C)=(A+B)+C$ for $m\\times n$ matrices expresses which property?",
+      "options": [
+        "commutative property of addition",
+        "zero property of multiplication",
+        "associative property of multiplication",
+        "associative property of addition"
+      ],
+      "correctAnswer": "associative property of addition"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "For matrices $A,B$ of the same size and scalar $r\\in\\mathbb{R}$, the expression $r(A+B)$ equals",
+      "options": [
+        "$rA-rB$",
+        "$rA+rB$",
+        "$rA+B$",
+        "$A+rB$"
+      ],
+      "correctAnswer": "$rA+rB$"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "For matrices $A,B$ of the same size and scalars $r,s\\in\\mathbb{R}$, the expression $(r+s)A$ equals",
+      "options": [
+        "$r+sA$",
+        "$rA+sA$",
+        "$rA+sB$",
+        "$rsA$"
+      ],
+      "correctAnswer": "$rA+sA$"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "The product $AB$ of two matrices is defined only when",
+      "options": [
+        "the number of columns of $A$ equals the number of rows of $B$",
+        "the number of rows of $A$ equals the number of columns of $B$",
+        "the number of rows of $A$ equals the number of rows of $B$",
+        "the number of columns of $A$ equals the number of columns of $B$"
+      ],
+      "correctAnswer": "the number of columns of $A$ equals the number of rows of $B$"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "If $A$ is a $2\\times3$ matrix and $B$ is a $3\\times4$ matrix, what is the size of $AB$?",
+      "options": [
+        "$3\\times3$",
+        "$2\\times3$",
+        "$2\\times4$",
+        "$4\\times2$"
+      ],
+      "correctAnswer": "$2\\times4$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "If $A$ is a $2\\times3$ matrix and $B$ is a $3\\times4$ matrix, which of the following is NOT defined?",
+      "options": [
+        "$AB$",
+        "$2A$",
+        "$B+B$",
+        "$BA$"
+      ],
+      "correctAnswer": "$BA$"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Compute the product $\\begin{bmatrix}1&2\\end{bmatrix}\\begin{bmatrix}3\\\\4\\end{bmatrix}$.",
+      "options": [
+        "$10$",
+        "$7$",
+        "$14$",
+        "$11$"
+      ],
+      "correctAnswer": "$11$"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Compute $AB$ for $A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}$ and $B=\\begin{bmatrix}5&7\\\\6&8\\end{bmatrix}$.",
+      "options": [
+        "$\\begin{bmatrix}39&53\\\\17&23\\end{bmatrix}$",
+        "$\\begin{bmatrix}17&23\\\\39&53\\end{bmatrix}$",
+        "$\\begin{bmatrix}23&17\\\\53&39\\end{bmatrix}$",
+        "$\\begin{bmatrix}17&39\\\\23&53\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}17&23\\\\39&53\\end{bmatrix}$"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "For $A=\\begin{bmatrix}3&-1\\\\2&5\\end{bmatrix}$, compute $AI_2$ where $I_2$ is the identity matrix of order $2$.",
+      "options": [
+        "$\\begin{bmatrix}-1&3\\\\5&2\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&-1\\\\2&5\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&2\\\\-1&5\\end{bmatrix}$",
+        "$\\begin{bmatrix}2&5\\\\3&-1\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}3&-1\\\\2&5\\end{bmatrix}$"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "In the identity matrix $I_n$ of order $n$, which statement describes its entries?",
+      "options": [
+        "all entries of the matrix are $0$",
+        "main diagonal entries are $0$, others $1$",
+        "all entries of the matrix are $1$",
+        "main diagonal entries are $1$, others $0$"
+      ],
+      "correctAnswer": "main diagonal entries are $1$, others $0$"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "For $A=\\begin{bmatrix}-2&7\\\\4&-5\\end{bmatrix}$, compute $I_2A$.",
+      "options": [
+        "$\\begin{bmatrix}-2&4\\\\7&-5\\end{bmatrix}$",
+        "$\\begin{bmatrix}4&-5\\\\-2&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}-2&7\\\\4&-5\\end{bmatrix}$",
+        "$\\begin{bmatrix}7&-2\\\\-5&4\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}-2&7\\\\4&-5\\end{bmatrix}$"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "The equality $A(BC)=(AB)C$ for compatible matrices is called",
+      "options": [
+        "commutative law of multiplication",
+        "zero-product law of multiplication",
+        "left distributive law",
+        "associative law of multiplication"
+      ],
+      "correctAnswer": "associative law of multiplication"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Which identity is true for all matrices $A,B,C$ for which the indicated operations are defined?",
+      "options": [
+        "$AB=O \\Rightarrow A=O$",
+        "$A(B+C)=AB+AC$",
+        "$AB=AC \\Rightarrow B=C$",
+        "$AB=BA$"
+      ],
+      "correctAnswer": "$A(B+C)=AB+AC$"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Find the transpose $A^T$ of $A=\\begin{bmatrix}1&2&3\\\\4&5&6\\end{bmatrix}$.",
+      "options": [
+        "$\\begin{bmatrix}1&4\\\\2&5\\\\3&6\\end{bmatrix}$",
+        "$\\begin{bmatrix}2&5\\\\1&4\\\\3&6\\end{bmatrix}$",
+        "$\\begin{bmatrix}4&1\\\\5&2\\\\6&3\\end{bmatrix}$",
+        "$\\begin{bmatrix}-1&4\\\\2&5\\\\3&6\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}1&4\\\\2&5\\\\3&6\\end{bmatrix}$"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "If $A$ is a $2\\times4$ matrix, what is the size of its transpose $A^T$?",
+      "options": [
+        "$2\\times4$",
+        "$2\\times2$",
+        "$4\\times2$",
+        "$4\\times4$"
+      ],
+      "correctAnswer": "$4\\times2$"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "For any matrix $A$, the double transpose $(A^T)^T$ is equal to",
+      "options": [
+        "$A^T$",
+        "$-A$",
+        "$-A^T$",
+        "$A$"
+      ],
+      "correctAnswer": "$A$"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "For matrices $A,B$ of the same size, $(A+B)^T$ is equal to",
+      "options": [
+        "$B^T-A^T$",
+        "$A^T+B^T$",
+        "$A^TB^T$",
+        "$A^T-B^T$"
+      ],
+      "correctAnswer": "$A^T+B^T$"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "For a scalar $k$ and matrix $A$, $(kA)^T$ is equal to",
+      "options": [
+        "$A^T$",
+        "$-kA^T$",
+        "$kA^T$",
+        "$k^TA$"
+      ],
+      "correctAnswer": "$kA^T$"
+    }
+  ]
+}

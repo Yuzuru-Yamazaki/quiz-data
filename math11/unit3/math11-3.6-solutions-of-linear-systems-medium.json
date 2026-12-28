@@ -1,0 +1,377 @@
+{
+  "title": "3.6 Solutions of Systems of Linear Equations (Medium)",
+  "description": "Equivalent systems, elementary row operations on augmented matrices, Gaussian elimination, Gauss-Jordan reduction, and parametric solutions.",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "solutions-of-linear-systems",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Which of the following systems is equivalent to $S=\\begin{cases}3x + 3y=15\\\\2x + y=8\\end{cases}$?",
+      "options": [
+        "$\\begin{cases}-4x - 3y=-16\\\\3x + 3y=15\\end{cases}$",
+        "$\\begin{cases}-4x - 2y=-16\\\\3x + 3y=15\\end{cases}$",
+        "$\\begin{cases}-4x - 2y=-15\\\\3x + 5y=15\\end{cases}$",
+        "$\\begin{cases}-4x - 2y=-16\\\\3x + 3y=16\\end{cases}$"
+      ],
+      "correctAnswer": "$\\begin{cases}-4x - 2y=-16\\\\3x + 3y=15\\end{cases}$"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Select the system that is equivalent to $S=\\begin{cases}-3x + 3y + z=3\\\\x + y - 2z=2\\\\-3x - y + z=7\\end{cases}$.",
+      "options": [
+        "$\\begin{cases}-5x + y + 5z=-1\\\\-3x - y + z=9\\\\x - y - 2z=2\\end{cases}$",
+        "$\\begin{cases}-5x + y + 5z=1\\\\-3x - y + z=7\\\\x + y - 2z=2\\end{cases}$",
+        "$\\begin{cases}-5x + y + 5z=-1\\\\-3x - y + z=7\\\\x + y - 2z=2\\end{cases}$",
+        "$\\begin{cases}-5x + y + 5z=-1\\\\-3x - y + z=6\\\\x + y - 4z=2\\end{cases}$"
+      ],
+      "correctAnswer": "$\\begin{cases}-5x + y + 5z=-1\\\\-3x - y + z=7\\\\x + y - 2z=2\\end{cases}$"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "If every solution of system $S_1$ is a solution of system $S_2$, but $S_2$ has additional solutions of its own, then $S_1$ and $S_2$ are",
+      "options": [
+        "equivalent, since both systems share at least one solution",
+        "not equivalent, since their solution sets do not coincide",
+        "equivalent, since every solution of $S_1$ satisfies $S_2$",
+        "equivalent whenever they have the same number of unknowns"
+      ],
+      "correctAnswer": "not equivalent, since their solution sets do not coincide"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "According to Definition 3.24, which system is equivalent to the system $\\begin{cases}x + 2y=4\\\\3x - y=2\\\\2x + 4y=8\\end{cases}$?",
+      "options": [
+        "$\\begin{cases}2x - y=2\\\\x + 2y=4\\\\-4x + 6y=4\\end{cases}$",
+        "$\\begin{cases}3x - y=2\\\\x + 4y=4\\\\-4x + 6y=4\\end{cases}$",
+        "$\\begin{cases}3x - y=2\\\\x + 2y=4\\\\-6x + 6y=4\\end{cases}$",
+        "$\\begin{cases}3x - y=2\\\\x + 2y=4\\\\-4x + 6y=4\\end{cases}$"
+      ],
+      "correctAnswer": "$\\begin{cases}3x - y=2\\\\x + 2y=4\\\\-4x + 6y=4\\end{cases}$"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which augmented matrix is row equivalent to $M=\\left[\\begin{array}{ccc|c}1&2&3&5\\\\2&-1&1&4\\end{array}\\right]$ and hence represents an equivalent system?",
+      "options": [
+        "$\\left[\\begin{array}{ccc|c}0&-5&-5&-6\\\\1&2&3&5\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}1&2&3&4\\\\2&-1&0&4\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}3&2&3&5\\\\0&-1&1&4\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}-1&2&3&5\\\\2&-1&-1&4\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{ccc|c}0&-5&-5&-6\\\\1&2&3&5\\end{array}\\right]$"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Adding which additional equation to the system $\\begin{cases}x + y=5\\\\2x - y=1\\end{cases}$ produces a system equivalent to it?",
+      "options": [
+        "$3x + 2y=6$",
+        "$3x + y=6$",
+        "$x - y=4$",
+        "$3x=6$"
+      ],
+      "correctAnswer": "$3x=6$"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Applying $R_2 \\to R_2 + 2R_1$, then $R_1 \\leftrightarrow R_2$ to the augmented matrix of $S=\\begin{cases}3x - 2y=-5\\\\-x + 2y=-1\\end{cases}$ gives which augmented matrix?",
+      "options": [
+        "$\\left[\\begin{array}{cc|c}-6&4&10\\\\5&-2&-11\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}5&-2&-11\\\\3&-2&-5\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}-1&2&-1\\\\4&-4&-4\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}-6&4&10\\\\-1&2&-1\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{cc|c}5&-2&-11\\\\3&-2&-5\\end{array}\\right]$"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "For $S=\\begin{cases}-3x - 3y + z=-14\\\\-x - 2y + 2z=-4\\\\3x - 3y - 3z=6\\end{cases}$, performing $R_2 \\to -R_2$, then $R_1 \\to R_1 - R_3$ on its augmented matrix produces which augmented matrix?",
+      "options": [
+        "$\\left[\\begin{array}{ccc|c}-1&-2&2&-4\\\\-3&-3&1&-14\\\\-6&6&6&-12\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}-6&0&4&-20\\\\1&2&-2&4\\\\3&-3&-3&6\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}3&-9&-5&-2\\\\2&4&-4&8\\\\3&-3&-3&6\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}-1&-2&2&-4\\\\-3&-3&1&-14\\\\-3&3&3&-6\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{ccc|c}-6&0&4&-20\\\\1&2&-2&4\\\\3&-3&-3&6\\end{array}\\right]$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "The augmented matrix of $S=\\begin{cases}x + y + 2z=6\\\\-3x - y - 3z=-5\\\\-3x - 3y - z=-3\\end{cases}$ is transformed by $R_2 \\leftrightarrow R_3$, then $R_3 \\to 2R_3$. Which augmented matrix results?",
+      "options": [
+        "$\\left[\\begin{array}{ccc|c}1&1&2&6\\\\-3&-3&-1&-3\\\\-6&-2&-6&-10\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}1&1&2&6\\\\3&1&3&5\\\\3&3&1&3\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}-5&-1&-4&-4\\\\-3&-3&-1&-3\\\\-3&-1&-3&-5\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}-1&-1&-2&-6\\\\-3&-1&-3&-5\\\\6&6&2&6\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{ccc|c}1&1&2&6\\\\-3&-3&-1&-3\\\\-6&-2&-6&-10\\end{array}\\right]$"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "In solving the system with REF augmented matrix $M=\\left[\\begin{array}{ccc|c}1&3&0&-5\\\\0&-1&1&4\\\\0&0&2&2\\end{array}\\right]$ by back-substitution, what value of $z$ is obtained from the last equation?",
+      "options": [
+        "$1$",
+        "$-3$",
+        "$0$",
+        "$-1$"
+      ],
+      "correctAnswer": "$1$"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "For the REF augmented matrix $M=\\left[\\begin{array}{ccc|c}1&3&0&-5\\\\0&-1&1&4\\\\0&0&2&2\\end{array}\\right]$, after finding $z$, what value of $y$ is obtained by back-substitution?",
+      "options": [
+        "$-2$",
+        "$-3$",
+        "$-4$",
+        "$-1$"
+      ],
+      "correctAnswer": "$-3$"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Using back-substitution on the system whose REF augmented matrix is $M=\\left[\\begin{array}{ccc|c}1&3&0&-5\\\\0&-1&1&4\\\\0&0&2&2\\end{array}\\right]$, what value of $x$ results after finding $y$ and $z$?",
+      "options": [
+        "$-3$",
+        "$1$",
+        "$-4$",
+        "$4$"
+      ],
+      "correctAnswer": "$4$"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Using Gaussian elimination, find the solution set of $\\begin{cases}-2x - 3y + z=-7\\\\2x - 2y - 3z=-16\\\\-2x + y + z=5\\end{cases}$ (write the solution as an ordered triple).",
+      "options": [
+        "$(1, 2, 2)$",
+        "$(0, 5, 4)$",
+        "$(1, 3, 4)$",
+        "$(1, 3, 2)$"
+      ],
+      "correctAnswer": "$(1, 3, 4)$"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Apply the Gaussian Elimination Method to solve $S=\\begin{cases}-3x + 2y=-15\\\\2x + 3y=-3\\end{cases}$. Give the unique solution.",
+      "options": [
+        "$(3, -3)$",
+        "$(3, -2)$",
+        "$(4, -2)$",
+        "$(2, -1)$"
+      ],
+      "correctAnswer": "$(3, -3)$"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Using Gaussian elimination, determine the solution set of $\\begin{cases}-x + 3y + 2z=1\\\\x - 2y - z=-1\\end{cases}$ (use $t$ as the parameter).",
+      "options": [
+        "$\\{(-t-1, -t, 0):t\\in\\mathbb{R}\\}$",
+        "$\\{(-t-1, -3t, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-t-1, -t, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-2t+1, -t, t):t\\in\\mathbb{R}\\}$"
+      ],
+      "correctAnswer": "$\\{(-t-1, -t, t):t\\in\\mathbb{R}\\}$"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Reduce to REF and find the general solution set of $\\begin{cases}-x - y=-6\\\\-6x - 6y=-36\\end{cases}$ (use $t$ for the free variable).",
+      "options": [
+        "$\\{(-t+6, t+2):t\\in\\mathbb{R}\\}$",
+        "$\\{(-t+6, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-t+6, t-1):t\\in\\mathbb{R}\\}$",
+        "$\\{(-t+6, 3t):t\\in\\mathbb{R}\\}$"
+      ],
+      "correctAnswer": "$\\{(-t+6, t):t\\in\\mathbb{R}\\}$"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Using the Gauss-Jordan Reduction Method, solve $\\begin{cases}-2x + y - 2z=-8\\\\-x - 3y + z=-5\\\\-3x - 2y - 3z=-19\\end{cases}$ and give the solution as an ordered triple.",
+      "options": [
+        "$(1, 2, 3)$",
+        "$(2, 0, 4)$",
+        "$(2, 2, 4)$",
+        "$(2, 2, 3)$"
+      ],
+      "correctAnswer": "$(2, 2, 3)$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "By reducing the augmented matrix to RREF, find the solution set of $\\begin{cases}x + y - 3z=-5\\\\-3x - 2y + 2z=9\\end{cases}$ (use $t$ as parameter).",
+      "options": [
+        "$\\{(-2t+1, 7t-6, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-4t+1, 7t-5, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-4t+1, 7t-6, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-4t+1, 7t-6, -t):t\\in\\mathbb{R}\\}$"
+      ],
+      "correctAnswer": "$\\{(-4t+1, 7t-6, t):t\\in\\mathbb{R}\\}$"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "A system in $x,y,z$ has RREF augmented matrix $M=\\left[\\begin{array}{ccc|c}1&2&-2&3\\\\0&0&0&0\\\\0&0&0&0\\end{array}\\right]$. Using free parameters $s$ and $t$, what is its solution set?",
+      "options": [
+        "$\\{(2t-2s+3, s-1, t):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(2t-2s+3, s, t-1):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(2t-2s+3, s, t-s):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(2t-2s+3, s, t):s,t\\in\\mathbb{R}\\}$"
+      ],
+      "correctAnswer": "$\\{(2t-2s+3, s, t):s,t\\in\\mathbb{R}\\}$"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Solve the system $S=\\begin{cases}2x + y=5\\\\3x - 2y=4\\end{cases}$ by Gauss-Jordan reduction of its augmented matrix.",
+      "options": [
+        "$(2, 1)$",
+        "$(2, -3)$",
+        "$(0, 1)$",
+        "$(2, 3)$"
+      ],
+      "correctAnswer": "$(2, 1)$"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Find the general solution set of the homogeneous system $AX=0$ with coefficient matrix $A=\\begin{bmatrix}1&2&-1\\\\2&4&-2\\\\1&-1&3\\end{bmatrix}$ (parameter $t$).",
+      "options": [
+        "$\\{(\\frac{7}{3}t, \\frac{4}{3}t, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-\\frac{5}{3}t, \\frac{4}{3}t, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-\\frac{11}{3}t, \\frac{4}{3}t, 3t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-\\frac{5}{3}t, \\frac{10}{3}t, t):t\\in\\mathbb{R}\\}$"
+      ],
+      "correctAnswer": "$\\{(-\\frac{5}{3}t, \\frac{4}{3}t, t):t\\in\\mathbb{R}\\}$"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Which of the following homogeneous systems in $x,y,z$ has only the trivial solution?",
+      "options": [
+        "$\\begin{cases}3x - 2y + 2z=0\\\\2x - 2y + 2z=0\\\\3x - y + z=0\\end{cases}$",
+        "$\\begin{cases}2x - 2y + 2z=0\\\\x - y + 2z=0\\\\x - y - z=0\\end{cases}$",
+        "$\\begin{cases}3x - y + z=0\\\\-x - y + z=0\\\\x - y + z=0\\end{cases}$",
+        "$\\begin{cases}2x - 2y - 2z=0\\\\2x - 2y + z=0\\\\-x - y - 2z=0\\end{cases}$"
+      ],
+      "correctAnswer": "$\\begin{cases}2x - 2y - 2z=0\\\\2x - 2y + z=0\\\\-x - y - 2z=0\\end{cases}$"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Which ordered triple is a solution of the system $S=\\begin{cases}3x + 2y + 2z=25\\\\x - 2y + 2z=3\\end{cases}$?",
+      "options": [
+        "$(4, -2, -4)$",
+        "$(-2, 2, 3)$",
+        "$(5, 3, 2)$",
+        "$(-1, 2, 2)$"
+      ],
+      "correctAnswer": "$(5, 3, 2)$"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "For which value of $k$ does the system $\\begin{cases}kx + 2y = 3\\\\2x + y = 1\\end{cases}$ have NO solution?",
+      "options": [
+        "$-4$",
+        "$2$",
+        "$4$",
+        "$1$"
+      ],
+      "correctAnswer": "$4$"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Find the value of $k$ for which $\\begin{cases}3x + ky = 6\\\\x + 2y = 2\\end{cases}$ has infinitely many solutions.",
+      "options": [
+        "$2$",
+        "$3$",
+        "$6$",
+        "$-6$"
+      ],
+      "correctAnswer": "$6$"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Starting from the augmented matrix $M=\\left[\\begin{array}{ccc|c}-3&-2&-3&12\\\\1&1&-2&6\\\\-2&-3&-1&0\\end{array}\\right]$, which of the following matrices is obtained by elementary row operations (i.e., is row equivalent to $M$)?",
+      "options": [
+        "$\\left[\\begin{array}{ccc|c}-3&-2&-3&10\\\\2&1&-2&6\\\\-2&-3&-1&0\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}-3&-2&-3&13\\\\1&1&-2&6\\\\-2&-3&-1&0\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}-5&-4&1&0\\\\-2&-3&-1&0\\\\1&1&-2&6\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}-3&-2&-3&11\\\\-1&1&-2&6\\\\-2&-3&-1&0\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{ccc|c}-5&-4&1&0\\\\-2&-3&-1&0\\\\1&1&-2&6\\end{array}\\right]$"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Solve $\\begin{cases}2x + y + 2z=0\\\\2x - 2y + 3z=-15\\end{cases}$ by the Gaussian Elimination Method and express the solution set using parameter $t$.",
+      "options": [
+        "$\\{(-\\frac{13}{6}t-\\frac{5}{2}, \\frac{1}{3}t+5, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-\\frac{7}{6}t-\\frac{5}{2}, \\frac{1}{3}t+5, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-\\frac{7}{6}t-\\frac{1}{2}, \\frac{1}{3}t+5, t):t\\in\\mathbb{R}\\}$",
+        "$\\{(-\\frac{7}{6}t-\\frac{5}{2}, -\\frac{2}{3}t+5, t-1):t\\in\\mathbb{R}\\}$"
+      ],
+      "correctAnswer": "$\\{(-\\frac{7}{6}t-\\frac{5}{2}, \\frac{1}{3}t+5, t):t\\in\\mathbb{R}\\}$"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "How many solutions does the system $\\begin{cases}x + y + z=2\\\\x - y + z=4\\\\2x + 2z=7\\end{cases}$ have?",
+      "options": [
+        "infinitely many",
+        "exactly two solutions",
+        "one solution only",
+        "no solution"
+      ],
+      "correctAnswer": "no solution"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Classify $\\begin{cases}2x - 2y=4\\\\-4x + 4y=-8\\end{cases}$ according to the number of real solutions it has.",
+      "options": [
+        "no solution",
+        "exactly two solutions",
+        "one solution only",
+        "infinitely many"
+      ],
+      "correctAnswer": "infinitely many"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "In reducing the augmented matrix $M=\\left[\\begin{array}{ccc|c}2&2&3&9\\\\1&-2&-2&-11\\\\2&-2&2&-8\\end{array}\\right]$ to row echelon form, first perform $R_2 \\to R_2 - 2R_1$, then $R_3 \\to R_3 - R_1$. What augmented matrix is obtained after these two operations?",
+      "options": [
+        "$\\left[\\begin{array}{ccc|c}2&2&3&9\\\\2&-2&2&-8\\\\-2&4&4&22\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}2&-2&2&-8\\\\2&2&3&9\\\\1&-2&-2&-11\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}-2&-2&-3&-9\\\\1&-2&-2&-11\\\\4&-4&4&-16\\end{array}\\right]$",
+        "$\\left[\\begin{array}{ccc|c}2&2&3&9\\\\-3&-6&-8&-29\\\\0&-4&-1&-17\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{ccc|c}2&2&3&9\\\\-3&-6&-8&-29\\\\0&-4&-1&-17\\end{array}\\right]$"
+    }
+  ]
+}

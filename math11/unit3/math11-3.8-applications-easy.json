@@ -1,0 +1,377 @@
+{
+  "title": "3.8 Applications (Easy)",
+  "description": "Applications of matrices: modeling data, systems of linear equations, and interpreting matrix products in context",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "applications",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A café records daily sales in $S=\\begin{pmatrix}18&24\\\\12&9\\end{pmatrix}$, where rows are Monday and Tuesday and columns are coffee and tea. Which entry gives Tuesday's tea sales?",
+      "options": [
+        "$s_{21}$",
+        "$s_{12}$",
+        "$s_{22}$",
+        "$s_{11}$"
+      ],
+      "correctAnswer": "$s_{22}$"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "In the café sales matrix $S=\\begin{pmatrix}18&24\\\\12&9\\end{pmatrix}$ (rows: Monday, Tuesday; columns: coffee, tea), what is the entry $s_{12}$?",
+      "options": [
+        "24",
+        "18",
+        "12",
+        "9"
+      ],
+      "correctAnswer": "24"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Matrix $P=\\begin{pmatrix}120&95\\\\80&110\\end{pmatrix}$ gives prices in Birr of a notebook and a pen (row 1 = notebook, row 2 = pen; column 1 = shop A, column 2 = shop B). What is the price of a pen at shop B?",
+      "options": [
+        "110",
+        "120",
+        "95",
+        "80"
+      ],
+      "correctAnswer": "110"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "In the price matrix $P=\\begin{pmatrix}120&95\\\\80&110\\end{pmatrix}$ (rows: notebook, pen; columns: shop A, shop B), which entry is the notebook price at shop A?",
+      "options": [
+        "$p_{11}$",
+        "$p_{12}$",
+        "$p_{21}$",
+        "$p_{22}$"
+      ],
+      "correctAnswer": "$p_{11}$"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Marks are stored in $M=\\begin{pmatrix}78&84&91\\\\65&72&80\\end{pmatrix}$, where rows are students A and B and columns are Mathematics, English and Physics. What is student B's Physics mark?",
+      "options": [
+        "80",
+        "91",
+        "72",
+        "65"
+      ],
+      "correctAnswer": "80"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "A marks matrix $M=\\begin{pmatrix}78&84&91\\\\65&72&80\\end{pmatrix}$ has rows for two students and columns for three subjects. What is the order of $M$?",
+      "options": [
+        "$2\\times3$",
+        "$3\\times2$",
+        "$2\\times2$",
+        "$3\\times3$"
+      ],
+      "correctAnswer": "$2\\times3$"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Hall seating is given by $R=\\begin{pmatrix}4&6&8\\\\5&7&9\\end{pmatrix}$, where rows are Hall 1 and Hall 2 and columns are seat rows 1, 2 and 3. How many seats are in row 3 of Hall 2?",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "5"
+      ],
+      "correctAnswer": "9"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Production is recorded in $Q=\\begin{pmatrix}50&60\\\\40&45\\\\70&65\\end{pmatrix}$, where rows are Factories 1, 2, 3 and columns are Weeks 1, 2. Which entry is Factory 3's Week 1 output?",
+      "options": [
+        "$q_{31}$",
+        "$q_{13}$",
+        "$q_{23}$",
+        "$q_{32}$"
+      ],
+      "correctAnswer": "$q_{31}$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A shopper buys 4 kg of rice at 30 Birr per kg and 3 kg of sugar at 45 Birr per kg, written as $(4\\;\\;3)\\begin{pmatrix}30\\\\45\\end{pmatrix}$. What does the resulting single entry represent?",
+      "options": [
+        "Total cost, 255 Birr",
+        "Total weight, 7 kg",
+        "Total cost, 240 Birr",
+        "Price difference, 15 Birr"
+      ],
+      "correctAnswer": "Total cost, 255 Birr"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Two notebooks at 10 Birr each and five pens at 8 Birr each are represented by $(2\\;\\;5)\\begin{pmatrix}10\\\\8\\end{pmatrix}$. What is the value of this product?",
+      "options": [
+        "60",
+        "50",
+        "70",
+        "40"
+      ],
+      "correctAnswer": "60"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "What is the coefficient matrix of the system $2x+3y=12$ and $x-y=1$?",
+      "options": [
+        "$\\begin{pmatrix}2&3\\\\1&-1\\end{pmatrix}$",
+        "$\\begin{pmatrix}2&1\\\\3&-1\\end{pmatrix}$",
+        "$\\begin{pmatrix}3&2\\\\-1&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}2&3\\\\1&1\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}2&3\\\\1&-1\\end{pmatrix}$"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Which augmented matrix represents the system $2x+3y=12$ and $x-y=1$?",
+      "options": [
+        "$\\left[\\begin{array}{cc|c}2&3&12\\\\1&-1&1\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}2&3&1\\\\1&-1&12\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}3&2&12\\\\1&-1&1\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}2&3&12\\\\1&1&1\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{cc|c}2&3&12\\\\1&-1&1\\end{array}\\right]$"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A shop sold 15 shirts and 20 trousers on Monday, and 18 shirts and 12 trousers on Tuesday. Which matrix records quantities with rows = days (Monday, Tuesday) and columns = items (shirts, trousers)?",
+      "options": [
+        "$\\begin{pmatrix}15&20\\\\18&12\\end{pmatrix}$",
+        "$\\begin{pmatrix}15&18\\\\20&12\\end{pmatrix}$",
+        "$\\begin{pmatrix}20&15\\\\12&18\\end{pmatrix}$",
+        "$\\begin{pmatrix}18&12\\\\15&20\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}15&20\\\\18&12\\end{pmatrix}$"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Shirts cost 200 Birr and trousers cost 350 Birr. Written as a row vector in the order (shirts, trousers), which vector gives these prices?",
+      "options": [
+        "$(200\\;\\;350)$",
+        "$(350\\;\\;200)$",
+        "$(200\\;\\;200)$",
+        "$(350\\;\\;350)$"
+      ],
+      "correctAnswer": "$(200\\;\\;350)$"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Two notebooks and three pens cost 85 Birr; one notebook and two pens cost 50 Birr. With $x$ = notebook price and $y$ = pen price, which augmented matrix models this?",
+      "options": [
+        "$\\left[\\begin{array}{cc|c}2&3&85\\\\1&2&50\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}2&3&50\\\\1&2&85\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}3&2&85\\\\2&1&50\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}2&3&85\\\\1&2&35\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{cc|c}2&3&85\\\\1&2&50\\end{array}\\right]$"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "In a triangle, the smallest angle $x$, middle angle $y$ and largest angle $z$ satisfy $x+y+z=180$, $x-\\frac{1}{2}z=10$ and $-x+y=12$. What is the coefficient matrix?",
+      "options": [
+        "$\\begin{pmatrix}1&1&1\\\\1&0&-\\frac{1}{2}\\\\-1&1&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1&1\\\\1&0&-2\\\\-1&1&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1&1\\\\1&-\\frac{1}{2}&0\\\\-1&0&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1&1\\\\0&1&-\\frac{1}{2}\\\\-1&1&0\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1&1&1\\\\1&0&-\\frac{1}{2}\\\\-1&1&0\\end{pmatrix}$"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "A triangle has perimeter 30 cm with shortest side $a$, middle side $b$ and longest side $c$. The equations are $a+b+c=30$, $a-c=-4$ and $a+b-c=6$. Which augmented matrix represents them?",
+      "options": [
+        "$\\begin{pmatrix}1&1&1&30\\\\1&0&-1&-4\\\\1&1&-1&6\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1&1&30\\\\1&0&-1&4\\\\1&1&-1&6\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1&1&30\\\\1&0&1&-4\\\\1&1&1&6\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1&1&30\\\\-1&0&-1&-4\\\\1&1&-1&6\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1&1&1&30\\\\1&0&-1&-4\\\\1&1&-1&6\\end{pmatrix}$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "A 30% salt solution ($x$ litres) and a 20% salt solution ($y$ litres) are mixed to obtain 500 litres of 25% salt solution. Which system models the mixture?",
+      "options": [
+        "$x+y=500,\\quad 0.3x+0.2y=125$",
+        "$x+y=500,\\quad 0.3x+0.2y=250$",
+        "$x+y=500,\\quad 0.3x+0.2y=500$",
+        "$x-y=500,\\quad 0.3x+0.2y=125$"
+      ],
+      "correctAnswer": "$x+y=500,\\quad 0.3x+0.2y=125$"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "A $2\\times3$ quantity matrix $A$ lists items bought by two shoppers, and a $3\\times1$ column $p$ lists the unit prices. What does the first entry of $Ap$ represent?",
+      "options": [
+        "Total cost of shopper 1",
+        "Total cost of shopper 2",
+        "Cost of item 1",
+        "Total number of items"
+      ],
+      "correctAnswer": "Total cost of shopper 1"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "A quantity matrix has order $2\\times3$ (two students, three subjects) and a weight column has order $3\\times1$. What is the order of their product?",
+      "options": [
+        "$2\\times1$",
+        "$1\\times2$",
+        "$2\\times3$",
+        "$3\\times2$"
+      ],
+      "correctAnswer": "$2\\times1$"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "A $3\\times2$ factory matrix $F$ has rows for three products and columns for two materials, and $C$ is a $2\\times1$ column of material costs. Which computation gives the material cost of product 2?",
+      "options": [
+        "Row 2 of $F$ times $C$",
+        "Column 2 of $F$ times $C$",
+        "Row 2 of $C$ times $F$",
+        "Column 2 of $C$ times $F$"
+      ],
+      "correctAnswer": "Row 2 of $F$ times $C$"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Bus fares in Birr are given by $F=\\begin{pmatrix}40&20\\\\25&12\\end{pmatrix}$, with rows = adult, child and columns = town B, town C. What is the total fare for one adult and one child to town C?",
+      "options": [
+        "32",
+        "60",
+        "45",
+        "52"
+      ],
+      "correctAnswer": "32"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Bus fares in Birr are $F=\\begin{pmatrix}40&20\\\\25&12\\end{pmatrix}$, with rows = adult, child and columns = town B, town C. What is the difference between the adult and child fares to town B?",
+      "options": [
+        "15",
+        "20",
+        "8",
+        "13"
+      ],
+      "correctAnswer": "15"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Two shops sell items A and B. Quantities are $Q=\\begin{pmatrix}3&4\\\\2&5\\end{pmatrix}$ (rows: shops X, Y) and unit prices are $p=\\begin{pmatrix}10\\\\20\\end{pmatrix}$. What is $(Qp)_{21}$?",
+      "options": [
+        "120",
+        "70",
+        "100",
+        "130"
+      ],
+      "correctAnswer": "120"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Two shops sell items A and B. Quantities are $Q=\\begin{pmatrix}3&4\\\\2&5\\end{pmatrix}$ (rows: shops X, Y) and unit prices are $p=\\begin{pmatrix}10\\\\20\\end{pmatrix}$. What is $(Qp)_{11}$?",
+      "options": [
+        "110",
+        "120",
+        "70",
+        "80"
+      ],
+      "correctAnswer": "110"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "In a sales matrix whose rows are branches and whose columns are products, what does one row represent?",
+      "options": [
+        "Sales of all products at one branch",
+        "Sales of one product at all branches",
+        "Unit price of one product",
+        "Total company profit"
+      ],
+      "correctAnswer": "Sales of all products at one branch"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "In a sales matrix whose rows are branches and whose columns are products, what does one column represent?",
+      "options": [
+        "Sales of all products at one single branch",
+        "Sales of one product at all branches",
+        "Total sales revenue for a single product",
+        "The total number of product branches"
+      ],
+      "correctAnswer": "Sales of one product at all branches"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "A table lists 4 items with their prices in 3 shops, arranged with rows = items and columns = shops. What is the order of the data matrix?",
+      "options": [
+        "$4\\times3$",
+        "$3\\times4$",
+        "$4\\times4$",
+        "$3\\times3$"
+      ],
+      "correctAnswer": "$4\\times3$"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Chairs and tables made in January and February are recorded in $C=\\begin{pmatrix}120&150\\\\90&110\\end{pmatrix}$ (rows: January, February; columns: chairs, tables). How many tables were made in January?",
+      "options": [
+        "150",
+        "120",
+        "110",
+        "90"
+      ],
+      "correctAnswer": "150"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Chairs and tables made in January and February are recorded in $C=\\begin{pmatrix}120&150\\\\90&110\\end{pmatrix}$ (rows: January, February; columns: chairs, tables). What is the total number of chairs made in the two months?",
+      "options": [
+        "210",
+        "260",
+        "240",
+        "200"
+      ],
+      "correctAnswer": "210"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "title": "3.8 Applications (Hard)",
+  "description": "Applications of matrices: modeling data, systems of linear equations, and interpreting matrix products in context",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "applications",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "In a triangle, the smallest angle measures $10^\\circ$ more than half the largest angle, and the middle angle measures $12^\\circ$ more than the smallest angle. Find the smallest, middle and largest angles in degrees, in that order.",
+      "options": [
+        "47, 59, 74",
+        "47, 74, 59",
+        "59, 47, 74",
+        "35, 55, 90"
+      ],
+      "correctAnswer": "47, 59, 74"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Solving the triangle-angle system $x+y+z=180$, $x-\\frac{1}{2}z=10$, $-x+y=12$ gives the row-echelon form $\\left[\\begin{array}{ccc|c}1&1&1&180\\\\0&-1&-1.5&-170\\\\0&0&-2&-148\\end{array}\\right]$. What is the largest angle $z$?",
+      "options": [
+        "$74^\\circ$",
+        "$59^\\circ$",
+        "$47^\\circ$",
+        "$90^\\circ$"
+      ],
+      "correctAnswer": "$74^\\circ$"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A triangle has perimeter 30 cm. The shortest side is 4 cm shorter than the longest side, and the longest side is 6 cm less than the sum of the other two sides. Find the shortest, middle and longest sides in cm, in that order.",
+      "options": [
+        "8, 10, 12",
+        "10, 8, 12",
+        "12, 10, 8",
+        "8, 12, 10"
+      ],
+      "correctAnswer": "8, 10, 12"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "For the triangle system $a+b+c=30$, $a-c=-4$, $a+b-c=6$, row reduction gives $-b-2c=-34$ and $-2c=-24$. Find $(a,b,c)$ in cm.",
+      "options": [
+        "8, 10, 12",
+        "10, 10, 12",
+        "8, 12, 12",
+        "9, 11, 10"
+      ],
+      "correctAnswer": "8, 10, 12"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "In a triangle, the smallest angle is $10^\\circ$ less than half the largest angle, and the middle angle is $20^\\circ$ more than the smallest angle. Find the three angles (smallest, middle, largest) in degrees.",
+      "options": [
+        "35, 55, 90",
+        "45, 65, 70",
+        "35, 50, 95",
+        "30, 50, 100"
+      ],
+      "correctAnswer": "35, 55, 90"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "A triangle has perimeter 55 cm. The shortest side is 8 cm shorter than the middle side, and the longest side is 1 cm less than the sum of the other two sides. Find the sides (shortest, middle, longest) in cm.",
+      "options": [
+        "10, 18, 27",
+        "8, 18, 29",
+        "10, 20, 25",
+        "12, 18, 25"
+      ],
+      "correctAnswer": "10, 18, 27"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Almaz, Birkti and Chaltu had combined sales of 14800 Birr. Almaz sold 1200 Birr more than Birkti, and Birkti and Chaltu together sold 2800 Birr more than Almaz. Find their sales in Birr in the order Almaz, Birkti, Chaltu.",
+      "options": [
+        "6000, 4800, 4000",
+        "4800, 6000, 4000",
+        "6000, 4000, 4800",
+        "6200, 5000, 2800"
+      ],
+      "correctAnswer": "6000, 4800, 4000"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "A model gives perimeter 50 m with longest side 20 m more than the shortest and middle side three times the shortest; solving yields sides 6 m, 18 m and 26 m. Which conclusion follows?",
+      "options": [
+        "The lengths violate the triangle inequality",
+        "The system has infinitely many solutions",
+        "These lengths form a valid triangle",
+        "The perimeter of the triangle must equal 26 m"
+      ],
+      "correctAnswer": "The lengths violate the triangle inequality"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Blend I uses 1 kg each of tea grades A, B, C and costs 90 Birr. Blend II uses 2 kg of A and 1 kg each of B and C for 130 Birr. Blend III uses 1 kg of A, 2 kg of B and 1 kg of C for 120 Birr. Find the price per kg of grades A, B, C.",
+      "options": [
+        "40, 30, 20",
+        "30, 40, 20",
+        "45, 25, 20",
+        "40, 20, 30"
+      ],
+      "correctAnswer": "40, 30, 20"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A chemist mixes 10%, 20% and 50% acid solutions to make 100 litres of 36% acid solution, using equal amounts of the 10% and 20% solutions. How many litres of 10%, 20% and 50% solutions are used?",
+      "options": [
+        "20, 20, 60",
+        "20, 60, 20",
+        "30, 30, 40",
+        "25, 25, 50"
+      ],
+      "correctAnswer": "20, 20, 60"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Three numbers have sum 56. The second number is twice the first, and the third is 6 more than the second. Find the three numbers in order.",
+      "options": [
+        "10, 20, 26",
+        "12, 24, 20",
+        "10, 20, 20",
+        "14, 28, 14"
+      ],
+      "correctAnswer": "10, 20, 26"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Three machines produce items daily: machines 1 and 2 together make 90 items, machines 2 and 3 make 110 items, and machines 1 and 3 make 100 items. Find the daily outputs of machines 1, 2 and 3.",
+      "options": [
+        "40, 50, 60",
+        "50, 40, 60",
+        "45, 45, 60",
+        "35, 55, 60"
+      ],
+      "correctAnswer": "40, 50, 60"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Adult tickets cost 50 Birr, child tickets 30 Birr and senior tickets 20 Birr. A total of 100 tickets brought in 3600 Birr, and the number of child tickets equals the number of senior tickets. Find the adult, child and senior ticket counts.",
+      "options": [
+        "44, 28, 28",
+        "40, 30, 30",
+        "48, 26, 26",
+        "44, 30, 26"
+      ],
+      "correctAnswer": "44, 28, 28"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Three shops sell a total of 1300 units. Shop B sold 100 more than shop A, and shop C sold twice as much as shop A. Find the sales of shops A, B and C.",
+      "options": [
+        "300, 400, 600",
+        "400, 300, 600",
+        "300, 500, 500",
+        "250, 450, 600"
+      ],
+      "correctAnswer": "300, 400, 600"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Shops P, Q and R sell items A, B and C in quantities $Q=\\begin{pmatrix}4&2&5\\\\3&6&1\\\\2&3&4\\end{pmatrix}$ (rows: P, Q, R) at prices $p=\\begin{pmatrix}30\\\\20\\\\50\\end{pmatrix}$ Birr. Compute the revenue of shop R.",
+      "options": [
+        "320",
+        "300",
+        "290",
+        "340"
+      ],
+      "correctAnswer": "320"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Shops P, Q and R sell items A, B and C in quantities $Q=\\begin{pmatrix}4&2&5\\\\3&6&1\\\\2&3&4\\end{pmatrix}$ (rows: P, Q, R) at prices $p=\\begin{pmatrix}30\\\\20\\\\50\\end{pmatrix}$ Birr. Compute the total revenue of all three shops.",
+      "options": [
+        "990",
+        "960",
+        "1010",
+        "930"
+      ],
+      "correctAnswer": "990"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Quantities of items A, B, C sold by shops P and Q are $Q=\\begin{pmatrix}4&2&5\\\\3&6&1\\end{pmatrix}$, and prices in weeks 1 and 2 are $P=\\begin{pmatrix}30&32\\\\20&22\\\\50&48\\end{pmatrix}$ (rows: A, B, C). Find $(QP)_{22}$.",
+      "options": [
+        "276",
+        "260",
+        "284",
+        "252"
+      ],
+      "correctAnswer": "276"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Quantities of items A, B, C sold by shops P and Q are $Q=\\begin{pmatrix}4&2&5\\\\3&6&1\\end{pmatrix}$, and prices in weeks 1 and 2 are $P=\\begin{pmatrix}30&32\\\\20&22\\\\50&48\\end{pmatrix}$ (rows: A, B, C). Find $(QP)_{12}$.",
+      "options": [
+        "412",
+        "400",
+        "424",
+        "388"
+      ],
+      "correctAnswer": "412"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Quantities of items A, B, C sold by shops P and Q are $Q=\\begin{pmatrix}4&2&5\\\\3&6&1\\end{pmatrix}$, and prices in weeks 1 and 2 are $P=\\begin{pmatrix}30&32\\\\20&22\\\\50&48\\end{pmatrix}$ (rows: A, B, C). Find the combined week 1 revenue of both shops.",
+      "options": [
+        "670",
+        "680",
+        "650",
+        "690"
+      ],
+      "correctAnswer": "670"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "A $3\\times2$ matrix $C$ gives hours of skilled and unskilled labour for three jobs; a $2\\times2$ matrix $W$ gives hourly wages at two firms (rows: labour types; columns: firms). What does $(CW)_{32}$ represent?",
+      "options": [
+        "Labour cost of job 3 at firm 2",
+        "Labour cost of job 2 at firm 3",
+        "Hourly wage of unskilled labour at firm 2",
+        "Total labour cost of job 3 at both firms"
+      ],
+      "correctAnswer": "Labour cost of job 3 at firm 2"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "A linear model has augmented matrix $\\left[\\begin{array}{cc|c}1&2&10\\\\2&4&25\\end{array}\\right]$. What can be concluded about the system?",
+      "options": [
+        "The system is inconsistent",
+        "The system has exactly one solution",
+        "The system has infinitely many solutions",
+        "Both equations are identical"
+      ],
+      "correctAnswer": "The system is inconsistent"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "A 20 kg nut mix costing 300 Birr combines almonds at 40 Birr/kg ($x$ kg) and cashews at 20 Birr/kg ($y$ kg). Solving the system gives $x=-5$ and $y=25$. Which conclusion follows?",
+      "options": [
+        "The model yields a negative quantity",
+        "The mixture needs 5 kg of almonds",
+        "The total mass of the mixture equals 20 kg",
+        "Almonds cost more than cashews"
+      ],
+      "correctAnswer": "The model yields a negative quantity"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "The inverse of $\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}$ is $\\begin{pmatrix}1&-1\\\\-1&2\\end{pmatrix}$. Use it to solve $2x+y=17$ and $x+y=10$, where $x$ is a book's price and $y$ a pen's price. Find $(x,y)$.",
+      "options": [
+        "(7, 3)",
+        "(3, 7)",
+        "(8, 2)",
+        "(6, 4)"
+      ],
+      "correctAnswer": "(7, 3)"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "For $A=\\begin{pmatrix}1&1&1\\\\1&2&3\\\\2&1&1\\end{pmatrix}$, the inverse is $A^{-1}=\\begin{pmatrix}-1&0&1\\\\5&-1&-2\\\\-3&1&1\\end{pmatrix}$. Solve $A(x,y,z)^T=(60,115,85)^T$ to find the prices of items A, B and C.",
+      "options": [
+        "25, 15, 20",
+        "20, 15, 25",
+        "25, 20, 15",
+        "30, 15, 20"
+      ],
+      "correctAnswer": "25, 15, 20"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "A student's Mathematics, English and Physics scores satisfy $M+E+P=240$, $M=E+10$ and $P=2E-30$. Find $(M,E,P)$.",
+      "options": [
+        "75, 65, 100",
+        "65, 75, 100",
+        "70, 60, 110",
+        "80, 70, 90"
+      ],
+      "correctAnswer": "75, 65, 100"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Three truss member forces (in kN) satisfy $x+y=50$, $y+z=70$ and $x+z=60$. Find $(x,y,z)$.",
+      "options": [
+        "20, 30, 40",
+        "30, 20, 40",
+        "25, 25, 45",
+        "15, 35, 40"
+      ],
+      "correctAnswer": "20, 30, 40"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Each chair uses 2 kg of wood and 1 hour of labour; each table uses 5 kg of wood and 3 hours of labour. A day's production uses 68 kg of wood and 38 hours of labour. How many chairs and tables are made?",
+      "options": [
+        "14 and 8",
+        "8 and 14",
+        "16 and 7",
+        "12 and 9"
+      ],
+      "correctAnswer": "14 and 8"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Yearly customer movement between two bus companies is $P=\\begin{pmatrix}0.8&0.2\\\\0.3&0.7\\end{pmatrix}$ (rows: current company; columns: next company). Starting with $(1000\\;\\;2000)$ customers, compute $(1000\\;\\;2000)P$ and give the number with company 1 next year.",
+      "options": [
+        "1400",
+        "1200",
+        "1600",
+        "1300"
+      ],
+      "correctAnswer": "1400"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Shipments from three factories to warehouse W1 are 10, 30 and 25 units, with unit production costs 2, 4 and 3 Birr at factories F1, F2, F3. Compute $(2\\;\\;4\\;\\;3)\\begin{pmatrix}10\\\\30\\\\25\\end{pmatrix}$ as the production cost for W1.",
+      "options": [
+        "215",
+        "175",
+        "390",
+        "205"
+      ],
+      "correctAnswer": "215"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "In a supply-chain model, matrix $A$ has order $3\\times2$ (three departments, two resources) and matrix $B$ has order $2\\times3$ (two resources, three products). What are the orders of $AB$ and $BA$?",
+      "options": [
+        "$3\\times3$ and $2\\times2$",
+        "$2\\times2$ and $3\\times3$",
+        "$3\\times2$ and $2\\times3$",
+        "$3\\times3$ and $3\\times3$"
+      ],
+      "correctAnswer": "$3\\times3$ and $2\\times2$"
+    }
+  ]
+}

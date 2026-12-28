@@ -1,0 +1,377 @@
+{
+  "title": "3.1 The Concepts of a Matrix (Easy)",
+  "description": "Basic concepts of matrices: size, rows, columns, notation and locating entries.",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "concepts-of-matrix",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A matrix $A$ has $4$ rows and $3$ columns. What is the size of $A$?",
+      "options": [
+        "$4\\times4$",
+        "$3\\times4$",
+        "$4\\times3$",
+        "$3\\times3$"
+      ],
+      "correctAnswer": "$4\\times3$"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "In an $m\\times n$ matrix $A$, what does the number $m$ represent?",
+      "options": [
+        "the number of rows",
+        "the total number of entries",
+        "the main diagonal length",
+        "the number of columns"
+      ],
+      "correctAnswer": "the number of rows"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "In an $m\\times n$ matrix $A$, what does $m\\times n$ represent?",
+      "options": [
+        "the sum of all entries",
+        "the size of the matrix",
+        "the number of nonzero entries",
+        "the determinant of the matrix"
+      ],
+      "correctAnswer": "the size of the matrix"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "The $ij$-entry $a_{ij}$ of a matrix $A$ is located in",
+      "options": [
+        "column $i$ and column $j$",
+        "row $j$ and column $i$",
+        "row $i$ and column $j$",
+        "row $i$ and row $j$"
+      ],
+      "correctAnswer": "row $i$ and column $j$"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Which notation abbreviates a matrix $A$ whose $(i,j)$-entry is $a_{ij}$ and which has $m$ rows and $n$ columns?",
+      "options": [
+        "$A=(a_{ij})_{m\\times n}$",
+        "$A=(a_{ij})_{n\\times m}$",
+        "$A=(a_{ij})_{m+n}$",
+        "$A=(a_{ij})_{mn}$"
+      ],
+      "correctAnswer": "$A=(a_{ij})_{m\\times n}$"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "In matrix notation $A=(a_{ij})$, matrices are usually denoted by",
+      "options": [
+        "Roman numerals only",
+        "small letters",
+        "capital letters",
+        "Greek letters only"
+      ],
+      "correctAnswer": "capital letters"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "In matrix notation $A=(a_{ij})$, the entries of a matrix are usually denoted by",
+      "options": [
+        "small letters",
+        "bold capital letters",
+        "capital letters",
+        "Roman numerals only"
+      ],
+      "correctAnswer": "small letters"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "What is the size of the matrix $A=\\begin{bmatrix}2&-3&5\\\\1&0&-4\\end{bmatrix}$?",
+      "options": [
+        "$3\\times3$",
+        "$2\\times2$",
+        "$3\\times2$",
+        "$2\\times3$"
+      ],
+      "correctAnswer": "$2\\times3$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "For $A=\\begin{bmatrix}2&-3&5\\\\1&0&-4\\end{bmatrix}$, what is the entry $a_{12}$?",
+      "options": [
+        "$-3$",
+        "$-2$",
+        "$2$",
+        "$1$"
+      ],
+      "correctAnswer": "$-3$"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "For $A=\\begin{bmatrix}2&-3&5\\\\1&0&-4\\end{bmatrix}$, what is the entry $a_{21}$?",
+      "options": [
+        "$5$",
+        "$2$",
+        "$1$",
+        "$-3$"
+      ],
+      "correctAnswer": "$1$"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "For $A=\\begin{bmatrix}2&-3&5\\\\1&0&-4\\end{bmatrix}$, what is the entry $a_{23}$?",
+      "options": [
+        "$-3$",
+        "$-4$",
+        "$5$",
+        "$4$"
+      ],
+      "correctAnswer": "$-4$"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "What is the size of the matrix $B=\\begin{bmatrix}-2\\\\5\\\\0\\\\7\\end{bmatrix}$?",
+      "options": [
+        "$4\\times1$",
+        "$1\\times4$",
+        "$2\\times2$",
+        "$4\\times4$"
+      ],
+      "correctAnswer": "$4\\times1$"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "For $B=\\begin{bmatrix}-2\\\\5\\\\0\\\\7\\end{bmatrix}$, what is the entry $b_{31}$?",
+      "options": [
+        "$7$",
+        "$0$",
+        "$-2$",
+        "$5$"
+      ],
+      "correctAnswer": "$0$"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "What is the size of the matrix $C=\\begin{bmatrix}3&-1&4&0&8\\end{bmatrix}$?",
+      "options": [
+        "$5\\times1$",
+        "$1\\times5$",
+        "$1\\times4$",
+        "$5\\times5$"
+      ],
+      "correctAnswer": "$1\\times5$"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "For $C=\\begin{bmatrix}3&-1&4&0&8\\end{bmatrix}$, what is the entry $c_{14}$?",
+      "options": [
+        "$4$",
+        "$0$",
+        "$8$",
+        "$-1$"
+      ],
+      "correctAnswer": "$0$"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "What is the size of the matrix $E=\\begin{bmatrix}-7\\end{bmatrix}$?",
+      "options": [
+        "$2\\times2$",
+        "$1\\times2$",
+        "$1\\times1$",
+        "$2\\times1$"
+      ],
+      "correctAnswer": "$1\\times1$"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "In a matrix $A$, the entry $a_{32}$ is found in",
+      "options": [
+        "the 2nd row and 2nd column",
+        "the 3rd row and 3rd column",
+        "the 3rd row and 2nd column",
+        "the 2nd row and 3rd column"
+      ],
+      "correctAnswer": "the 3rd row and 2nd column"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "How many entries in total does a $4\\times1$ matrix have?",
+      "options": [
+        "$16$",
+        "$4$",
+        "$5$",
+        "$1$"
+      ],
+      "correctAnswer": "$4$"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "How many entries in total does a $3\\times5$ matrix have?",
+      "options": [
+        "$15$",
+        "$8$",
+        "$25$",
+        "$2$"
+      ],
+      "correctAnswer": "$15$"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Consider the matrix $M=\\begin{bmatrix}25&28&30&15\\\\26&24&20&35\\end{bmatrix}$ whose rows give Male and Female students (in that order) and whose columns give Sections 1, 2, 3 and 4 of Grade 11. How many female students are in Section 3?",
+      "options": [
+        "$24$",
+        "$35$",
+        "$30$",
+        "$20$"
+      ],
+      "correctAnswer": "$20$"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Consider the matrix $M=\\begin{bmatrix}25&28&30&15\\\\26&24&20&35\\end{bmatrix}$ whose rows give Male and Female students (in that order) and whose columns give Sections 1, 2, 3 and 4 of Grade 11. How many male students are in Section 2?",
+      "options": [
+        "$24$",
+        "$15$",
+        "$28$",
+        "$25$"
+      ],
+      "correctAnswer": "$28$"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Consider the matrix $M=\\begin{bmatrix}25&28&30&15\\\\26&24&20&35\\end{bmatrix}$ whose rows give Male and Female students (in that order) and whose columns give Sections 1, 2, 3 and 4 of Grade 11. How many female students are in Section 4?",
+      "options": [
+        "$15$",
+        "$26$",
+        "$20$",
+        "$35$"
+      ],
+      "correctAnswer": "$35$"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Consider the matrix $M=\\begin{bmatrix}25&28&30&15\\\\26&24&20&35\\end{bmatrix}$ whose rows give Male and Female students (in that order) and whose columns give Sections 1, 2, 3 and 4 of Grade 11. What is the size of $M$?",
+      "options": [
+        "$2\\times2$",
+        "$4\\times4$",
+        "$4\\times2$",
+        "$2\\times4$"
+      ],
+      "correctAnswer": "$2\\times4$"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "If $b_{23}=-6$ is an entry of a matrix $B$, in which position is the number $-6$ located?",
+      "options": [
+        "row $2$, column $3$",
+        "column $2$, row $3$",
+        "row $3$, column $2$",
+        "row $2$, row $3$"
+      ],
+      "correctAnswer": "row $2$, column $3$"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Which of the following matrices has size $3\\times2$?",
+      "options": [
+        "$\\begin{bmatrix}1&2&0\\\\3&4&0\\\\5&6&1\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&3&5\\\\2&4&6\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&2\\\\3&4\\\\5&6\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}1&2\\\\3&4\\\\5&6\\end{bmatrix}$"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "In the matrix $B=\\begin{bmatrix}4&7\\\\-2&5\\\\8&-3\\end{bmatrix}$, which entry equals $8$?",
+      "options": [
+        "$b_{32}$",
+        "$b_{13}$",
+        "$b_{31}$",
+        "$b_{21}$"
+      ],
+      "correctAnswer": "$b_{31}$"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "In the matrix $B=\\begin{bmatrix}4&7\\\\-2&5\\\\8&-3\\end{bmatrix}$, which entry equals $-3$?",
+      "options": [
+        "$b_{12}$",
+        "$b_{23}$",
+        "$b_{31}$",
+        "$b_{32}$"
+      ],
+      "correctAnswer": "$b_{32}$"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "The size $m\\times n$ of a matrix is read as",
+      "options": [
+        "$m$ by $n$",
+        "$n$ by $m$",
+        "$m$ plus $n$",
+        "$n$ minus $m$"
+      ],
+      "correctAnswer": "$m$ by $n$"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{2\\times3}$ be defined by $a_{ij}=i+j$. Find $a_{12}$.",
+      "options": [
+        "$3$",
+        "$5$",
+        "$4$",
+        "$2$"
+      ],
+      "correctAnswer": "$3$"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Let $A=(a_{ij})_{3\\times2}$ be defined by $a_{ij}=2i-j$. Find $a_{31}$.",
+      "options": [
+        "$4$",
+        "$5$",
+        "$3$",
+        "$7$"
+      ],
+      "correctAnswer": "$5$"
+    }
+  ]
+}
