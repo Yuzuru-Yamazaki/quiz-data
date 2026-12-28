@@ -1,0 +1,377 @@
+{
+  "title": "3.3 Special Types of Matrices (Easy)",
+  "description": "Definitions and recognition of zero, row, column, square, diagonal, identity, scalar, triangular, symmetric and skew-symmetric matrices.",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "special-types-of-matrices",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A matrix with exactly one row and $n$ columns is called a __________.",
+      "options": [
+        "row matrix",
+        "column matrix",
+        "square matrix",
+        "zero matrix"
+      ],
+      "correctAnswer": "row matrix"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "A matrix with $m$ rows and exactly one column is called a __________.",
+      "options": [
+        "column matrix",
+        "row matrix",
+        "square matrix",
+        "diagonal matrix"
+      ],
+      "correctAnswer": "column matrix"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A matrix in which every entry equals $0$ is called a __________.",
+      "options": [
+        "zero matrix",
+        "identity matrix",
+        "row matrix",
+        "rectangular matrix"
+      ],
+      "correctAnswer": "zero matrix"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "A matrix whose number of rows equals its number of columns is called a __________.",
+      "options": [
+        "square matrix",
+        "row matrix",
+        "column matrix",
+        "diagonal matrix"
+      ],
+      "correctAnswer": "square matrix"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "A square matrix $A=(a_{ij})$ with $a_{ij}=0$ for all $i \\ne j$ is called a __________.",
+      "options": [
+        "diagonal matrix",
+        "scalar matrix",
+        "identity matrix",
+        "rectangular matrix"
+      ],
+      "correctAnswer": "diagonal matrix"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "A diagonal matrix whose diagonal entries all equal the same number $k$ is called a __________.",
+      "options": [
+        "scalar matrix",
+        "upper triangular matrix",
+        "row matrix",
+        "symmetric matrix"
+      ],
+      "correctAnswer": "scalar matrix"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "The scalar matrix $kI_n$ with $k=1$ is called the __________.",
+      "options": [
+        "identity matrix",
+        "zero matrix",
+        "column matrix",
+        "rectangular matrix"
+      ],
+      "correctAnswer": "identity matrix"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which symbol denotes the $n \\times n$ identity matrix?",
+      "options": [
+        "$I_n$",
+        "$O_n$",
+        "$A^T$",
+        "$nI$"
+      ],
+      "correctAnswer": "$I_n$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "For a square matrix $A=(a_{ij})$, the condition $a_{ij}=0$ for all $i>j$ defines a __________.",
+      "options": [
+        "upper triangular matrix",
+        "lower triangular matrix",
+        "strictly upper triangular matrix",
+        "diagonal matrix"
+      ],
+      "correctAnswer": "upper triangular matrix"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "For a square matrix $A=(a_{ij})$, the condition $a_{ij}=0$ for all $i<j$ defines a __________.",
+      "options": [
+        "lower triangular matrix",
+        "upper triangular matrix",
+        "strictly lower triangular matrix",
+        "diagonal matrix"
+      ],
+      "correctAnswer": "lower triangular matrix"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "An upper triangular matrix whose diagonal entries are all $0$ is called __________.",
+      "options": [
+        "strictly upper triangular",
+        "strictly lower triangular",
+        "lower triangular",
+        "diagonal matrix"
+      ],
+      "correctAnswer": "strictly upper triangular"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "A lower triangular matrix whose diagonal entries are all $0$ is called __________.",
+      "options": [
+        "strictly lower triangular",
+        "strictly upper triangular",
+        "upper triangular",
+        "diagonal matrix"
+      ],
+      "correctAnswer": "strictly lower triangular"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "A square matrix $A$ satisfying $A^T=A$ is called __________.",
+      "options": [
+        "symmetric",
+        "skew-symmetric",
+        "upper triangular",
+        "diagonal"
+      ],
+      "correctAnswer": "symmetric"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "A square matrix $A$ satisfying $A^T=-A$ is called __________.",
+      "options": [
+        "skew-symmetric",
+        "symmetric",
+        "upper triangular",
+        "diagonal"
+      ],
+      "correctAnswer": "skew-symmetric"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "For a symmetric matrix $A=(a_{ij})$, which equality holds for all $i,j$?",
+      "options": [
+        "$a_{ij}=a_{ji}$",
+        "$a_{ij}=-a_{ji}$",
+        "$a_{ij}=0$",
+        "$a_{ii}=0$"
+      ],
+      "correctAnswer": "$a_{ij}=a_{ji}$"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "For a skew-symmetric matrix $A=(a_{ij})$, which equality holds for all $i,j$?",
+      "options": [
+        "$a_{ij}=-a_{ji}$",
+        "$a_{ij}=a_{ji}$",
+        "$a_{ij}=-a_{ii}$",
+        "$a_{ij}=a_{ji}=0$"
+      ],
+      "correctAnswer": "$a_{ij}=-a_{ji}$"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "What is every diagonal entry $a_{ii}$ of a skew-symmetric matrix?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$-1$",
+        "$\\frac{1}{2}$"
+      ],
+      "correctAnswer": "$0$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}0&0 \\\\ 0&0\\end{bmatrix}$.",
+      "options": [
+        "zero matrix",
+        "identity matrix",
+        "row matrix",
+        "rectangular matrix"
+      ],
+      "correctAnswer": "zero matrix"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}2&0&-3&5\\end{bmatrix}$.",
+      "options": [
+        "row matrix",
+        "column matrix",
+        "square matrix",
+        "diagonal matrix"
+      ],
+      "correctAnswer": "row matrix"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}1 \\\\ -4 \\\\ 7\\end{bmatrix}$.",
+      "options": [
+        "column matrix",
+        "row matrix",
+        "square matrix",
+        "diagonal matrix"
+      ],
+      "correctAnswer": "column matrix"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}1&0&0 \\\\ 0&1&0 \\\\ 0&0&1\\end{bmatrix}$.",
+      "options": [
+        "identity matrix",
+        "zero matrix",
+        "column matrix",
+        "rectangular matrix"
+      ],
+      "correctAnswer": "identity matrix"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}2&0&0 \\\\ 0&-5&0 \\\\ 0&0&7\\end{bmatrix}$.",
+      "options": [
+        "diagonal matrix",
+        "scalar matrix",
+        "identity matrix",
+        "rectangular matrix"
+      ],
+      "correctAnswer": "diagonal matrix"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}-2&0&0 \\\\ 0&-2&0 \\\\ 0&0&-2\\end{bmatrix}$.",
+      "options": [
+        "scalar matrix",
+        "identity matrix",
+        "zero matrix",
+        "rectangular matrix"
+      ],
+      "correctAnswer": "scalar matrix"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}1&3&5 \\\\ 0&2&4 \\\\ 0&0&6\\end{bmatrix}$.",
+      "options": [
+        "upper triangular matrix",
+        "lower triangular matrix",
+        "diagonal matrix",
+        "scalar matrix"
+      ],
+      "correctAnswer": "upper triangular matrix"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}1&0&0 \\\\ -2&4&0 \\\\ 5&3&6\\end{bmatrix}$.",
+      "options": [
+        "lower triangular matrix",
+        "upper triangular matrix",
+        "diagonal matrix",
+        "scalar matrix"
+      ],
+      "correctAnswer": "lower triangular matrix"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}3&4 \\\\ 4&-1\\end{bmatrix}$.",
+      "options": [
+        "symmetric matrix",
+        "skew-symmetric matrix",
+        "diagonal matrix",
+        "upper triangular matrix"
+      ],
+      "correctAnswer": "symmetric matrix"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Classify $\\begin{bmatrix}0&2&-3 \\\\ -2&0&5 \\\\ 3&-5&0\\end{bmatrix}$.",
+      "options": [
+        "skew-symmetric matrix",
+        "symmetric matrix",
+        "strictly upper triangular matrix",
+        "identity matrix"
+      ],
+      "correctAnswer": "skew-symmetric matrix"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "The sum of the diagonal elements of a square matrix $A$ is called the __________.",
+      "options": [
+        "trace of $A$",
+        "determinant of $A$",
+        "order of $A$",
+        "transpose of $A$"
+      ],
+      "correctAnswer": "trace of $A$"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "How many diagonal entries does a $4 \\times 4$ matrix have?",
+      "options": [
+        "$4$",
+        "$8$",
+        "$12$",
+        "$16$"
+      ],
+      "correctAnswer": "$4$"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Which of the following matrices is symmetric?",
+      "options": [
+        "$\\begin{bmatrix}1&2 \\\\ 2&3\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&2 \\\\ 0&3\\end{bmatrix}$",
+        "$\\begin{bmatrix}0&2 \\\\ -2&0\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&2 \\\\ 3&4\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}1&2 \\\\ 2&3\\end{bmatrix}$"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "title": "3.6 Solutions of Systems of Linear Equations (Hard)",
+  "description": "Parametric solution sets, system equivalence, parameter conditions for consistency and solution counts, and advanced elimination.",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "hard",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "solutions-of-linear-systems",
+    "hard"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Find the general solution set of the system $\\begin{cases}x + y + 3z=-3\\\\-2x - 2y - 6z=6\\end{cases}$ in terms of parameters $s$ and $t$.",
+      "options": [
+        "$\\{(-3t-s-3, s, t+2):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(-3t-s-3, s, t):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(-3t-s-2, s, t):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(-3t-s-3, s, t+1):s,t\\in\\mathbb{R}\\}$"
+      ],
+      "correctAnswer": "$\\{(-3t-s-3, s, t):s,t\\in\\mathbb{R}\\}$"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Using parameters $s$ and $t$, determine the solution set of the system $\\begin{cases}2x + y + z + 3w=18\\\\-x + 2y - z - 2w=-9\\\\5y - z - w=0\\end{cases}$.",
+      "options": [
+        "$\\{(-\\frac{8}{5}t-\\frac{3}{5}s+9, \\frac{1}{5}t+\\frac{1}{5}s, s, -t):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(-\\frac{8}{5}t-\\frac{3}{5}s+9, \\frac{1}{5}t+\\frac{1}{5}s, s, t):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(-\\frac{13}{5}t-\\frac{3}{5}s+9, \\frac{1}{5}t+\\frac{1}{5}s, s, t):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(-\\frac{8}{5}t-\\frac{3}{5}s+9, \\frac{1}{5}t+\\frac{1}{5}s, s, t-s):s,t\\in\\mathbb{R}\\}$"
+      ],
+      "correctAnswer": "$\\{(-\\frac{8}{5}t-\\frac{3}{5}s+9, \\frac{1}{5}t+\\frac{1}{5}s, s, t):s,t\\in\\mathbb{R}\\}$"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "A system in $x,y,z,w$ has RREF augmented matrix $M=\\left[\\begin{array}{cccc|c}1&2&0&1&-1\\\\0&0&1&-2&-1\\\\0&0&0&0&0\\end{array}\\right]$. Taking $y=s$ and $w=t$, find its general solution set.",
+      "options": [
+        "$\\{(-t-2s+1, s+2, 2t-1, t):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(-t-2s-1, s, 2t-1, t):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(-t-2s, s, 2t+s-1, t):s,t\\in\\mathbb{R}\\}$",
+        "$\\{(-t-2s, s, 2t-1, t):s,t\\in\\mathbb{R}\\}$"
+      ],
+      "correctAnswer": "$\\{(-t-2s-1, s, 2t-1, t):s,t\\in\\mathbb{R}\\}$"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Which single linear equation in $x,y,z$ has $\\{(-2t-2s+4, s, t):s,t\\in\\mathbb{R}\\}$ as its solution set?",
+      "options": [
+        "$x + 2y + 2z=5$",
+        "$x + 2y + 2z=4$",
+        "$x + 2y + 2z=6$",
+        "$x + 3y + 2z=4$"
+      ],
+      "correctAnswer": "$x + 2y + 2z=4$"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "For the parametric solution set $\\{(-t+\\frac{6}{5}, t+\\frac{7}{5}, t):t\\in\\mathbb{R}\\}$, which value of $t$ gives the point $(\\frac{16}{5}, -\\frac{3}{5}, -2)$?",
+      "options": [
+        "$-2$",
+        "$0$",
+        "$-1$",
+        "$-3$"
+      ],
+      "correctAnswer": "$-2$"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "In the solution set $\\{(\\frac{1}{2}t-\\frac{1}{2}s+\\frac{3}{2}, s, t):s,t\\in\\mathbb{R}\\}$, which ordered pair $(s, t)$ yields the point $(0, 2, -1)$?",
+      "options": [
+        "$(-1, 2)$",
+        "$(3, -1)$",
+        "$(2, -2)$",
+        "$(2, -1)$"
+      ],
+      "correctAnswer": "$(2, -1)$"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which ordered triple belongs to the set $\\{(\\frac{1}{2}t-\\frac{1}{2}s+\\frac{3}{2}, s, t):s,t\\in\\mathbb{R}\\}$?",
+      "options": [
+        "$(0, 1, -2)$",
+        "$(0, 0, -4)$",
+        "$(-4, -1, 4)$",
+        "$(1, 4, -5)$"
+      ],
+      "correctAnswer": "$(0, 1, -2)$"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Given that $(x,y)=(2,-1)$ satisfies every equation of $\\begin{cases}kx + y=3\\\\x + ky=0\\\\2x - y=5\\end{cases}$, find the value of $k$.",
+      "options": [
+        "$4$",
+        "$2$",
+        "$1$",
+        "$3$"
+      ],
+      "correctAnswer": "$2$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "For which value of $k$ does $\\begin{cases}x + ky=2\\\\kx + 9y=6\\end{cases}$ have infinitely many solutions?",
+      "options": [
+        "$-2$",
+        "$3$",
+        "$-3$",
+        "$2$"
+      ],
+      "correctAnswer": "$3$"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Determine $k$ so that the system $\\begin{cases}x + ky=2\\\\kx + 9y=6\\end{cases}$ has no real solution.",
+      "options": [
+        "$-3$",
+        "$6$",
+        "$3$",
+        "$-6$"
+      ],
+      "correctAnswer": "$-3$"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "For which real values of $k$ does the system $\\begin{cases}x + ky=2\\\\kx + 9y=6\\end{cases}$ have a unique solution?",
+      "options": [
+        "$k \\ne 3$",
+        "$k \\notin \\{-3, 3\\}$",
+        "$k \\notin \\{-3, 0, 3\\}$",
+        "$k \\ne -3$"
+      ],
+      "correctAnswer": "$k \\notin \\{-3, 3\\}$"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "For which real values of $k$ does the homogeneous system with coefficient matrix $A(k)=\\begin{bmatrix}0&0&2\\\\0&k - 4&7\\\\k - 1&-k + 6&-6\\end{bmatrix}$ have nontrivial solutions?",
+      "options": [
+        "$k \\in \\{-1, 4\\}$",
+        "$k \\in \\{-1, -4\\}$",
+        "$k \\in \\{1, -4\\}$",
+        "$k \\in \\{1, 4\\}$"
+      ],
+      "correctAnswer": "$k \\in \\{1, 4\\}$"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "For which value of $k$ is the system $\\begin{cases}x + y=3\\\\2x - y=0\\\\x + ky=5\\end{cases}$ consistent (has at least one solution)?",
+      "options": [
+        "$2$",
+        "$1$",
+        "$-2$",
+        "$3$"
+      ],
+      "correctAnswer": "$2$"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Find the value of $k$ for which the matrix $R(k)=\\begin{bmatrix}1&2&0&3\\\\0&k&1&4\\\\0&0&0&0\\end{bmatrix}$ is in reduced row echelon form.",
+      "options": [
+        "$-1$",
+        "$1$",
+        "$0$",
+        "$2$"
+      ],
+      "correctAnswer": "$0$"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "For which real values of $k$ is $S(k)=\\begin{bmatrix}1&2&3&4\\\\0&k-3&1&2\\\\0&0&1&5\\end{bmatrix}$ in row echelon form?",
+      "options": [
+        "$k > 3$",
+        "$k \\ne 3$",
+        "$k \\ne -3$",
+        "$k \\ne 0$"
+      ],
+      "correctAnswer": "$k \\ne 3$"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "For which value of $k$ does the system with augmented matrix $M(k)=\\left[\\begin{array}{cc|c}1&2&4\\\\2&k&7\\end{array}\\right]$ have no solution?",
+      "options": [
+        "$2$",
+        "$-4$",
+        "$0$",
+        "$4$"
+      ],
+      "correctAnswer": "$4$"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Find $k$ so that $M(k)=\\left[\\begin{array}{ccc|c}1&k&0&2\\\\0&0&1&5\\\\0&0&0&0\\end{array}\\right]$ is in RREF and $(x,y,z)=(1,1,5)$ is a solution of its system.",
+      "options": [
+        "$2$",
+        "$1$",
+        "$-1$",
+        "$0$"
+      ],
+      "correctAnswer": "$1$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "In reducing $M=\\left[\\begin{array}{ccc|c}3&0&-1&-2\\\\-2&1&3&4\\\\4&0&0&-3\\end{array}\\right]$, perform in order $R_2 \\to R_2 - R_1$, $R_3 \\to R_3 - R_1$, and $R_3 \\to R_3 + 2R_2$. What is the entry in row $3$, column $4$ after these three operations?",
+      "options": [
+        "$11$",
+        "$-1$",
+        "$-13$",
+        "$7$"
+      ],
+      "correctAnswer": "$11$"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Starting with $M=\\left[\\begin{array}{ccc|c}4&1&0&3\\\\0&2&4&-2\\\\-2&2&-2&-2\\end{array}\\right]$, apply $R_1 \\leftrightarrow R_2$, then $R_3 \\to R_3 + R_1$, then $R_3 \\to R_3 - R_2$ in the given order. What is row $3$ of the resulting matrix (written as an ordered 4-tuple)?",
+      "options": [
+        "$(2, 1, -6, 3)$",
+        "$(-2, 4, 2, -4)$",
+        "$(-6, 3, 2, -7)$",
+        "$(2, 5, 2, -1)$"
+      ],
+      "correctAnswer": "$(-6, 3, 2, -7)$"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Use Gaussian elimination on the augmented matrix of $S=\\begin{cases}x + y - 2z - 2w=2\\\\-x - 2y + 2z + 2w=-3\\\\-2x + 2y + 2z + w=-1\\\\x - 2y + 2z - 2w=-5\\end{cases}$ to find its unique solution $(x,y,z,w)$.",
+      "options": [
+        "$(1, 1, -1, 2)$",
+        "$(-1, 1, -1, 1)$",
+        "$(1, 1, -1, 1)$",
+        "$(-1, 2, -1, 1)$"
+      ],
+      "correctAnswer": "$(1, 1, -1, 1)$"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Apply the Gauss-Jordan Reduction Method to solve $S=\\begin{cases}3x + 2y + 3z=1\\\\-2x + 3y - z=-3\\\\-2x - y + 3z=9\\end{cases}$. Give the ordered triple $(x,y,z)$.",
+      "options": [
+        "$(-1, -1, 2)$",
+        "$(0, -1, 2)$",
+        "$(-1, -2, 2)$",
+        "$(-3, -1, 3)$"
+      ],
+      "correctAnswer": "$(-1, -1, 2)$"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "A system in $x,y,z,w$ has RREF augmented matrix $M=\\left[\\begin{array}{cccc|c}1&0&1&-1&-1\\\\0&1&2&-3&1\\\\0&0&0&0&0\\end{array}\\right]$. Taking $z=s$ and $w=t$, find the solution with $s=2$ and $t=-1$.",
+      "options": [
+        "$(-4, -6, 2, -1)$",
+        "$(2, 9, -1, 2)$",
+        "$(-5, -9, 2, -2)$",
+        "$(-5, -8, 3, -1)$"
+      ],
+      "correctAnswer": "$(-4, -6, 2, -1)$"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Given the RREF augmented matrix $M=\\left[\\begin{array}{cccc|c}0&1&0&-1&-3\\\\0&0&1&-3&-3\\\\0&0&0&0&0\\end{array}\\right]$ for $(x,y,z,w)$, setting $x=s$ and $w=t$, which ordered quadruple corresponds to $s=-1,\\ t=3$?",
+      "options": [
+        "$(-1, 0, 6, 3)$",
+        "$(3, -4, -6, -1)$",
+        "$(-2, 0, 6, 3)$",
+        "$(-1, 1, 9, 4)$"
+      ],
+      "correctAnswer": "$(-1, 0, 6, 3)$"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "According to Definition 3.24, which system of three equations is equivalent to $S=\\begin{cases}x - 2y=4\\\\2x + 2y=-10\\end{cases}$?",
+      "options": [
+        "$\\begin{cases}x - 2y=5\\\\2x + 2y=-11\\\\3x=-6\\end{cases}$",
+        "$\\begin{cases}x - 2y=4\\\\2x + 2y=-10\\\\3x=-9\\end{cases}$",
+        "$\\begin{cases}x - 2y=4\\\\2x + 2y=-10\\\\3x=-6\\end{cases}$",
+        "$\\begin{cases}x - 2y=4\\\\3x + 2y=-8\\\\3x=-6\\end{cases}$"
+      ],
+      "correctAnswer": "$\\begin{cases}x - 2y=4\\\\2x + 2y=-10\\\\3x=-6\\end{cases}$"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Two systems in $x,y$ are equivalent whenever their solution sets coincide, even if both sets are empty. Which system is equivalent to $S=\\begin{cases}x + 2y=3\\\\2x + 4y=9\\end{cases}$?",
+      "options": [
+        "$\\begin{cases}-2x + 3y=1\\\\-4x + 6y=0\\end{cases}$",
+        "$\\begin{cases}-2x - 2y=-3\\\\2x + 3y=7\\end{cases}$",
+        "$\\begin{cases}-2x + 3y=1\\\\3x - 3y=4\\end{cases}$",
+        "$\\begin{cases}3x + 2y=-5\\\\3x - 3y=7\\end{cases}$"
+      ],
+      "correctAnswer": "$\\begin{cases}-2x + 3y=1\\\\-4x + 6y=0\\end{cases}$"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Which of the following systems is NOT equivalent to $S=\\begin{cases}x - y + 2z=5\\\\x - y - z=-1\\\\3z=6\\end{cases}$?",
+      "options": [
+        "$\\begin{cases}-x + y - 2z=-5\\\\x - y - z=-1\\\\-6z=-12\\end{cases}$",
+        "$\\begin{cases}x - y + 2z=7\\\\x - y - z=-1\\\\3z=6\\end{cases}$",
+        "$\\begin{cases}x - y + 2z=5\\\\3z=6\\\\-2x + 2y + 2z=2\\end{cases}$",
+        "$\\begin{cases}3z=6\\\\-x + y + z=1\\\\x - y + 2z=5\\end{cases}$"
+      ],
+      "correctAnswer": "$\\begin{cases}x - y + 2z=7\\\\x - y - z=-1\\\\3z=6\\end{cases}$"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Applying the Gauss-Jordan Reduction Method to the augmented matrix of $S=\\begin{cases}x - y - z=2\\\\-x + y + 2z=-4\\\\x + 3y + z=-10\\end{cases}$ produces which equivalent system?",
+      "options": [
+        "$\\begin{cases}x=0\\\\y=-2\\\\z=-2\\end{cases}$",
+        "$\\begin{cases}x=-2\\\\y=0\\\\z=-2\\end{cases}$",
+        "$\\begin{cases}x=-2\\\\y=-2\\\\z=-2\\end{cases}$",
+        "$\\begin{cases}x=-2\\\\y=-3\\\\z=-2\\end{cases}$"
+      ],
+      "correctAnswer": "$\\begin{cases}x=-2\\\\y=-2\\\\z=-2\\end{cases}$"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "For which value of $b$ does $\\begin{cases}-x + y + 3z=-2\\\\x - y - z=0\\\\-3x + 3y + 7z=b\\end{cases}$ have infinitely many solutions?",
+      "options": [
+        "$-4$",
+        "$-2$",
+        "$-3$",
+        "$-5$"
+      ],
+      "correctAnswer": "$-4$"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Determine the reduced row echelon form (RREF) of the augmented matrix $M=\\left[\\begin{array}{cccc|c}0&0&0&1&1\\\\0&1&-1&0&-1\\\\1&0&2&0&-1\\\\0&0&0&1&1\\end{array}\\right]$.",
+      "options": [
+        "$\\left[\\begin{array}{cccc|c}1&0&2&0&-1\\\\0&1&-1&0&-1\\\\0&0&0&1&1\\\\0&0&0&0&0\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cccc|c}1&0&2&0&-1\\\\0&0&0&0&0\\\\0&0&0&1&1\\\\0&1&-1&0&-1\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cccc|c}1&0&2&0&-1\\\\0&1&-1&-1&-2\\\\0&0&0&1&1\\\\0&0&0&0&0\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cccc|c}1&0&-3&0&-1\\\\0&1&-1&0&-1\\\\0&0&0&1&1\\\\0&0&0&0&0\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{cccc|c}1&0&2&0&-1\\\\0&1&-1&0&-1\\\\0&0&0&1&1\\\\0&0&0&0&0\\end{array}\\right]$"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "A Gaussian elimination step produces the REF augmented matrix $M=\\left[\\begin{array}{ccc|c}-2&2&0&-2\\\\0&-2&2&4\\\\0&0&2&-2\\end{array}\\right]$ for unknowns $x,y,z$. What value of $x$ is obtained by back-substitution?",
+      "options": [
+        "$-\\frac{3}{2}$",
+        "$-2$",
+        "$-3$",
+        "$-1$"
+      ],
+      "correctAnswer": "$-2$"
+    }
+  ]
+}

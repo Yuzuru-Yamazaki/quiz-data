@@ -1,0 +1,377 @@
+{
+  "title": "3.5 Systems of Linear Equations with Two or Three Variables (Easy)",
+  "description": "Linear equations in two or three variables, checking solutions, augmented matrices, simple 2x2 systems and geometric meaning",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "easy",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "systems-of-linear-equations",
+    "easy"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "How many variables are in the linear equation $2x - y = 5$?",
+      "options": [
+        "one",
+        "two",
+        "three",
+        "four"
+      ],
+      "correctAnswer": "two"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "How many variables are in the linear equation $2x + 3y + 4z = 5$?",
+      "options": [
+        "one",
+        "two",
+        "four or more",
+        "three"
+      ],
+      "correctAnswer": "three"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "In the linear equation $ax + by = c$, what are $a$ and $b$ called?",
+      "options": [
+        "the constant terms",
+        "coefficients",
+        "unknowns",
+        "solutions"
+      ],
+      "correctAnswer": "coefficients"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "In the linear equation $ax + by + cz = d$, what is $d$ called?",
+      "options": [
+        "the constant term",
+        "the coefficient matrix",
+        "the variable vector",
+        "the free variable"
+      ],
+      "correctAnswer": "the constant term"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "How many equations and variables are in the system $\\begin{cases}x+y=30\\\\y=x+4\\end{cases}$?",
+      "options": [
+        "2 equations in 2 variables",
+        "2 equations in 3 variables",
+        "3 equations in 2 variables",
+        "1 equation in 2 variables"
+      ],
+      "correctAnswer": "2 equations in 2 variables"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "A solution to a system of linear equations is an ordered pair or triple that satisfies __________.",
+      "options": [
+        "every equation",
+        "only the first equation",
+        "exactly one equation",
+        "the coefficient matrix"
+      ],
+      "correctAnswer": "every equation"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Which ordered pair is a solution of $x - y = 5$?",
+      "options": [
+        "$(6,1)$",
+        "$(2,3)$",
+        "$(1,6)$",
+        "$(-1,4)$"
+      ],
+      "correctAnswer": "$(6,1)$"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Which ordered pair is a solution of $2x + y = 4$?",
+      "options": [
+        "$(2,0)$",
+        "$(0,2)$",
+        "$(1,1)$",
+        "$(3,0)$"
+      ],
+      "correctAnswer": "$(2,0)$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Which ordered triple is a solution of $x + y + z = 6$?",
+      "options": [
+        "$(1,2,3)$",
+        "$(1,1,3)$",
+        "$(2,2,3)$",
+        "$(0,2,3)$"
+      ],
+      "correctAnswer": "$(1,2,3)$"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Which ordered pair satisfies both $x + y = 5$ and $x - y = 1$?",
+      "options": [
+        "$(3,2)$",
+        "$(2,3)$",
+        "$(4,1)$",
+        "$(5,0)$"
+      ],
+      "correctAnswer": "$(3,2)$"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Write the augmented matrix of the system $\\begin{cases}x+y=3\\\\2x-y=0\\end{cases}$.",
+      "options": [
+        "$\\left[\\begin{array}{cc|c}1&1&3\\\\2&-1&0\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}1&1&3\\\\2&1&0\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}1&2&3\\\\1&-1&0\\end{array}\\right]$",
+        "$\\left[\\begin{array}{cc|c}1&1&0\\\\2&-1&3\\end{array}\\right]$"
+      ],
+      "correctAnswer": "$\\left[\\begin{array}{cc|c}1&1&3\\\\2&-1&0\\end{array}\\right]$"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Write the coefficient matrix of the system $\\begin{cases}x+y=3\\\\2x-y=0\\end{cases}$.",
+      "options": [
+        "$\\begin{bmatrix}1&1\\\\2&-1\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&1\\\\2&1\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&2\\\\1&-1\\end{bmatrix}$",
+        "$\\begin{bmatrix}1&1&3\\\\2&-1&0\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}1&1\\\\2&-1\\end{bmatrix}$"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "What is the constant vector $B$ in the matrix form $AX = B$ of $\\begin{cases}x+y=3\\\\2x-y=0\\end{cases}$?",
+      "options": [
+        "$\\begin{bmatrix}3\\\\0\\end{bmatrix}$",
+        "$\\begin{bmatrix}1\\\\2\\end{bmatrix}$",
+        "$\\begin{bmatrix}3\\\\3\\end{bmatrix}$",
+        "$\\begin{bmatrix}0\\\\3\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}3\\\\0\\end{bmatrix}$"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "In the matrix form $AX = B$ of a system of linear equations, what is $X$?",
+      "options": [
+        "the coefficient matrix",
+        "the augmented matrix",
+        "the variable vector",
+        "the constant vector"
+      ],
+      "correctAnswer": "the variable vector"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "How many rows and columns does the augmented matrix of 2 equations in 3 variables have?",
+      "options": [
+        "$2\\times 3$",
+        "$2\\times 4$",
+        "$3\\times 3$",
+        "$3\\times 4$"
+      ],
+      "correctAnswer": "$2\\times 4$"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "How many rows and columns does the coefficient matrix of 3 equations in 3 variables have?",
+      "options": [
+        "$2\\times 3$",
+        "$3\\times 2$",
+        "$3\\times 3$",
+        "$3\\times 4$"
+      ],
+      "correctAnswer": "$3\\times 3$"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Which system of equations has augmented matrix $\\left[\\begin{array}{cc|c}2&1&7\\\\1&-1&2\\end{array}\\right]$?",
+      "options": [
+        "$\\begin{cases}2x+y=7\\\\x-y=2\\end{cases}$",
+        "$\\begin{cases}2x+y=2\\\\x-y=7\\end{cases}$",
+        "$\\begin{cases}x+2y=7\\\\x-y=2\\end{cases}$",
+        "$\\begin{cases}2x+y=7\\\\x+y=2\\end{cases}$"
+      ],
+      "correctAnswer": "$\\begin{cases}2x+y=7\\\\x-y=2\\end{cases}$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "In the augmented matrix $\\left[\\begin{array}{ccc|c}1&2&0&5\\\\0&1&3&9\\\\1&1&2&8\\end{array}\\right]$, which column is the constant column?",
+      "options": [
+        "the first column",
+        "the second column",
+        "the third column",
+        "the fourth column"
+      ],
+      "correctAnswer": "the fourth column"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Which matrix is the coefficient matrix of the system with augmented matrix $\\left[\\begin{array}{cc|c}3&-1&4\\\\2&5&7\\end{array}\\right]$?",
+      "options": [
+        "$\\begin{bmatrix}3&-1\\\\2&5\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&-1&4\\\\2&5&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}3&4\\\\2&7\\end{bmatrix}$",
+        "$\\begin{bmatrix}-1&4\\\\5&7\\end{bmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{bmatrix}3&-1\\\\2&5\\end{bmatrix}$"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "How many columns does an augmented matrix have compared with the coefficient matrix of the same system?",
+      "options": [
+        "one fewer column",
+        "the same number",
+        "one more column",
+        "two more columns"
+      ],
+      "correctAnswer": "one more column"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "The sum of two natural numbers is 30 and the second number is 4 more than the first. What are the numbers?",
+      "options": [
+        "13 and 17",
+        "17 and 13",
+        "12 and 18",
+        "14 and 16"
+      ],
+      "correctAnswer": "13 and 17"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Solve the system $\\begin{cases}x+y=9\\\\x-y=5\\end{cases}$.",
+      "options": [
+        "$(7,2)$",
+        "$(2,7)$",
+        "$(6,3)$",
+        "$(5,4)$"
+      ],
+      "correctAnswer": "$(7,2)$"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "Solve the system $\\begin{cases}2x+y=8\\\\2x-y=4\\end{cases}$.",
+      "options": [
+        "$(3,2)$",
+        "$(2,3)$",
+        "$(3,4)$",
+        "$(4,0)$"
+      ],
+      "correctAnswer": "$(3,2)$"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "Solve the system $\\begin{cases}x=2\\\\3x+2y=12\\end{cases}$.",
+      "options": [
+        "$(2,3)$",
+        "$(3,2)$",
+        "$(2,4)$",
+        "$(4,2)$"
+      ],
+      "correctAnswer": "$(2,3)$"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Two lines that intersect at exactly one point give a system with __________.",
+      "options": [
+        "exactly one solution",
+        "no solution at all",
+        "infinitely many solutions",
+        "exactly two distinct solutions"
+      ],
+      "correctAnswer": "exactly one solution"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Two distinct parallel lines give a system with __________.",
+      "options": [
+        "exactly one solution",
+        "no solution at all",
+        "infinitely many solutions",
+        "exactly two distinct solutions"
+      ],
+      "correctAnswer": "no solution at all"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Two coincident (identical) lines give a system with __________.",
+      "options": [
+        "exactly one solution",
+        "no solution at all",
+        "infinitely many solutions",
+        "exactly two distinct solutions"
+      ],
+      "correctAnswer": "infinitely many solutions"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "A system of linear equations that has at least one solution is called __________.",
+      "options": [
+        "consistent",
+        "inconsistent",
+        "homogeneous",
+        "singular"
+      ],
+      "correctAnswer": "consistent"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Which solution does every homogeneous system $AX = 0$ always have?",
+      "options": [
+        "the trivial solution",
+        "exactly two solutions",
+        "no solution",
+        "only nontrivial solutions"
+      ],
+      "correctAnswer": "the trivial solution"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "Two notebooks and one pen cost 11 birr, and one notebook and one pen cost 7 birr. What is the cost of one notebook?",
+      "options": [
+        "4 birr",
+        "3 birr",
+        "5 birr",
+        "7 birr"
+      ],
+      "correctAnswer": "4 birr"
+    }
+  ]
+}

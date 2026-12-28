@@ -1,0 +1,377 @@
+{
+  "title": "3.8 Applications (Medium)",
+  "description": "Applications of matrices: modeling data, systems of linear equations, and interpreting matrix products in context",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "applications",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "A bakery buys 12 kg of flour at 40 Birr per kg and 5 kg of sugar at 60 Birr per kg, computed as $(12\\;\\;5)\\begin{pmatrix}40\\\\60\\end{pmatrix}$. Find the total cost in Birr.",
+      "options": [
+        "780",
+        "720",
+        "660",
+        "840"
+      ],
+      "correctAnswer": "780"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Shop A sells 4 shirts and 3 trousers; shop B sells 5 shirts and 2 trousers. With $Q=\\begin{pmatrix}4&3\\\\5&2\\end{pmatrix}$ (rows: A, B; columns: shirts, trousers) and $p=\\begin{pmatrix}200\\\\350\\end{pmatrix}$ Birr, find $Qp$.",
+      "options": [
+        "$\\begin{pmatrix}1850\\\\1700\\end{pmatrix}$",
+        "$\\begin{pmatrix}1700\\\\1850\\end{pmatrix}$",
+        "$\\begin{pmatrix}1800\\\\1750\\end{pmatrix}$",
+        "$\\begin{pmatrix}1850\\\\1800\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1850\\\\1700\\end{pmatrix}$"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Shop A sells 4 shirts and 3 trousers; shop B sells 5 shirts and 2 trousers. With $Q=\\begin{pmatrix}4&3\\\\5&2\\end{pmatrix}$ and prices $p=\\begin{pmatrix}200\\\\350\\end{pmatrix}$ Birr for shirts and trousers, find the combined revenue of both shops.",
+      "options": [
+        "3550",
+        "3400",
+        "3700",
+        "3250"
+      ],
+      "correctAnswer": "3550"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Shops X and Y sell notebooks and pens. Quantities are $Q=\\begin{pmatrix}20&30\\\\15&25\\end{pmatrix}$ (rows: X, Y) and week-by-week prices are $P=\\begin{pmatrix}10&12\\\\5&6\\end{pmatrix}$ (rows: notebook, pen; columns: week 1, week 2). Find $(QP)_{12}$.",
+      "options": [
+        "420",
+        "380",
+        "400",
+        "460"
+      ],
+      "correctAnswer": "420"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Shops X and Y sell notebooks and pens. Quantities are $Q=\\begin{pmatrix}20&30\\\\15&25\\end{pmatrix}$ (rows: X, Y) and prices are $P=\\begin{pmatrix}10&12\\\\5&6\\end{pmatrix}$ (rows: notebook, pen; columns: week 1, week 2). Find $(QP)_{21}$.",
+      "options": [
+        "275",
+        "250",
+        "300",
+        "325"
+      ],
+      "correctAnswer": "275"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Two café branches sell coffee and tea in quantities $Q=\\begin{pmatrix}50&40\\\\30&60\\end{pmatrix}$ (rows: branches 1, 2; columns: coffee, tea). Unit prices are $p=\\begin{pmatrix}30\\\\25\\end{pmatrix}$ Birr. Find the total coffee revenue across both branches.",
+      "options": [
+        "2400",
+        "2100",
+        "2700",
+        "2250"
+      ],
+      "correctAnswer": "2400"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Two café branches sell coffee and tea in quantities $Q=\\begin{pmatrix}50&40\\\\30&60\\end{pmatrix}$ (rows: branches 1, 2; columns: coffee, tea). Unit prices are $p=\\begin{pmatrix}30\\\\25\\end{pmatrix}$ Birr. Find the total tea revenue across both branches.",
+      "options": [
+        "2500",
+        "2400",
+        "2250",
+        "2750"
+      ],
+      "correctAnswer": "2500"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Supplier A charges 80 Birr per textbook and 35 Birr per workbook; supplier B charges 75 Birr per textbook and 30 Birr per workbook. A school orders 25 textbooks and 18 workbooks from A, and 30 textbooks and 20 workbooks from B. Find the cost at A and at B.",
+      "options": [
+        "$(2630\\;\\;2850)$",
+        "$(2850\\;\\;2630)$",
+        "$(2630\\;\\;2800)$",
+        "$(2600\\;\\;2850)$"
+      ],
+      "correctAnswer": "$(2630\\;\\;2850)$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "A 30% salt solution and a 20% salt solution are mixed to make 500 litres of 25% salt solution. How many litres of the 30% and 20% solutions are needed, in that order?",
+      "options": [
+        "250 and 250",
+        "300 and 200",
+        "200 and 300",
+        "275 and 225"
+      ],
+      "correctAnswer": "250 and 250"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "A chemist mixes a 6% salt solution with a 12% salt solution to obtain 300 g of a 10% salt solution. How many grams of the 6% and 12% solutions are used, in that order?",
+      "options": [
+        "100 and 200",
+        "200 and 100",
+        "150 and 150",
+        "120 and 180"
+      ],
+      "correctAnswer": "100 and 200"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "A train travels 700 km in the same time that a truck travels 500 km. The train's average speed is 10 km/h faster than the truck's. Find the truck's and the train's speeds in km/h, in that order.",
+      "options": [
+        "25 and 35",
+        "35 and 25",
+        "20 and 30",
+        "30 and 40"
+      ],
+      "correctAnswer": "25 and 35"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Two notebooks and three pens cost 85 Birr, while one notebook and two pens cost 50 Birr. Find the price of a notebook and the price of a pen in Birr, in that order.",
+      "options": [
+        "20 and 15",
+        "15 and 20",
+        "25 and 10",
+        "30 and 5"
+      ],
+      "correctAnswer": "20 and 15"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Adult tickets cost 50 Birr and child tickets cost 30 Birr. Exactly 120 tickets were sold for 5000 Birr. How many adult and child tickets were sold, in that order?",
+      "options": [
+        "70 and 50",
+        "50 and 70",
+        "60 and 60",
+        "80 and 40"
+      ],
+      "correctAnswer": "70 and 50"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "The sum of two numbers is 64 and the larger minus the smaller is 12. Find the larger and the smaller number, in that order.",
+      "options": [
+        "38 and 26",
+        "42 and 22",
+        "36 and 28",
+        "40 and 24"
+      ],
+      "correctAnswer": "38 and 26"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "A rectangle has perimeter 54 cm and its length is 5 cm more than its width. Find the length and the width in cm, in that order.",
+      "options": [
+        "16 and 11",
+        "17 and 10",
+        "15 and 12",
+        "18 and 9"
+      ],
+      "correctAnswer": "16 and 11"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "A farmer counts 40 chickens and goats with 112 legs altogether. How many chickens and how many goats are there, in that order?",
+      "options": [
+        "24 and 16",
+        "16 and 24",
+        "20 and 20",
+        "28 and 12"
+      ],
+      "correctAnswer": "24 and 16"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "A quantity matrix $Q$ has order $2\\times3$ and a price matrix $P$ has order $3\\times2$. What is the order of the product $QP$?",
+      "options": [
+        "$2\\times2$",
+        "$3\\times3$",
+        "$2\\times3$",
+        "$3\\times2$"
+      ],
+      "correctAnswer": "$2\\times2$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Rows of $Q$ are customers Ali and Sara, columns of $Q$ are three items, and columns of the price matrix $P$ are shops X and Y. What does $(QP)_{21}$ represent?",
+      "options": [
+        "Sara's total cost at shop Y",
+        "Ali's total cost at shop Y",
+        "Sara's total cost at shop X",
+        "Ali's total cost at shop X"
+      ],
+      "correctAnswer": "Sara's total cost at shop X"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "For a $2\\times3$ quantity matrix $Q$ and a $3\\times2$ price matrix $P$, which expression is defined for matrix multiplication?",
+      "options": [
+        "$QP$ only",
+        "$PQ$ only",
+        "both $QP$ and $PQ$",
+        "neither $QP$ nor $PQ$"
+      ],
+      "correctAnswer": "both $QP$ and $PQ$"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "Solve the system $2x+y=11$ and $x-y=4$ using an augmented matrix. What are $x$ and $y$, in that order?",
+      "options": [
+        "5 and 1",
+        "1 and 5",
+        "4 and 3",
+        "6 and 2"
+      ],
+      "correctAnswer": "5 and 1"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "The inverse of $\\begin{pmatrix}3&2\\\\1&1\\end{pmatrix}$ is $\\begin{pmatrix}1&-2\\\\-1&3\\end{pmatrix}$. Use it to solve $3x+2y=19$ and $x+y=7$. What are $x$ and $y$?",
+      "options": [
+        "5 and 2",
+        "2 and 5",
+        "4 and 3",
+        "6 and 1"
+      ],
+      "correctAnswer": "5 and 2"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "A manager buys 5 boxes of pens and 2 boxes of notebooks for 310 Birr; another buys 3 boxes of pens and 4 boxes of notebooks for 340 Birr. Find the price per box of pens and notebooks, in that order.",
+      "options": [
+        "40 and 55",
+        "55 and 40",
+        "45 and 50",
+        "35 and 60"
+      ],
+      "correctAnswer": "40 and 55"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "A chemist mixes a 40% acid solution and a 70% acid solution to make 100 litres of a 55% acid solution. How many litres of the 40% and 70% solutions are used, in that order?",
+      "options": [
+        "50 and 50",
+        "60 and 40",
+        "40 and 60",
+        "70 and 30"
+      ],
+      "correctAnswer": "50 and 50"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "10000 Birr is split between two accounts paying 6% and 10% simple annual interest, earning 760 Birr in one year. How much is invested at 6% and at 10%, in that order?",
+      "options": [
+        "6000 and 4000",
+        "4000 and 6000",
+        "5000 and 5000",
+        "7000 and 3000"
+      ],
+      "correctAnswer": "6000 and 4000"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Unit material requirements are $R=\\begin{pmatrix}2&3\\\\4&1\\end{pmatrix}$ (rows: products A, B; columns: materials M1, M2) and material costs are $c=\\begin{pmatrix}5\\\\8\\end{pmatrix}$ Birr. Find the material cost of one unit of product A.",
+      "options": [
+        "34",
+        "30",
+        "28",
+        "36"
+      ],
+      "correctAnswer": "34"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Unit material requirements are $R=\\begin{pmatrix}2&3\\\\4&1\\end{pmatrix}$ (rows: products A, B; columns: materials M1, M2) and material costs are $c=\\begin{pmatrix}5\\\\8\\end{pmatrix}$ Birr. Find the material cost of one unit of product B.",
+      "options": [
+        "28",
+        "34",
+        "24",
+        "32"
+      ],
+      "correctAnswer": "28"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Class 1 averages in Mathematics and English are $(78,\\;84)$ and class 2 averages are $(82,\\;80)$. With weight column $\\begin{pmatrix}0.6\\\\0.4\\end{pmatrix}$ for Mathematics and English, find class 1's weighted score.",
+      "options": [
+        "80.4",
+        "81.0",
+        "79.8",
+        "82.4"
+      ],
+      "correctAnswer": "80.4"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "Class 1 averages in Mathematics and English are $(78,\\;84)$ and class 2 averages are $(82,\\;80)$. With weight column $\\begin{pmatrix}0.6\\\\0.4\\end{pmatrix}$ for Mathematics and English, find class 2's weighted score.",
+      "options": [
+        "81.2",
+        "80.4",
+        "81.6",
+        "80.8"
+      ],
+      "correctAnswer": "81.2"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "Items A, B and C cost 10, 20 and 30 Birr each. A customer buys 2 of A, 3 of B and 1 of C. Compute the total cost using $(2\\;\\;3\\;\\;1)\\begin{pmatrix}10\\\\20\\\\30\\end{pmatrix}$.",
+      "options": [
+        "110",
+        "100",
+        "120",
+        "130"
+      ],
+      "correctAnswer": "110"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "A $2\\times3$ matrix $S$ lists quantities of three items sold by two shops, and $p$ is a $3\\times1$ column of unit prices. What is the order of $Sp$ and what does each entry give?",
+      "options": [
+        "$2\\times1$; total revenue of each shop",
+        "$1\\times2$; total revenue of each shop",
+        "$2\\times1$; revenue of each item",
+        "$3\\times1$; total revenue of each shop"
+      ],
+      "correctAnswer": "$2\\times1$; total revenue of each shop"
+    }
+  ]
+}

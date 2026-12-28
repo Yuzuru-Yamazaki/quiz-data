@@ -1,0 +1,377 @@
+{
+  "title": "3.7 Inverse of a Square Matrix (Medium)",
+  "description": "Computing 2x2 inverses with the adjugate formula, verifying AA^{-1}=I, product and scalar properties, and solving AX=b. Medium level, 30 questions.",
+  "folder": "School/Grade 11/Mathematics/Unit 3",
+  "field": "natural",
+  "anki": true,
+  "difficulty": "medium",
+  "tags": [
+    "mathematics",
+    "grade11",
+    "unit3",
+    "inverse-of-square-matrix",
+    "medium"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "anki": true,
+      "question": "Find $A^{-1}$ for $A = \\begin{pmatrix}1 & 1 \\\\ 1 & 2\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}-2 & 1 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 2 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}2 & -1 \\\\ -1 & 1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 1 \\\\ 2 & -1\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}2 & -1 \\\\ -1 & 1\\end{pmatrix}$"
+    },
+    {
+      "id": 2,
+      "anki": true,
+      "question": "Find $A^{-1}$ for $A = \\begin{pmatrix}3 & 1 \\\\ 2 & 1\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}-2 & 3 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 1 \\\\ 3 & -2\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 1 \\\\ 2 & -3\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 & -1 \\\\ -2 & 3\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1 & -1 \\\\ -2 & 3\\end{pmatrix}$"
+    },
+    {
+      "id": 3,
+      "anki": true,
+      "question": "Find $A^{-1}$ for $A = \\begin{pmatrix}4 & 1 \\\\ 3 & 1\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}1 & -1 \\\\ -3 & 4\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 1 \\\\ 3 & -4\\end{pmatrix}$",
+        "$\\begin{pmatrix}-3 & 4 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 1 \\\\ 4 & -3\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1 & -1 \\\\ -3 & 4\\end{pmatrix}$"
+    },
+    {
+      "id": 4,
+      "anki": true,
+      "question": "Find $A^{-1}$ for $A = \\begin{pmatrix}2 & 3 \\\\ 1 & 2\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}-3 & 2 \\\\ 2 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}2 & -3 \\\\ -1 & 2\\end{pmatrix}$",
+        "$\\begin{pmatrix}-2 & 3 \\\\ 1 & -2\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 2 \\\\ 2 & -3\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}2 & -3 \\\\ -1 & 2\\end{pmatrix}$"
+    },
+    {
+      "id": 5,
+      "anki": true,
+      "question": "Find $A^{-1}$ for $A = \\begin{pmatrix}3 & 2 \\\\ 1 & 1\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}-2 & 1 \\\\ 3 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 3 \\\\ 1 & -2\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 & -2 \\\\ -1 & 3\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 2 \\\\ 1 & -3\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1 & -2 \\\\ -1 & 3\\end{pmatrix}$"
+    },
+    {
+      "id": 6,
+      "anki": true,
+      "question": "Find $A^{-1}$ for $A = \\begin{pmatrix}2 & 5 \\\\ 1 & 3\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}-1 & 2 \\\\ 3 & -5\\end{pmatrix}$",
+        "$\\begin{pmatrix}-5 & 3 \\\\ 2 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-3 & 5 \\\\ 1 & -2\\end{pmatrix}$",
+        "$\\begin{pmatrix}3 & -5 \\\\ -1 & 2\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}3 & -5 \\\\ -1 & 2\\end{pmatrix}$"
+    },
+    {
+      "id": 7,
+      "anki": true,
+      "question": "Find $A^{-1}$ for $A = \\begin{pmatrix}5 & 2 \\\\ 2 & 1\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}1 & -2 \\\\ -2 & 5\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 2 \\\\ 2 & -5\\end{pmatrix}$",
+        "$\\begin{pmatrix}-2 & 5 \\\\ 1 & -2\\end{pmatrix}$",
+        "$\\begin{pmatrix}-2 & 1 \\\\ 5 & -2\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1 & -2 \\\\ -2 & 5\\end{pmatrix}$"
+    },
+    {
+      "id": 8,
+      "anki": true,
+      "question": "Find $A^{-1}$ for $A = \\begin{pmatrix}1 & 3 \\\\ 1 & 4\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}-3 & 4 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}4 & -3 \\\\ -1 & 1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-4 & 3 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 1 \\\\ 4 & -3\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}4 & -3 \\\\ -1 & 1\\end{pmatrix}$"
+    },
+    {
+      "id": 9,
+      "anki": true,
+      "question": "Find $A^{-1}$ in the form $\\frac{1}{2}(~{}~)$ for $A = \\begin{pmatrix}1 & 1 \\\\ 1 & 3\\end{pmatrix}$.",
+      "options": [
+        "$\\frac{1}{2}\\begin{pmatrix}-3 & 1 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\frac{1}{2}\\begin{pmatrix}-1 & 3 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\frac{1}{2}\\begin{pmatrix}3 & -1 \\\\ -1 & 1\\end{pmatrix}$",
+        "$\\frac{1}{2}\\begin{pmatrix}1 & 1 \\\\ 1 & 3\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\frac{1}{2}\\begin{pmatrix}3 & -1 \\\\ -1 & 1\\end{pmatrix}$"
+    },
+    {
+      "id": 10,
+      "anki": true,
+      "question": "Find $A^{-1}$ in the form $\\frac{1}{3}(~{}~)$ for $A = \\begin{pmatrix}2 & 1 \\\\ 1 & 2\\end{pmatrix}$.",
+      "options": [
+        "$\\frac{1}{3}\\begin{pmatrix}2 & 1 \\\\ 1 & 2\\end{pmatrix}$",
+        "$\\frac{1}{3}\\begin{pmatrix}-1 & 2 \\\\ 2 & -1\\end{pmatrix}$",
+        "$\\frac{1}{3}\\begin{pmatrix}-2 & 1 \\\\ 1 & -2\\end{pmatrix}$",
+        "$\\frac{1}{3}\\begin{pmatrix}2 & -1 \\\\ -1 & 2\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\frac{1}{3}\\begin{pmatrix}2 & -1 \\\\ -1 & 2\\end{pmatrix}$"
+    },
+    {
+      "id": 11,
+      "anki": true,
+      "question": "Let $A = \\begin{pmatrix}2 & 1 \\\\ 1 & 1\\end{pmatrix}$ and $B = \\begin{pmatrix}1 & -1 \\\\ -1 & 2\\end{pmatrix}$. Compute the $(1,1)$ entry of $AB$.",
+      "options": [
+        "$1$",
+        "$2$",
+        "$0$",
+        "$-1$"
+      ],
+      "correctAnswer": "$1$"
+    },
+    {
+      "id": 12,
+      "anki": true,
+      "question": "Let $A = \\begin{pmatrix}3 & 1 \\\\ 2 & 1\\end{pmatrix}$ and $B = \\begin{pmatrix}1 & -1 \\\\ -2 & 3\\end{pmatrix}$. Which statement is correct?",
+      "options": [
+        "$AB = 0_2$ and $BA = 0_2$",
+        "$AB = I_2$ and $BA = I_2$",
+        "$AB = 2I_2$ and $BA = 2I_2$",
+        "$AB = I_2$ and $BA = 2I_2$"
+      ],
+      "correctAnswer": "$AB = I_2$ and $BA = I_2$"
+    },
+    {
+      "id": 13,
+      "anki": true,
+      "question": "Let $A^{-1} = \\begin{pmatrix}1&-1\\\\0&1\\end{pmatrix}$ and $B^{-1} = \\begin{pmatrix}2&0\\\\1&1\\end{pmatrix}$. Find $(BA)^{-1}$.",
+      "options": [
+        "$\\begin{pmatrix}2&-2\\\\1&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&-1\\\\1&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1\\\\-1&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1&1\\\\-1&-1\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1&-1\\\\1&1\\end{pmatrix}$"
+    },
+    {
+      "id": 14,
+      "anki": true,
+      "question": "Let $A^{-1} = \\begin{pmatrix}1 & 1 \\\\ 0 & 1\\end{pmatrix}$ and $B^{-1} = \\begin{pmatrix}1 & 0 \\\\ -2 & 1\\end{pmatrix}$. Find $(AB)^{-1}$.",
+      "options": [
+        "$\\begin{pmatrix}-1 & -1 \\\\ 2 & 1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 & -2 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 1 \\\\ -2 & 1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 & 1 \\\\ -2 & -1\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1 & 1 \\\\ -2 & -1\\end{pmatrix}$"
+    },
+    {
+      "id": 15,
+      "anki": true,
+      "question": "Given $A = \\begin{pmatrix}3&1\\\\2&1\\end{pmatrix}$ and $B = \\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}$, compute $(AB)^{-1}$.",
+      "options": [
+        "$\\begin{pmatrix}2&-3\\\\-5&8\\end{pmatrix}$",
+        "$\\begin{pmatrix}3&-5\\\\-4&7\\end{pmatrix}$",
+        "$\\begin{pmatrix}3&-4\\\\-5&7\\end{pmatrix}$",
+        "$\\begin{pmatrix}-3&4\\\\5&-7\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}3&-4\\\\-5&7\\end{pmatrix}$"
+    },
+    {
+      "id": 16,
+      "anki": true,
+      "question": "Use $X = A^{-1}b$ to solve $AX = b$ for $A = \\begin{pmatrix}2 & 1 \\\\ 1 & 1\\end{pmatrix}$ and $b = \\begin{pmatrix}5 \\\\ 2\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}3 \\\\ 0\\end{pmatrix}$",
+        "$\\begin{pmatrix}3 \\\\ -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}4 \\\\ -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-3 \\\\ 1\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}3 \\\\ -1\\end{pmatrix}$"
+    },
+    {
+      "id": 17,
+      "anki": true,
+      "question": "Use $X = A^{-1}b$ to solve $AX = b$ for $A = \\begin{pmatrix}3 & 1 \\\\ 2 & 1\\end{pmatrix}$ and $b = \\begin{pmatrix}10 \\\\ 8\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}-2 \\\\ -4\\end{pmatrix}$",
+        "$\\begin{pmatrix}3 \\\\ 4\\end{pmatrix}$",
+        "$\\begin{pmatrix}2 \\\\ 5\\end{pmatrix}$",
+        "$\\begin{pmatrix}2 \\\\ 4\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}2 \\\\ 4\\end{pmatrix}$"
+    },
+    {
+      "id": 18,
+      "anki": true,
+      "question": "Use $X = A^{-1}b$ to solve $AX = b$ for $A = \\begin{pmatrix}1 & 1 \\\\ 1 & 2\\end{pmatrix}$ and $b = \\begin{pmatrix}2 \\\\ 5\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}-1 \\\\ 4\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 \\\\ 3\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 \\\\ -3\\end{pmatrix}$",
+        "$\\begin{pmatrix}0 \\\\ 3\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}-1 \\\\ 3\\end{pmatrix}$"
+    },
+    {
+      "id": 19,
+      "anki": true,
+      "question": "Given $A = \\begin{pmatrix}3 & 1 \\\\ 2 & 1\\end{pmatrix}$, find $(A^T)^{-1}$.",
+      "options": [
+        "$\\begin{pmatrix}1 & -2 \\\\ -1 & 3\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 & -1 \\\\ -2 & 3\\end{pmatrix}$",
+        "$\\begin{pmatrix}3 & -2 \\\\ -1 & 1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 & 1 \\\\ 2 & -3\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1 & -2 \\\\ -1 & 3\\end{pmatrix}$"
+    },
+    {
+      "id": 20,
+      "anki": true,
+      "question": "If $A^{-1} = \\begin{pmatrix}2 & -1 \\\\ -1 & 1\\end{pmatrix}$, find $(2A)^{-1}$.",
+      "options": [
+        "$\\frac{1}{2}\\begin{pmatrix}-2 & 1 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\frac{1}{2}\\begin{pmatrix}2 & -1 \\\\ -1 & 1\\end{pmatrix}$",
+        "$\\frac{1}{2}\\begin{pmatrix}2 & 1 \\\\ 1 & -1\\end{pmatrix}$",
+        "$\\frac{1}{2}\\begin{pmatrix}1 & -2 \\\\ -1 & 2\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\frac{1}{2}\\begin{pmatrix}2 & -1 \\\\ -1 & 1\\end{pmatrix}$"
+    },
+    {
+      "id": 21,
+      "anki": true,
+      "question": "Starting with $[A\\mid I_2]$ for $A = \\begin{pmatrix}1&2\\\\2&5\\end{pmatrix}$, what matrix results from applying $R_2 \\to R_2 - 2R_1$?",
+      "options": [
+        "$\\begin{pmatrix}1&2&1&0\\\\0&1&2&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&2&1&0\\\\0&-1&2&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&2&1&0\\\\0&1&-2&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&2&1&0\\\\0&3&-2&1\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1&2&1&0\\\\0&1&-2&1\\end{pmatrix}$"
+    },
+    {
+      "id": 22,
+      "anki": true,
+      "question": "Starting with $[A\\mid I_2]$ for $A = \\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}$, what matrix results from applying $R_1 \\leftrightarrow R_2$?",
+      "options": [
+        "$\\begin{pmatrix}1&2&0&1\\\\1&1&1&0\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1&1&0\\\\2&1&0&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}2&1&1&0\\\\1&1&0&1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1&1&0&1\\\\2&1&1&0\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1&1&0&1\\\\2&1&1&0\\end{pmatrix}$"
+    },
+    {
+      "id": 23,
+      "anki": true,
+      "question": "By computing its determinant, classify $A = \\begin{pmatrix}2&4\\\\1&2\\end{pmatrix}$.",
+      "options": [
+        "singular",
+        "identity",
+        "its own inverse",
+        "non-singular"
+      ],
+      "correctAnswer": "singular"
+    },
+    {
+      "id": 24,
+      "anki": true,
+      "question": "In reducing $[A\\mid I_n]$ to row echelon form, a zero row appears on the left block. What does this show?",
+      "options": [
+        "$A = I_n$",
+        "$A$ is singular",
+        "$A$ is symmetric",
+        "$A$ is non-singular"
+      ],
+      "correctAnswer": "$A$ is singular"
+    },
+    {
+      "id": 25,
+      "anki": true,
+      "question": "Which row operation on $[A\\mid I_2]$ with $A = \\begin{pmatrix}2&4\\\\1&2\\end{pmatrix}$ produces a zero row on the left?",
+      "options": [
+        "$R_2 \\to R_2 - 2R_1$",
+        "$R_1 \\to R_1 + 2R_2$",
+        "$R_1 \\to R_1 - 2R_2$",
+        "$R_2 \\to R_2 + R_1$"
+      ],
+      "correctAnswer": "$R_1 \\to R_1 - 2R_2$"
+    },
+    {
+      "id": 26,
+      "anki": true,
+      "question": "Find $A^{-1}$ for $A = \\begin{pmatrix}4&3\\\\3&2\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}-2 & -3 \\\\ 3 & 4\\end{pmatrix}$",
+        "$\\begin{pmatrix}2 & -3 \\\\ -3 & 4\\end{pmatrix}$",
+        "$\\begin{pmatrix}4 & -3 \\\\ -3 & 2\\end{pmatrix}$",
+        "$\\begin{pmatrix}-2 & 3 \\\\ 3 & -4\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}-2 & 3 \\\\ 3 & -4\\end{pmatrix}$"
+    },
+    {
+      "id": 27,
+      "anki": true,
+      "question": "Use $X = A^{-1}b$ to solve $AX = b$ for $A = \\begin{pmatrix}2 & 3 \\\\ 1 & 2\\end{pmatrix}$ and $b = \\begin{pmatrix}-10 \\\\ -7\\end{pmatrix}$.",
+      "options": [
+        "$\\begin{pmatrix}2 \\\\ -4\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 \\\\ -3\\end{pmatrix}$",
+        "$\\begin{pmatrix}-1 \\\\ 4\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 \\\\ -4\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1 \\\\ -4\\end{pmatrix}$"
+    },
+    {
+      "id": 28,
+      "anki": true,
+      "question": "If $\\det A = 4$, what is $\\det(A^{-1})$?",
+      "options": [
+        "$4$",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{1}{16}$"
+      ],
+      "correctAnswer": "$\\frac{1}{4}$"
+    },
+    {
+      "id": 29,
+      "anki": true,
+      "question": "For invertible matrices $A$ and $B$, $(A^{-1}B^{-1})^{-1}$ equals __________.",
+      "options": [
+        "$AB$",
+        "$A^{-1}B^{-1}$",
+        "$BA$",
+        "$B^{-1}A^{-1}$"
+      ],
+      "correctAnswer": "$BA$"
+    },
+    {
+      "id": 30,
+      "anki": true,
+      "question": "If $A^{-1} = \\begin{pmatrix}1 & 1 \\\\ 0 & 1\\end{pmatrix}$, find $A$.",
+      "options": [
+        "$\\begin{pmatrix}-1 & -1 \\\\ 0 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 & -1 \\\\ 0 & -1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 & 1 \\\\ 0 & 1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1 & -1 \\\\ 0 & 1\\end{pmatrix}$"
+      ],
+      "correctAnswer": "$\\begin{pmatrix}1 & -1 \\\\ 0 & 1\\end{pmatrix}$"
+    }
+  ]
+}
